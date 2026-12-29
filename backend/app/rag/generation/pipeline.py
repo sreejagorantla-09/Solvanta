@@ -3,11 +3,11 @@ from typing import Literal
 from pydantic import BaseModel, Field, ValidationError
 
 from app.rag.retrieval.pipeline import Search, prepare, rank, scrub, CODE
-from app.rag.triage.pipeline import flags_for
+from app.rag.triage.pipeline import APP_VERSION, flags_for
 from app.rag.triage.classifier import MODEL
 from .generator import Draft, generate, variants
 
-VERSION="draft-2"
+VERSION="draft-3"
 # Audited demo action vocabulary. New historical instructions require review.
 ACTIONS={
     "install the approved 2.4.1 patch", "use a device with sufficient free space",
@@ -34,6 +34,12 @@ class Suggestion(BaseModel):
     reply: str | None=None
     method: str="withheld"
     model: str | None=None
+
+
+class VersionReview(Suggestion):
+    """Evidence can be inspected, but an inferred version cannot authorize delivery."""
+    status: Literal["blocked"] = "blocked"
+    reply: None = None
 
 
 class Clarification(Suggestion):
@@ -82,6 +88,19 @@ def context(snapshot):
         return stop("conflict","Multiple error codes need clarification.")
     if codes:
         details["error_code"]=codes.pop()
+    # Only use an explicit customer follow-up corroborated by current triage.
+    inferred = False
+    if len(messages)>1:
+        versions=set(APP_VERSION.findall(problem))
+        saved=details.get("product_version")
+        if len(versions)>1 or (versions and saved and saved not in versions):
+            return stop("conflict","Conflicting app versions require manual verification.")
+        if versions and not saved:
+            version=next(iter(versions))
+            if (version in APP_VERSION.findall(messages[-1])
+                    and version == (triage.get("technical") or {}).get("product_version")):
+                details["product_version"]=version
+                inferred=True
     fields={"product":"product name","product_version":"app version","operating_system":"operating system"}
     missing=[label for key,label in fields.items() if not details.get(key)]
     if missing:
@@ -94,7 +113,7 @@ def context(snapshot):
     query=problem if len(problem)<=3800 else problem[:1900]+"\n"+problem[-1900:]
     args,hints=prepare(Search(text=query,category=category,**details))
     return dict(args=args,hints=hints,subject=subject,problem=problem,turns=turns,details=details,
-                review_required=triage["review"] and not decision)
+                inferred_version=inferred,review_required=triage["review"] and not decision)
 
 
 def candidates(ctx,rows):
@@ -129,6 +148,11 @@ def candidates(ctx,rows):
         return stop("blocked","The action or citation is outside the reviewed demo vocabulary.")
     if FAILED.search(ctx["problem"]) or any(step in s.casefold() for s in ctx["turns"]):
         return stop("insufficient","The conversation suggests a previous attempt. Check what failed first.")
+    if ctx.get("inferred_version"):
+        return VersionReview(issue_summary="Verify the customer’s app version",
+            evidence_explanation="Search used version "+ctx["details"]["product_version"]+
+                " from the customer’s reply. The original ticket has no saved version.",
+            next_action="Check the matching cases and reply manually. Automatic delivery is blocked.")
     return row
 
 

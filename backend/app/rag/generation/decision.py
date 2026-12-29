@@ -2,7 +2,7 @@
 import os
 import re
 from .generator import variants
-from .pipeline import ACTIONS, FAILED, INJECTION, Clarification
+from .pipeline import ACTIONS, FAILED, INJECTION, Clarification, VersionReview
 from app.rag.triage.pipeline import flags_for
 from app.rag.retrieval.pipeline import scrub
 
@@ -32,6 +32,8 @@ def decide(snap, suggestion, selected):
     if (tri.get("category") in ("Security", "Payment", "Authentication")
             or any(sensitive(x) for x in [src["subject"], *snap["turns"], *filter(None, tech.values())])):
         return result("escalation", "Sensitive case requires a specialist")
+    if isinstance(suggestion, VersionReview):
+        return result("human_review","App version supplied in a follow-up")
     if status == "blocked" and (not tri or suggestion.evidence_explanation.startswith("Review the mixed")):
         return result("human_review", "Complete the triage review first")
     if isinstance(suggestion, Clarification):

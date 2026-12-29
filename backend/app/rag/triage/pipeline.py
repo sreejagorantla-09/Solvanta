@@ -4,6 +4,7 @@ from app.rag.retrieval.pipeline import CODE, OS
 from .classifier import predict, MODEL
 
 VERSION = "triage-2"
+APP_VERSION = re.compile(r"\b(?:version\s*|v)(\d+(?:\.\d+){1,3})\b", re.I)
 QUEUES = {"Security":"Security Team","Payment":"Billing Support",
           "Authentication":"Account Support","General inquiry":"General Support",
           "Other":"Manual Review"}
@@ -124,7 +125,7 @@ def analyze(source, classifier=predict):
     system=OS.search(problem)
     if system:
         technical.setdefault("operating_system",system.group())
-    version=re.search(r"\b(?:version\s*|v)(\d+(?:\.\d+){1,3})\b",problem,re.I)
+    version=APP_VERSION.search(problem)
     if version:
         technical.setdefault("product_version",version[1])
     vote=None

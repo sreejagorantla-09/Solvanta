@@ -43,6 +43,31 @@ def test_question_not_repeated():
     assert decide(snap, context(snap), None)["decision"] == "escalation"
 
 
+def test_customer_version_used_only_for_search(monkeypatch):
+    snap = ticket()
+    src = snap["source"]
+    src["technical"]["operating_system"] = "Android 14"
+    src["messages"].append("I use TaskFlow version 2.4 on Android 14.")
+    snap.update(first_contact=False, turns=src["messages"], decision={"category": "Notifications"})
+    snap["triage"] = analyze(src, lambda _: Vote(category="Notifications", severity="medium"))
+    monkeypatch.setattr("app.rag.generation.pipeline.prepare", lambda search: (search, {}))
+    monkeypatch.setattr("app.rag.generation.pipeline.rank", lambda rows, *_: rows)
+    ctx = context(snap)
+    assert ctx["args"].product_version == "2.4"
+    assert "product_version" not in src["technical"]
+    row = dict(ctx["details"], semantic=.8, keyword=True, exact=False, verification="Confirmed",
+               source_ticket_id="HIST-0001", resolution="Enable the reminder channel.")
+    result = candidates(ctx, [row])
+    assert not result.reply and result.status == "blocked"
+    assert decide(snap, result, None)["decision"] == "human_review"
+    assert decide(snap, candidates(ctx, []), None)["decision"] == "escalation"
+    src["technical"]["product_version"] = "2.1"
+    assert context(snap).status == "conflict"
+    del src["technical"]["product_version"]
+    src["messages"].append("The other phone has version 3.0.")
+    assert context(snap).status == "conflict"
+
+
 def test_unsupported_security_vote_still_routes_to_specialist():
     result = analyze(ticket("The display has a white stripe")["source"],
                      lambda _: Vote(category="Security", severity="medium"))
