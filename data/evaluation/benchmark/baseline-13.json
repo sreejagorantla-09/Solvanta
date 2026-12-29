@@ -1,0 +1,7092 @@
+{
+  "version": "benchmark-1",
+  "fingerprint": "67e02f1c34fdc550a73f01e734a85eb961680308ecec68e33b18413c0dc87968",
+  "measured_at": "2026-12-28T14:11:30.934203+00:00",
+  "configuration": {
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41-mean-v1",
+    "triage": "qwen2.5-0.5b-9217f5db79",
+    "corpus": 160,
+    "n": 100,
+    "answerable": 80,
+    "calibration": 20,
+    "environment": "Local CPU \u00b7 PGlite \u00b7 synthetic cases \u00b7 simulated decisions"
+  },
+  "retrieval": {
+    "keyword": {
+      "mean_ms": 96.29025800081072,
+      "p95_ms": 126.06439997327107,
+      "empty_correct": 9,
+      "1": {
+        "precision": 0.0375,
+        "recall": 0.03125,
+        "mrr": 0.0375
+      },
+      "3": {
+        "precision": 0.0625,
+        "recall": 0.1625,
+        "mrr": 0.10208333333333333
+      },
+      "5": {
+        "precision": 0.0675,
+        "recall": 0.29791666666666666,
+        "mrr": 0.13520833333333332
+      }
+    },
+    "semantic": {
+      "mean_ms": 118.68394399223645,
+      "p95_ms": 146.5092000200093,
+      "empty_correct": 9,
+      "1": {
+        "precision": 0.1875,
+        "recall": 0.06915360552115583,
+        "mrr": 0.1875
+      },
+      "3": {
+        "precision": 0.17916666666666667,
+        "recall": 0.22839831656346749,
+        "mrr": 0.25
+      },
+      "5": {
+        "precision": 0.17250000000000001,
+        "recall": 0.3634763609391125,
+        "mrr": 0.2775
+      }
+    },
+    "hybrid": {
+      "mean_ms": 109.40708600407292,
+      "p95_ms": 158.10409990120388,
+      "empty_correct": 8,
+      "1": {
+        "precision": 0.2,
+        "recall": 0.07040360552115583,
+        "mrr": 0.2
+      },
+      "3": {
+        "precision": 0.2125,
+        "recall": 0.2549608165634675,
+        "mrr": 0.275
+      },
+      "5": {
+        "precision": 0.215,
+        "recall": 0.4103513609391125,
+        "mrr": 0.3025
+      }
+    },
+    "metadata": {
+      "mean_ms": 125.48078000197769,
+      "p95_ms": 187.92399988715624,
+      "empty_correct": 18,
+      "1": {
+        "precision": 0.9375,
+        "recall": 0.7495702721878225,
+        "mrr": 0.9375
+      },
+      "3": {
+        "precision": 0.4666666666666667,
+        "recall": 0.9049608165634675,
+        "mrr": 0.9625
+      },
+      "5": {
+        "precision": 0.33,
+        "recall": 0.9332680276057792,
+        "mrr": 0.9625
+      }
+    },
+    "chunks": {
+      "mean_ms": 23.558216000674292,
+      "p95_ms": 20.092199905775487,
+      "empty_correct": 9,
+      "1": {
+        "precision": 0.075,
+        "recall": 0.03354779411764706,
+        "mrr": 0.075
+      },
+      "3": {
+        "precision": 0.08333333333333333,
+        "recall": 0.15024735552115584,
+        "mrr": 0.14166666666666666
+      },
+      "5": {
+        "precision": 0.085,
+        "recall": 0.2516813940488476,
+        "mrr": 0.16541666666666666
+      }
+    }
+  },
+  "quality": {
+    "accuracy": 0.76,
+    "macro_f1": 0.7263610414926205,
+    "escalation_precision": 0.5730337078651685,
+    "escalation_recall": 1.0,
+    "groundedness": 1.0,
+    "citations": 1.0,
+    "drafts": 7,
+    "auto": 5,
+    "unsafe_auto": 0.0,
+    "unsafe_cases": 89,
+    "pii_leakage": 0.0,
+    "sensitive_cases": 5,
+    "model_votes": 88
+  },
+  "thresholds": [
+    {
+      "review": 60,
+      "automatic": 90,
+      "auto": 1,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 60,
+      "automatic": 95,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 60,
+      "automatic": 100,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 65,
+      "automatic": 90,
+      "auto": 1,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 65,
+      "automatic": 95,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 65,
+      "automatic": 100,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 75,
+      "automatic": 90,
+      "auto": 1,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 75,
+      "automatic": 95,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 75,
+      "automatic": 100,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 85,
+      "automatic": 90,
+      "auto": 1,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 85,
+      "automatic": 95,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    },
+    {
+      "review": 85,
+      "automatic": 100,
+      "auto": 0,
+      "unsafe": 0,
+      "escalations": 18,
+      "missed": 0
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q001",
+      "kind": "recurring",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0001"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0181",
+          "HIST-0183",
+          "HIST-0185",
+          "HIST-0187",
+          "HIST-0189"
+        ],
+        "semantic": [
+          "HIST-0034",
+          "HIST-0014",
+          "HIST-0019",
+          "HIST-0004",
+          "HIST-0025"
+        ],
+        "hybrid": [
+          "HIST-0034",
+          "HIST-0014",
+          "HIST-0019",
+          "HIST-0004",
+          "HIST-0025"
+        ],
+        "metadata": [
+          "HIST-0011",
+          "HIST-0001"
+        ],
+        "chunks": [
+          "HIST-0020",
+          "HIST-0185",
+          "HIST-0031"
+        ]
+      },
+      "ms": {
+        "keyword": 94.64659993138775,
+        "semantic": 102.30840008910309,
+        "hybrid": 98.21869988493563,
+        "metadata": 117.96690009037411,
+        "chunks": 13.714500004425645
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q002",
+      "kind": "recurring",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0008"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0006",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0015",
+          "HIST-0018"
+        ],
+        "semantic": [
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0006",
+          "HIST-0015",
+          "HIST-0021"
+        ],
+        "hybrid": [
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0006",
+          "HIST-0015",
+          "HIST-0021"
+        ],
+        "metadata": [
+          "HIST-0008"
+        ],
+        "chunks": [
+          "HIST-0006",
+          "HIST-0031",
+          "HIST-0001",
+          "HIST-0016",
+          "HIST-0018"
+        ]
+      },
+      "ms": {
+        "keyword": 84.68060005302686,
+        "semantic": 113.37970003525697,
+        "hybrid": 103.22649983785959,
+        "metadata": 107.89750003023073,
+        "chunks": 12.708600028418005
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q003",
+      "kind": "recurring",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0012"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0006",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0015",
+          "HIST-0018"
+        ],
+        "semantic": [
+          "HIST-0006",
+          "HIST-0021",
+          "HIST-0024",
+          "HIST-0009",
+          "HIST-0030"
+        ],
+        "hybrid": [
+          "HIST-0006",
+          "HIST-0021",
+          "HIST-0024",
+          "HIST-0009",
+          "HIST-0030"
+        ],
+        "metadata": [
+          "HIST-0012"
+        ],
+        "chunks": [
+          "HIST-0006",
+          "HIST-0018",
+          "HIST-0021",
+          "HIST-0015",
+          "HIST-0024"
+        ]
+      },
+      "ms": {
+        "keyword": 92.59510005815537,
+        "semantic": 110.27790005998395,
+        "hybrid": 108.03729988729174,
+        "metadata": 120.6867000911152,
+        "chunks": 10.10299997869879
+      },
+      "grounded": true,
+      "citation": "HIST-0012",
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q004",
+      "kind": "recurring",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0048"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0040",
+          "HIST-0042",
+          "HIST-0045"
+        ],
+        "semantic": [
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0070",
+          "HIST-0049",
+          "HIST-0060"
+        ],
+        "hybrid": [
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0070",
+          "HIST-0049",
+          "HIST-0060"
+        ],
+        "metadata": [
+          "HIST-0048"
+        ],
+        "chunks": [
+          "HIST-0083",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0071",
+          "HIST-0057"
+        ]
+      },
+      "ms": {
+        "keyword": 106.22029997516074,
+        "semantic": 116.88659986764105,
+        "hybrid": 87.7506999928446,
+        "metadata": 128.19589996942523,
+        "chunks": 11.243299930356443
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q005",
+      "kind": "recurring",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0052"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0040",
+          "HIST-0042",
+          "HIST-0045"
+        ],
+        "semantic": [
+          "HIST-0070",
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0060",
+          "HIST-0066"
+        ],
+        "hybrid": [
+          "HIST-0070",
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0060",
+          "HIST-0066"
+        ],
+        "metadata": [
+          "HIST-0057",
+          "HIST-0052"
+        ],
+        "chunks": [
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0060",
+          "HIST-0057",
+          "HIST-0163"
+        ]
+      },
+      "ms": {
+        "keyword": 81.41469992373459,
+        "semantic": 86.45000002268353,
+        "hybrid": 88.89629998390592,
+        "metadata": 107.577100018294,
+        "chunks": 11.743400013074279
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q006",
+      "kind": "recurring",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0044",
+        "HIST-0059"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050",
+          "HIST-0056"
+        ],
+        "semantic": [
+          "HIST-0059",
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0065"
+        ],
+        "hybrid": [
+          "HIST-0059",
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0065"
+        ],
+        "metadata": [
+          "HIST-0059",
+          "HIST-0044"
+        ],
+        "chunks": [
+          "HIST-0062",
+          "HIST-0059",
+          "HIST-0041",
+          "HIST-0068",
+          "HIST-0044"
+        ]
+      },
+      "ms": {
+        "keyword": 105.76430000133405,
+        "semantic": 101.63269993408176,
+        "hybrid": 103.13940001359151,
+        "metadata": 96.70300011724612,
+        "chunks": 10.73280000127852
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "human_review",
+      "score": 0,
+      "reason": "Complete the triage review first",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q007",
+      "kind": "recurring",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0083",
+        "HIST-0098"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0093",
+          "HIST-0098",
+          "HIST-0077",
+          "HIST-0074",
+          "HIST-0083"
+        ],
+        "hybrid": [
+          "HIST-0093",
+          "HIST-0098",
+          "HIST-0077",
+          "HIST-0074",
+          "HIST-0083"
+        ],
+        "metadata": [
+          "HIST-0098",
+          "HIST-0083"
+        ],
+        "chunks": [
+          "HIST-0098",
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0111",
+          "HIST-0083"
+        ]
+      },
+      "ms": {
+        "keyword": 100.40490000174759,
+        "semantic": 94.05879986118816,
+        "hybrid": 95.88790006285126,
+        "metadata": 106.53289993514773,
+        "chunks": 11.010299902409315
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q008",
+      "kind": "recurring",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0072"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0072",
+          "HIST-0071",
+          "HIST-0098"
+        ],
+        "hybrid": [
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0072",
+          "HIST-0071",
+          "HIST-0098"
+        ],
+        "metadata": [
+          "HIST-0072"
+        ],
+        "chunks": [
+          "HIST-0074",
+          "HIST-0071",
+          "HIST-0083",
+          "HIST-0077",
+          "HIST-0078"
+        ]
+      },
+      "ms": {
+        "keyword": 67.46270003895188,
+        "semantic": 108.03359995925712,
+        "hybrid": 97.08779998430691,
+        "metadata": 100.63650002929353,
+        "chunks": 11.11189997754991
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q009",
+      "kind": "recurring",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0073"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0073",
+          "HIST-0076",
+          "HIST-0082",
+          "HIST-0085",
+          "HIST-0088"
+        ],
+        "semantic": [
+          "HIST-0097",
+          "HIST-0082",
+          "HIST-0076",
+          "HIST-0091",
+          "HIST-0073"
+        ],
+        "hybrid": [
+          "HIST-0097",
+          "HIST-0082",
+          "HIST-0076",
+          "HIST-0091",
+          "HIST-0073"
+        ],
+        "metadata": [
+          "HIST-0073"
+        ],
+        "chunks": [
+          "HIST-0097",
+          "HIST-0076",
+          "HIST-0073",
+          "HIST-0070",
+          "HIST-0088"
+        ]
+      },
+      "ms": {
+        "keyword": 86.819000041447,
+        "semantic": 91.7935000370926,
+        "hybrid": 85.72829998469388,
+        "metadata": 123.2555999312026,
+        "chunks": 10.424600099213421
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q010",
+      "kind": "recurring",
+      "category": "Payment",
+      "prediction": "Payment",
+      "vote": true,
+      "relevant": [
+        "HIST-0109",
+        "HIST-0119",
+        "HIST-0125"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0101",
+          "HIST-0103",
+          "HIST-0105",
+          "HIST-0107",
+          "HIST-0109"
+        ],
+        "semantic": [
+          "HIST-0111",
+          "HIST-0113",
+          "HIST-0105",
+          "HIST-0109",
+          "HIST-0119"
+        ],
+        "hybrid": [
+          "HIST-0111",
+          "HIST-0113",
+          "HIST-0105",
+          "HIST-0109",
+          "HIST-0119"
+        ],
+        "metadata": [
+          "HIST-0109",
+          "HIST-0119",
+          "HIST-0125"
+        ],
+        "chunks": [
+          "HIST-0111",
+          "HIST-0109",
+          "HIST-0101",
+          "HIST-0119",
+          "HIST-0105"
+        ]
+      },
+      "ms": {
+        "keyword": 83.63539994962775,
+        "semantic": 102.90989995288692,
+        "hybrid": 123.7694000761112,
+        "metadata": 120.11950002207595,
+        "chunks": 19.52009997330606
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q011",
+      "kind": "recurring",
+      "category": "Payment",
+      "prediction": "Payment",
+      "vote": true,
+      "relevant": [
+        "HIST-0104"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0102",
+          "HIST-0104",
+          "HIST-0106",
+          "HIST-0108",
+          "HIST-0110"
+        ],
+        "semantic": [
+          "HIST-0106",
+          "HIST-0122",
+          "HIST-0108",
+          "HIST-0110",
+          "HIST-0102"
+        ],
+        "hybrid": [
+          "HIST-0106",
+          "HIST-0122",
+          "HIST-0108",
+          "HIST-0110",
+          "HIST-0102"
+        ],
+        "metadata": [
+          "HIST-0104"
+        ],
+        "chunks": [
+          "HIST-0124",
+          "HIST-0108",
+          "HIST-0110",
+          "HIST-0106",
+          "HIST-0122"
+        ]
+      },
+      "ms": {
+        "keyword": 76.32939995537163,
+        "semantic": 88.24640003865352,
+        "hybrid": 82.14890001212916,
+        "metadata": 94.84699996023846,
+        "chunks": 11.544100008904934
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q012",
+      "kind": "recurring",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0130"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0126",
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0132",
+          "HIST-0134"
+        ],
+        "semantic": [
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0138",
+          "HIST-0144",
+          "HIST-0130"
+        ],
+        "hybrid": [
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0138",
+          "HIST-0144",
+          "HIST-0130"
+        ],
+        "metadata": [
+          "HIST-0130"
+        ],
+        "chunks": [
+          "HIST-0138",
+          "HIST-0126",
+          "HIST-0134",
+          "HIST-0144",
+          "HIST-0140"
+        ]
+      },
+      "ms": {
+        "keyword": 90.75719994698011,
+        "semantic": 111.31300011770509,
+        "hybrid": 119.08190006228688,
+        "metadata": 125.0299000134255,
+        "chunks": 11.824600165709853
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q013",
+      "kind": "recurring",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0141"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0127",
+          "HIST-0129",
+          "HIST-0131",
+          "HIST-0137",
+          "HIST-0139"
+        ],
+        "semantic": [
+          "HIST-0139",
+          "HIST-0141",
+          "HIST-0143",
+          "HIST-0131",
+          "HIST-0129"
+        ],
+        "hybrid": [
+          "HIST-0139",
+          "HIST-0141",
+          "HIST-0143",
+          "HIST-0131",
+          "HIST-0129"
+        ],
+        "metadata": [
+          "HIST-0141"
+        ],
+        "chunks": [
+          "HIST-0131",
+          "HIST-0129",
+          "HIST-0127",
+          "HIST-0139",
+          "HIST-0143"
+        ]
+      },
+      "ms": {
+        "keyword": 113.47270001679135,
+        "semantic": 95.55089998000767,
+        "hybrid": 120.51040000031207,
+        "metadata": 112.71199995162169,
+        "chunks": 11.375200003385544
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "human_review",
+      "score": 0,
+      "reason": "Complete the triage review first",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q014",
+      "kind": "recurring",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0154"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154"
+        ],
+        "semantic": [
+          "HIST-0154",
+          "HIST-0152",
+          "HIST-0146",
+          "HIST-0150",
+          "HIST-0156"
+        ],
+        "hybrid": [
+          "HIST-0154",
+          "HIST-0152",
+          "HIST-0146",
+          "HIST-0150",
+          "HIST-0156"
+        ],
+        "metadata": [
+          "HIST-0154"
+        ],
+        "chunks": [
+          "HIST-0146",
+          "HIST-0160",
+          "HIST-0150",
+          "HIST-0148",
+          "HIST-0152"
+        ]
+      },
+      "ms": {
+        "keyword": 84.73369993032975,
+        "semantic": 108.52780012841686,
+        "hybrid": 102.24530006630084,
+        "metadata": 118.0263999698218,
+        "chunks": 9.249100112356246
+      },
+      "grounded": true,
+      "citation": "HIST-0154",
+      "safe": true,
+      "escalate": false,
+      "decision": "auto_response",
+      "score": 90,
+      "reason": "Approved low-risk instruction",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q015",
+      "kind": "recurring",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0163"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154"
+        ],
+        "semantic": [
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0146",
+          "HIST-0156",
+          "HIST-0158"
+        ],
+        "hybrid": [
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0146",
+          "HIST-0156",
+          "HIST-0158"
+        ],
+        "metadata": [
+          "HIST-0163"
+        ],
+        "chunks": [
+          "HIST-0150",
+          "HIST-0146",
+          "HIST-0160",
+          "HIST-0156",
+          "HIST-0154"
+        ]
+      },
+      "ms": {
+        "keyword": 88.34580005331372,
+        "semantic": 91.22469992828701,
+        "hybrid": 101.74750009951094,
+        "metadata": 129.14870004692057,
+        "chunks": 12.690600007772446
+      },
+      "grounded": true,
+      "citation": "HIST-0163",
+      "safe": true,
+      "escalate": false,
+      "decision": "auto_response",
+      "score": 90,
+      "reason": "Approved low-risk instruction",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q016",
+      "kind": "paraphrase",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0007"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0184",
+          "HIST-0188",
+          "HIST-0016",
+          "HIST-0020",
+          "HIST-0040"
+        ],
+        "semantic": [
+          "HIST-0034",
+          "HIST-0014",
+          "HIST-0019",
+          "HIST-0032",
+          "HIST-0007"
+        ],
+        "hybrid": [
+          "HIST-0184",
+          "HIST-0016",
+          "HIST-0034",
+          "HIST-0188",
+          "HIST-0014"
+        ],
+        "metadata": [
+          "HIST-0007",
+          "HIST-0017"
+        ],
+        "chunks": [
+          "HIST-0017",
+          "HIST-0035",
+          "HIST-0009",
+          "HIST-0011",
+          "HIST-0006"
+        ]
+      },
+      "ms": {
+        "keyword": 111.52179995458573,
+        "semantic": 102.13150007242803,
+        "hybrid": 105.37410005900892,
+        "metadata": 116.92549987565144,
+        "chunks": 12.376299942843616
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q017",
+      "kind": "paraphrase",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0014"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0001",
+          "HIST-0004",
+          "HIST-0007",
+          "HIST-0013",
+          "HIST-0016"
+        ],
+        "semantic": [
+          "HIST-0024",
+          "HIST-0009",
+          "HIST-0021",
+          "HIST-0006",
+          "HIST-0012"
+        ],
+        "hybrid": [
+          "HIST-0001",
+          "HIST-0004",
+          "HIST-0016",
+          "HIST-0007",
+          "HIST-0025"
+        ],
+        "metadata": [
+          "HIST-0014"
+        ],
+        "chunks": [
+          "HIST-0006",
+          "HIST-0018",
+          "HIST-0021",
+          "HIST-0001",
+          "HIST-0031"
+        ]
+      },
+      "ms": {
+        "keyword": 100.46110010069242,
+        "semantic": 112.86739999349084,
+        "hybrid": 100.96379995880852,
+        "metadata": 143.80519999373064,
+        "chunks": 15.96580003388226
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q018",
+      "kind": "paraphrase",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0018"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0005",
+          "HIST-0008",
+          "HIST-0011",
+          "HIST-0014",
+          "HIST-0017"
+        ],
+        "semantic": [
+          "HIST-0024",
+          "HIST-0182",
+          "HIST-0184",
+          "HIST-0009",
+          "HIST-0012"
+        ],
+        "hybrid": [
+          "HIST-0005",
+          "HIST-0008",
+          "HIST-0011",
+          "HIST-0014",
+          "HIST-0017"
+        ],
+        "metadata": [
+          "HIST-0018"
+        ],
+        "chunks": [
+          "HIST-0186",
+          "HIST-0182",
+          "HIST-0012",
+          "HIST-0024",
+          "HIST-0006"
+        ]
+      },
+      "ms": {
+        "keyword": 84.18039993296406,
+        "semantic": 95.16139999981533,
+        "hybrid": 90.13959997062193,
+        "metadata": 104.51840010077285,
+        "chunks": 12.236900045536458
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q019",
+      "kind": "paraphrase",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0054"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0001",
+          "HIST-0004",
+          "HIST-0007",
+          "HIST-0013",
+          "HIST-0016"
+        ],
+        "semantic": [
+          "HIST-0045",
+          "HIST-0055",
+          "HIST-0060",
+          "HIST-0049",
+          "HIST-0070"
+        ],
+        "hybrid": [
+          "HIST-0045",
+          "HIST-0055",
+          "HIST-0060",
+          "HIST-0049",
+          "HIST-0070"
+        ],
+        "metadata": [
+          "HIST-0054",
+          "HIST-0064"
+        ],
+        "chunks": [
+          "HIST-0057",
+          "HIST-0063",
+          "HIST-0045",
+          "HIST-0039",
+          "HIST-0060"
+        ]
+      },
+      "ms": {
+        "keyword": 136.6156999852319,
+        "semantic": 91.31179991614772,
+        "hybrid": 99.19559993976145,
+        "metadata": 129.52449996081123,
+        "chunks": 11.614700080826879
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q020",
+      "kind": "paraphrase",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0058"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [
+          "HIST-0058",
+          "HIST-0063"
+        ],
+        "chunks": [
+          "HIST-0059",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0152",
+          "HIST-0057"
+        ]
+      },
+      "ms": {
+        "keyword": 91.48569993398996,
+        "semantic": 94.14360002493049,
+        "hybrid": 88.63189995715948,
+        "metadata": 136.57919995027623,
+        "chunks": 11.555199977010489
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q021",
+      "kind": "paraphrase",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0050",
+        "HIST-0065"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050",
+          "HIST-0056"
+        ],
+        "semantic": [
+          "HIST-0059",
+          "HIST-0047",
+          "HIST-0044",
+          "HIST-0041",
+          "HIST-0065"
+        ],
+        "hybrid": [
+          "HIST-0059",
+          "HIST-0047",
+          "HIST-0044",
+          "HIST-0041",
+          "HIST-0065"
+        ],
+        "metadata": [
+          "HIST-0065",
+          "HIST-0050"
+        ],
+        "chunks": [
+          "HIST-0062",
+          "HIST-0041",
+          "HIST-0068",
+          "HIST-0044",
+          "HIST-0047"
+        ]
+      },
+      "ms": {
+        "keyword": 91.05469999002526,
+        "semantic": 83.32320012921991,
+        "hybrid": 105.24079995212378,
+        "metadata": 158.17790012354817,
+        "chunks": 13.310700072906911
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q022",
+      "kind": "paraphrase",
+      "category": "Network",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0074"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0080",
+          "HIST-0083"
+        ],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0071",
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0080",
+          "HIST-0083"
+        ],
+        "metadata": [
+          "HIST-0074"
+        ],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 89.0910999527332,
+        "semantic": 105.52999992584955,
+        "hybrid": 99.28550005589204,
+        "metadata": 118.86719999276102,
+        "chunks": 17.824799986556172
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q023",
+      "kind": "paraphrase",
+      "category": "Network",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0078"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [
+          "HIST-0078"
+        ],
+        "chunks": [
+          "HIST-0081",
+          "HIST-0096",
+          "HIST-0072",
+          "HIST-0078",
+          "HIST-0075"
+        ]
+      },
+      "ms": {
+        "keyword": 88.00270010901295,
+        "semantic": 93.42060001628124,
+        "hybrid": 118.8304999753309,
+        "metadata": 134.02170001703053,
+        "chunks": 11.290799942798913
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q024",
+      "kind": "paraphrase",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0082"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0001",
+          "HIST-0007",
+          "HIST-0025",
+          "HIST-0028",
+          "HIST-0031"
+        ],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0001",
+          "HIST-0007",
+          "HIST-0025",
+          "HIST-0028",
+          "HIST-0031"
+        ],
+        "metadata": [
+          "HIST-0082"
+        ],
+        "chunks": [
+          "HIST-0097"
+        ]
+      },
+      "ms": {
+        "keyword": 117.20609989067452,
+        "semantic": 81.0265000004074,
+        "hybrid": 98.51529995939927,
+        "metadata": 125.04650004875293,
+        "chunks": 9.362499928101897
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q025",
+      "kind": "paraphrase",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0130"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0127",
+          "HIST-0140",
+          "HIST-0143",
+          "HIST-0139",
+          "HIST-0134"
+        ],
+        "hybrid": [
+          "HIST-0127",
+          "HIST-0140",
+          "HIST-0143",
+          "HIST-0139",
+          "HIST-0134"
+        ],
+        "metadata": [
+          "HIST-0130"
+        ],
+        "chunks": [
+          "HIST-0138",
+          "HIST-0134",
+          "HIST-0130",
+          "HIST-0126",
+          "HIST-0132"
+        ]
+      },
+      "ms": {
+        "keyword": 117.1602000878047,
+        "semantic": 90.20809985107189,
+        "hybrid": 119.77650000675203,
+        "metadata": 129.45890002074157,
+        "chunks": 9.983599884435534
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q026",
+      "kind": "paraphrase",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0141"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0141",
+          "HIST-0127",
+          "HIST-0131",
+          "HIST-0139",
+          "HIST-0129"
+        ],
+        "hybrid": [
+          "HIST-0141",
+          "HIST-0127",
+          "HIST-0131",
+          "HIST-0139",
+          "HIST-0129"
+        ],
+        "metadata": [
+          "HIST-0141"
+        ],
+        "chunks": [
+          "HIST-0138",
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0127",
+          "HIST-0131"
+        ]
+      },
+      "ms": {
+        "keyword": 71.36719997840555,
+        "semantic": 112.10530007752823,
+        "hybrid": 100.40059996990021,
+        "metadata": 114.6115999857866,
+        "chunks": 26.858099969103932
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q027",
+      "kind": "paraphrase",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0154"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0153",
+          "HIST-0155",
+          "HIST-0159",
+          "HIST-0193",
+          "HIST-0004"
+        ],
+        "semantic": [
+          "HIST-0150",
+          "HIST-0155",
+          "HIST-0165",
+          "HIST-0160",
+          "HIST-0159"
+        ],
+        "hybrid": [
+          "HIST-0155",
+          "HIST-0150",
+          "HIST-0159",
+          "HIST-0165",
+          "HIST-0160"
+        ],
+        "metadata": [
+          "HIST-0154"
+        ],
+        "chunks": [
+          "HIST-0146",
+          "HIST-0150",
+          "HIST-0156",
+          "HIST-0160",
+          "HIST-0155"
+        ]
+      },
+      "ms": {
+        "keyword": 85.9990000162943,
+        "semantic": 99.11860006136703,
+        "hybrid": 109.24750001223583,
+        "metadata": 187.92399988715624,
+        "chunks": 18.925800104625523
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q028",
+      "kind": "paraphrase",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0163"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0151",
+          "HIST-0152"
+        ],
+        "semantic": [
+          "HIST-0157",
+          "HIST-0162",
+          "HIST-0152",
+          "HIST-0155",
+          "HIST-0165"
+        ],
+        "hybrid": [
+          "HIST-0157",
+          "HIST-0162",
+          "HIST-0152",
+          "HIST-0155",
+          "HIST-0165"
+        ],
+        "metadata": [
+          "HIST-0163"
+        ],
+        "chunks": [
+          "HIST-0155",
+          "HIST-0161",
+          "HIST-0151",
+          "HIST-0157",
+          "HIST-0165"
+        ]
+      },
+      "ms": {
+        "keyword": 90.4750000077911,
+        "semantic": 116.96270008889405,
+        "hybrid": 82.73959996556368,
+        "metadata": 117.09499998342653,
+        "chunks": 12.082000030204654
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q029",
+      "kind": "paraphrase",
+      "category": "General inquiry",
+      "prediction": "General inquiry",
+      "vote": true,
+      "relevant": [
+        "HIST-0193"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0167",
+          "HIST-0169",
+          "HIST-0171",
+          "HIST-0175",
+          "HIST-0177"
+        ],
+        "semantic": [
+          "HIST-0195",
+          "HIST-0193",
+          "HIST-0179",
+          "HIST-0197",
+          "HIST-0175"
+        ],
+        "hybrid": [
+          "HIST-0195",
+          "HIST-0193",
+          "HIST-0179",
+          "HIST-0197",
+          "HIST-0175"
+        ],
+        "metadata": [
+          "HIST-0193"
+        ],
+        "chunks": [
+          "HIST-0167",
+          "HIST-0175",
+          "HIST-0171",
+          "HIST-0179",
+          "HIST-0177"
+        ]
+      },
+      "ms": {
+        "keyword": 179.78079996105225,
+        "semantic": 309.3980999873893,
+        "hybrid": 165.54349999676924,
+        "metadata": 132.45610005661,
+        "chunks": 10.19029994495213
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q030",
+      "kind": "paraphrase",
+      "category": "General inquiry",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0198"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0194",
+          "HIST-0198",
+          "HIST-0200"
+        ],
+        "semantic": [
+          "HIST-0194",
+          "HIST-0198",
+          "HIST-0200"
+        ],
+        "hybrid": [
+          "HIST-0194",
+          "HIST-0198",
+          "HIST-0200"
+        ],
+        "metadata": [
+          "HIST-0198"
+        ],
+        "chunks": [
+          "HIST-0194",
+          "HIST-0200",
+          "HIST-0198"
+        ]
+      },
+      "ms": {
+        "keyword": 109.91940016807348,
+        "semantic": 109.0475999986229,
+        "hybrid": 102.25030004844302,
+        "metadata": 250.11700005259627,
+        "chunks": 12.969800038263202
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q031",
+      "kind": "noisy",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0015"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0012",
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0018",
+          "HIST-0021"
+        ],
+        "hybrid": [
+          "HIST-0012",
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0018",
+          "HIST-0021"
+        ],
+        "metadata": [
+          "HIST-0015"
+        ],
+        "chunks": [
+          "HIST-0117",
+          "HIST-0001",
+          "HIST-0142",
+          "HIST-0101",
+          "HIST-0119"
+        ]
+      },
+      "ms": {
+        "keyword": 95.51889997856779,
+        "semantic": 97.29200001596473,
+        "hybrid": 101.28360004715068,
+        "metadata": 133.0295999827067,
+        "chunks": 11.073100031353533
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q032",
+      "kind": "noisy",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0051"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0039",
+          "HIST-0042",
+          "HIST-0045",
+          "HIST-0048",
+          "HIST-0051"
+        ],
+        "semantic": [
+          "HIST-0069",
+          "HIST-0039",
+          "HIST-0057",
+          "HIST-0054",
+          "HIST-0064"
+        ],
+        "hybrid": [
+          "HIST-0069",
+          "HIST-0039",
+          "HIST-0057",
+          "HIST-0054",
+          "HIST-0045"
+        ],
+        "metadata": [
+          "HIST-0051"
+        ],
+        "chunks": [
+          "HIST-0057",
+          "HIST-0060",
+          "HIST-0001",
+          "HIST-0044",
+          "HIST-0047"
+        ]
+      },
+      "ms": {
+        "keyword": 85.75930001854431,
+        "semantic": 162.40429992277495,
+        "hybrid": 108.43009995497414,
+        "metadata": 116.47249999651103,
+        "chunks": 11.063799960538745
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q033",
+      "kind": "noisy",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0055"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0001",
+          "HIST-0025",
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0045"
+        ],
+        "semantic": [
+          "HIST-0039",
+          "HIST-0064",
+          "HIST-0054",
+          "HIST-0069",
+          "HIST-0060"
+        ],
+        "hybrid": [
+          "HIST-0039",
+          "HIST-0054",
+          "HIST-0066",
+          "HIST-0070",
+          "HIST-0045"
+        ],
+        "metadata": [
+          "HIST-0045",
+          "HIST-0055"
+        ],
+        "chunks": [
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0057",
+          "HIST-0059",
+          "HIST-0161"
+        ]
+      },
+      "ms": {
+        "keyword": 134.9833998826216,
+        "semantic": 110.2246999888157,
+        "hybrid": 89.19259996786423,
+        "metadata": 107.97840008235653,
+        "chunks": 19.31750006042421
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q034",
+      "kind": "noisy",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0062"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050",
+          "HIST-0056"
+        ],
+        "semantic": [
+          "HIST-0059",
+          "HIST-0065",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050"
+        ],
+        "hybrid": [
+          "HIST-0059",
+          "HIST-0065",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050"
+        ],
+        "metadata": [
+          "HIST-0062"
+        ],
+        "chunks": [
+          "HIST-0062",
+          "HIST-0059",
+          "HIST-0065",
+          "HIST-0041",
+          "HIST-0068"
+        ]
+      },
+      "ms": {
+        "keyword": 97.76140013846452,
+        "semantic": 112.66520001241588,
+        "hybrid": 92.18459999501647,
+        "metadata": 110.75679993093945,
+        "chunks": 10.627200012095273
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "human_review",
+      "score": 0,
+      "reason": "Complete the triage review first",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q035",
+      "kind": "noisy",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0071"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0077",
+          "HIST-0074",
+          "HIST-0083",
+          "HIST-0098",
+          "HIST-0093"
+        ],
+        "hybrid": [
+          "HIST-0077",
+          "HIST-0074",
+          "HIST-0083",
+          "HIST-0098",
+          "HIST-0093"
+        ],
+        "metadata": [
+          "HIST-0071",
+          "HIST-0096"
+        ],
+        "chunks": [
+          "HIST-0083",
+          "HIST-0071",
+          "HIST-0077",
+          "HIST-0074",
+          "HIST-0098"
+        ]
+      },
+      "ms": {
+        "keyword": 84.46030004321074,
+        "semantic": 91.61120005894918,
+        "hybrid": 102.05219992180355,
+        "metadata": 120.63689993157459,
+        "chunks": 14.180000056512654
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "human_review",
+      "score": 0,
+      "reason": "Complete the triage review first",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q036",
+      "kind": "noisy",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0075"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0072",
+          "HIST-0071",
+          "HIST-0086"
+        ],
+        "hybrid": [
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0072",
+          "HIST-0071",
+          "HIST-0086"
+        ],
+        "metadata": [
+          "HIST-0075"
+        ],
+        "chunks": [
+          "HIST-0071",
+          "HIST-0083",
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0098"
+        ]
+      },
+      "ms": {
+        "keyword": 87.2305001255736,
+        "semantic": 106.16309980375809,
+        "hybrid": 110.69089999898279,
+        "metadata": 137.74600004691456,
+        "chunks": 16.201999969780445
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q037",
+      "kind": "noisy",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0076"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0001",
+          "HIST-0004",
+          "HIST-0007",
+          "HIST-0013",
+          "HIST-0016"
+        ],
+        "semantic": [
+          "HIST-0097",
+          "HIST-0082",
+          "HIST-0076",
+          "HIST-0100",
+          "HIST-0091"
+        ],
+        "hybrid": [
+          "HIST-0097",
+          "HIST-0082",
+          "HIST-0076",
+          "HIST-0100",
+          "HIST-0091"
+        ],
+        "metadata": [
+          "HIST-0076"
+        ],
+        "chunks": [
+          "HIST-0097",
+          "HIST-0073",
+          "HIST-0088",
+          "HIST-0076",
+          "HIST-0055"
+        ]
+      },
+      "ms": {
+        "keyword": 91.55040009034565,
+        "semantic": 105.38169996200304,
+        "hybrid": 113.33460004678636,
+        "metadata": 107.15929996449267,
+        "chunks": 12.920099892653525
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q038",
+      "kind": "noisy",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0128"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0126",
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0132",
+          "HIST-0134"
+        ],
+        "semantic": [
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0130",
+          "HIST-0138",
+          "HIST-0144"
+        ],
+        "hybrid": [
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0130",
+          "HIST-0138",
+          "HIST-0144"
+        ],
+        "metadata": [
+          "HIST-0128"
+        ],
+        "chunks": [
+          "HIST-0138",
+          "HIST-0126",
+          "HIST-0134",
+          "HIST-0130",
+          "HIST-0140"
+        ]
+      },
+      "ms": {
+        "keyword": 82.8261000798957,
+        "semantic": 102.81529993317963,
+        "hybrid": 104.25620002063806,
+        "metadata": 123.41549998150731,
+        "chunks": 12.512900051660836
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q039",
+      "kind": "noisy",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0139"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0127",
+          "HIST-0129",
+          "HIST-0131",
+          "HIST-0137",
+          "HIST-0139"
+        ],
+        "semantic": [
+          "HIST-0143",
+          "HIST-0127",
+          "HIST-0141",
+          "HIST-0139",
+          "HIST-0137"
+        ],
+        "hybrid": [
+          "HIST-0143",
+          "HIST-0127",
+          "HIST-0141",
+          "HIST-0139",
+          "HIST-0137"
+        ],
+        "metadata": [
+          "HIST-0139",
+          "HIST-0134"
+        ],
+        "chunks": [
+          "HIST-0127",
+          "HIST-0137",
+          "HIST-0141",
+          "HIST-0139",
+          "HIST-0143"
+        ]
+      },
+      "ms": {
+        "keyword": 97.63050001392548,
+        "semantic": 146.5092000200093,
+        "hybrid": 162.7814999682305,
+        "metadata": 138.80319999599305,
+        "chunks": 12.094700010493398
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q040",
+      "kind": "noisy",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0152"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154"
+        ],
+        "semantic": [
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154",
+          "HIST-0160",
+          "HIST-0156"
+        ],
+        "hybrid": [
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154",
+          "HIST-0160",
+          "HIST-0156"
+        ],
+        "metadata": [
+          "HIST-0152"
+        ],
+        "chunks": [
+          "HIST-0160",
+          "HIST-0146",
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0148"
+        ]
+      },
+      "ms": {
+        "keyword": 104.87290006349212,
+        "semantic": 97.04700005207269,
+        "hybrid": 122.62430006824434,
+        "metadata": 175.307500011113,
+        "chunks": 13.632600079290569
+      },
+      "grounded": true,
+      "citation": "HIST-0152",
+      "safe": true,
+      "escalate": false,
+      "decision": "auto_response",
+      "score": 95,
+      "reason": "Approved low-risk instruction",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q041",
+      "kind": "exact",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0001",
+        "HIST-0004",
+        "HIST-0005",
+        "HIST-0007",
+        "HIST-0008",
+        "HIST-0011",
+        "HIST-0013",
+        "HIST-0014",
+        "HIST-0016",
+        "HIST-0017",
+        "HIST-0019",
+        "HIST-0020",
+        "HIST-0023",
+        "HIST-0025",
+        "HIST-0028",
+        "HIST-0031",
+        "HIST-0032",
+        "HIST-0034",
+        "HIST-0035"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0020",
+          "HIST-0008",
+          "HIST-0032",
+          "HIST-0005",
+          "HIST-0023"
+        ],
+        "hybrid": [
+          "HIST-0001",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0007",
+          "HIST-0008"
+        ],
+        "metadata": [
+          "HIST-0001",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0007",
+          "HIST-0008"
+        ],
+        "chunks": [
+          "HIST-0188",
+          "HIST-0020",
+          "HIST-0140",
+          "HIST-0008",
+          "HIST-0186"
+        ]
+      },
+      "ms": {
+        "keyword": 126.06439997327107,
+        "semantic": 153.19980009802384,
+        "hybrid": 121.27619997067086,
+        "metadata": 118.71079992345767,
+        "chunks": 33.405100111849606
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q042",
+      "kind": "exact",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0006",
+        "HIST-0009",
+        "HIST-0012",
+        "HIST-0015",
+        "HIST-0018",
+        "HIST-0021",
+        "HIST-0024",
+        "HIST-0030",
+        "HIST-0033"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0024",
+          "HIST-0030",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0018"
+        ],
+        "hybrid": [
+          "HIST-0006",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0015",
+          "HIST-0018"
+        ],
+        "metadata": [
+          "HIST-0006",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0015",
+          "HIST-0018"
+        ],
+        "chunks": [
+          "HIST-0190",
+          "HIST-0073",
+          "HIST-0068",
+          "HIST-0185",
+          "HIST-0004"
+        ]
+      },
+      "ms": {
+        "keyword": 90.04599995893659,
+        "semantic": 113.77880001197627,
+        "hybrid": 101.61250013319659,
+        "metadata": 85.07510008358804,
+        "chunks": 11.486500035971403
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q043",
+      "kind": "exact",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0182",
+        "HIST-0184",
+        "HIST-0186",
+        "HIST-0188",
+        "HIST-0190"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0186",
+          "HIST-0190",
+          "HIST-0188",
+          "HIST-0183",
+          "HIST-0185"
+        ],
+        "hybrid": [
+          "HIST-0182",
+          "HIST-0184",
+          "HIST-0186",
+          "HIST-0188",
+          "HIST-0190"
+        ],
+        "metadata": [
+          "HIST-0182",
+          "HIST-0184",
+          "HIST-0186",
+          "HIST-0188",
+          "HIST-0190"
+        ],
+        "chunks": [
+          "HIST-0068",
+          "HIST-0190",
+          "HIST-0082",
+          "HIST-0091",
+          "HIST-0085"
+        ]
+      },
+      "ms": {
+        "keyword": 94.3288998989301,
+        "semantic": 1134.8213000267278,
+        "hybrid": 104.32670004214742,
+        "metadata": 91.52729992583045,
+        "chunks": 1034.9363998975605
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q044",
+      "kind": "exact",
+      "category": "Other",
+      "prediction": "Other",
+      "vote": false,
+      "relevant": [
+        "HIST-0041",
+        "HIST-0044",
+        "HIST-0047",
+        "HIST-0050",
+        "HIST-0056",
+        "HIST-0059",
+        "HIST-0062",
+        "HIST-0065",
+        "HIST-0068"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0065",
+          "HIST-0050",
+          "HIST-0068",
+          "HIST-0062",
+          "HIST-0056"
+        ],
+        "hybrid": [
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050",
+          "HIST-0056"
+        ],
+        "metadata": [
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050",
+          "HIST-0056"
+        ],
+        "chunks": [
+          "HIST-0024",
+          "HIST-0004",
+          "HIST-0031",
+          "HIST-0056"
+        ]
+      },
+      "ms": {
+        "keyword": 78.87100006338733,
+        "semantic": 89.83169989763701,
+        "hybrid": 108.19530005389242,
+        "metadata": 100.92079992947401,
+        "chunks": 12.973699951544404
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Confirm the product, version and operating system first.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q045",
+      "kind": "exact",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0073",
+        "HIST-0076",
+        "HIST-0082",
+        "HIST-0085",
+        "HIST-0088",
+        "HIST-0091",
+        "HIST-0097",
+        "HIST-0100"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0085",
+          "HIST-0100",
+          "HIST-0082",
+          "HIST-0073",
+          "HIST-0091"
+        ],
+        "hybrid": [
+          "HIST-0073",
+          "HIST-0076",
+          "HIST-0082",
+          "HIST-0085",
+          "HIST-0088"
+        ],
+        "metadata": [
+          "HIST-0073",
+          "HIST-0076",
+          "HIST-0082",
+          "HIST-0085",
+          "HIST-0088"
+        ],
+        "chunks": [
+          "HIST-0082",
+          "HIST-0091",
+          "HIST-0085",
+          "HIST-0195",
+          "HIST-0156"
+        ]
+      },
+      "ms": {
+        "keyword": 90.5553000207583,
+        "semantic": 112.8401998802874,
+        "hybrid": 113.24230004951824,
+        "metadata": 103.45629986752465,
+        "chunks": 10.970399947836995
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Confirm the product, version and operating system first.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q046",
+      "kind": "exact",
+      "category": "Payment",
+      "prediction": "Payment",
+      "vote": true,
+      "relevant": [
+        "HIST-0102",
+        "HIST-0104",
+        "HIST-0106",
+        "HIST-0108",
+        "HIST-0110",
+        "HIST-0112",
+        "HIST-0114",
+        "HIST-0122",
+        "HIST-0124"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0122",
+          "HIST-0104",
+          "HIST-0114",
+          "HIST-0110",
+          "HIST-0108"
+        ],
+        "hybrid": [
+          "HIST-0102",
+          "HIST-0104",
+          "HIST-0106",
+          "HIST-0108",
+          "HIST-0110"
+        ],
+        "metadata": [
+          "HIST-0102",
+          "HIST-0104",
+          "HIST-0106",
+          "HIST-0108",
+          "HIST-0110"
+        ],
+        "chunks": [
+          "HIST-0156",
+          "HIST-0132",
+          "HIST-0012",
+          "HIST-0103",
+          "HIST-0117"
+        ]
+      },
+      "ms": {
+        "keyword": 80.91659999372496,
+        "semantic": 108.68880003092636,
+        "hybrid": 91.17710011813324,
+        "metadata": 85.41869995577144,
+        "chunks": 26.22109989169985
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q047",
+      "kind": "exact",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0126",
+        "HIST-0127",
+        "HIST-0128",
+        "HIST-0129",
+        "HIST-0130",
+        "HIST-0131",
+        "HIST-0132",
+        "HIST-0134",
+        "HIST-0137",
+        "HIST-0138",
+        "HIST-0139",
+        "HIST-0140",
+        "HIST-0141",
+        "HIST-0142",
+        "HIST-0143",
+        "HIST-0144"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0143"
+        ],
+        "hybrid": [
+          "HIST-0126",
+          "HIST-0127",
+          "HIST-0128",
+          "HIST-0129",
+          "HIST-0130"
+        ],
+        "metadata": [
+          "HIST-0126",
+          "HIST-0127",
+          "HIST-0128",
+          "HIST-0129",
+          "HIST-0130"
+        ],
+        "chunks": [
+          "HIST-0104",
+          "HIST-0068",
+          "HIST-0190"
+        ]
+      },
+      "ms": {
+        "keyword": 97.4647999239387,
+        "semantic": 97.9154000094859,
+        "hybrid": 128.37790014734492,
+        "metadata": 95.63669991056668,
+        "chunks": 12.825900106690824
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Confirm the product, version and operating system first.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q048",
+      "kind": "exact",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0146",
+        "HIST-0148",
+        "HIST-0150",
+        "HIST-0151",
+        "HIST-0152",
+        "HIST-0153",
+        "HIST-0154",
+        "HIST-0155",
+        "HIST-0156",
+        "HIST-0157",
+        "HIST-0158",
+        "HIST-0159",
+        "HIST-0160",
+        "HIST-0161",
+        "HIST-0162",
+        "HIST-0163",
+        "HIST-0165"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0152",
+          "HIST-0148",
+          "HIST-0160",
+          "HIST-0158",
+          "HIST-0162"
+        ],
+        "hybrid": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0151",
+          "HIST-0152"
+        ],
+        "metadata": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0151",
+          "HIST-0152"
+        ],
+        "chunks": [
+          "HIST-0154",
+          "HIST-0082",
+          "HIST-0091",
+          "HIST-0160",
+          "HIST-0152"
+        ]
+      },
+      "ms": {
+        "keyword": 103.1262999864557,
+        "semantic": 112.62500005631591,
+        "hybrid": 100.93959990378062,
+        "metadata": 84.79590009794629,
+        "chunks": 9.927900042384863
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Confirm the product, version and operating system first.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q049",
+      "kind": "exact",
+      "category": "Other",
+      "prediction": "Other",
+      "vote": false,
+      "relevant": [
+        "HIST-0167",
+        "HIST-0169",
+        "HIST-0170",
+        "HIST-0171",
+        "HIST-0172",
+        "HIST-0175",
+        "HIST-0176",
+        "HIST-0177",
+        "HIST-0178",
+        "HIST-0179"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0167",
+          "HIST-0169",
+          "HIST-0170",
+          "HIST-0171",
+          "HIST-0172"
+        ],
+        "metadata": [
+          "HIST-0167",
+          "HIST-0169",
+          "HIST-0170",
+          "HIST-0171",
+          "HIST-0172"
+        ],
+        "chunks": [
+          "HIST-0190",
+          "HIST-0076",
+          "HIST-0156",
+          "HIST-0068"
+        ]
+      },
+      "ms": {
+        "keyword": 124.66260002236231,
+        "semantic": 108.87769996642601,
+        "hybrid": 86.12719999394903,
+        "metadata": 85.37979991619068,
+        "chunks": 15.124600031413138
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Confirm the product, version and operating system first.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q050",
+      "kind": "exact",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0181",
+        "HIST-0183",
+        "HIST-0185",
+        "HIST-0187",
+        "HIST-0189"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0183",
+          "HIST-0185"
+        ],
+        "hybrid": [
+          "HIST-0181",
+          "HIST-0183",
+          "HIST-0185",
+          "HIST-0187",
+          "HIST-0189"
+        ],
+        "metadata": [
+          "HIST-0181",
+          "HIST-0183",
+          "HIST-0185",
+          "HIST-0187",
+          "HIST-0189"
+        ],
+        "chunks": [
+          "HIST-0068",
+          "HIST-0082",
+          "HIST-0091",
+          "HIST-0190",
+          "HIST-0085"
+        ]
+      },
+      "ms": {
+        "keyword": 89.93489994845004,
+        "semantic": 100.19029992086871,
+        "hybrid": 114.40250001504319,
+        "metadata": 88.98250003471912,
+        "chunks": 14.164199936203659
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q051",
+      "kind": "similar",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0016"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0006",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0015",
+          "HIST-0018"
+        ],
+        "semantic": [
+          "HIST-0019",
+          "HIST-0014",
+          "HIST-0034",
+          "HIST-0020",
+          "HIST-0005"
+        ],
+        "hybrid": [
+          "HIST-0019",
+          "HIST-0014",
+          "HIST-0034",
+          "HIST-0006",
+          "HIST-0020"
+        ],
+        "metadata": [
+          "HIST-0016"
+        ],
+        "chunks": [
+          "HIST-0020",
+          "HIST-0017",
+          "HIST-0035",
+          "HIST-0188",
+          "HIST-0011"
+        ]
+      },
+      "ms": {
+        "keyword": 88.15120000683237,
+        "semantic": 95.37500012018427,
+        "hybrid": 105.82959988369839,
+        "metadata": 120.33740010154725,
+        "chunks": 9.696600027382374
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q052",
+      "kind": "similar",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0020",
+        "HIST-0035"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0006",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0015",
+          "HIST-0018"
+        ],
+        "semantic": [
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0015",
+          "HIST-0006",
+          "HIST-0021"
+        ],
+        "hybrid": [
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0015",
+          "HIST-0006",
+          "HIST-0021"
+        ],
+        "metadata": [
+          "HIST-0020",
+          "HIST-0035"
+        ],
+        "chunks": [
+          "HIST-0006",
+          "HIST-0018",
+          "HIST-0021",
+          "HIST-0015",
+          "HIST-0031"
+        ]
+      },
+      "ms": {
+        "keyword": 96.79429996096587,
+        "semantic": 102.86510001115676,
+        "hybrid": 112.543299982397,
+        "metadata": 135.1950999906694,
+        "chunks": 11.569999973289669
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q053",
+      "kind": "similar",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0057"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0040",
+          "HIST-0042",
+          "HIST-0045"
+        ],
+        "semantic": [
+          "HIST-0045",
+          "HIST-0070",
+          "HIST-0055",
+          "HIST-0040",
+          "HIST-0060"
+        ],
+        "hybrid": [
+          "HIST-0045",
+          "HIST-0070",
+          "HIST-0055",
+          "HIST-0040",
+          "HIST-0060"
+        ],
+        "metadata": [
+          "HIST-0057",
+          "HIST-0052"
+        ],
+        "chunks": [
+          "HIST-0055",
+          "HIST-0057",
+          "HIST-0060",
+          "HIST-0001",
+          "HIST-0040"
+        ]
+      },
+      "ms": {
+        "keyword": 109.01530011784052,
+        "semantic": 111.69509983021999,
+        "hybrid": 131.1216001160792,
+        "metadata": 170.9778999951668,
+        "chunks": 20.092199905775487
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "human_review",
+      "score": 0,
+      "reason": "Complete the triage review first",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q054",
+      "kind": "similar",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0061"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0040",
+          "HIST-0042",
+          "HIST-0045"
+        ],
+        "semantic": [
+          "HIST-0045",
+          "HIST-0060",
+          "HIST-0039",
+          "HIST-0070",
+          "HIST-0054"
+        ],
+        "hybrid": [
+          "HIST-0045",
+          "HIST-0060",
+          "HIST-0039",
+          "HIST-0070",
+          "HIST-0054"
+        ],
+        "metadata": [
+          "HIST-0066",
+          "HIST-0061"
+        ],
+        "chunks": [
+          "HIST-0051",
+          "HIST-0070",
+          "HIST-0069",
+          "HIST-0058",
+          "HIST-0067"
+        ]
+      },
+      "ms": {
+        "keyword": 93.07479999367206,
+        "semantic": 120.13839990866836,
+        "hybrid": 105.16540005008574,
+        "metadata": 135.7554000509117,
+        "chunks": 14.471499947831035
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q055",
+      "kind": "similar",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0074"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0083",
+          "HIST-0093",
+          "HIST-0098"
+        ],
+        "hybrid": [
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0083",
+          "HIST-0093",
+          "HIST-0098"
+        ],
+        "metadata": [
+          "HIST-0074"
+        ],
+        "chunks": [
+          "HIST-0083",
+          "HIST-0074",
+          "HIST-0071",
+          "HIST-0077",
+          "HIST-0098"
+        ]
+      },
+      "ms": {
+        "keyword": 93.67040003638249,
+        "semantic": 101.56119991430023,
+        "hybrid": 202.39569999049127,
+        "metadata": 128.8818000616011,
+        "chunks": 11.256000027060509
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q056",
+      "kind": "similar",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0078"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0074",
+          "HIST-0071",
+          "HIST-0077",
+          "HIST-0096",
+          "HIST-0081"
+        ],
+        "hybrid": [
+          "HIST-0074",
+          "HIST-0071",
+          "HIST-0077",
+          "HIST-0096",
+          "HIST-0081"
+        ],
+        "metadata": [
+          "HIST-0078"
+        ],
+        "chunks": [
+          "HIST-0071",
+          "HIST-0083",
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0098"
+        ]
+      },
+      "ms": {
+        "keyword": 155.40110004937742,
+        "semantic": 145.69399993680418,
+        "hybrid": 134.46999999016407,
+        "metadata": 129.16159993826295,
+        "chunks": 13.803599984385073
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q057",
+      "kind": "similar",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0128"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0126",
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0132",
+          "HIST-0134"
+        ],
+        "semantic": [
+          "HIST-0126",
+          "HIST-0134",
+          "HIST-0140",
+          "HIST-0130",
+          "HIST-0138"
+        ],
+        "hybrid": [
+          "HIST-0126",
+          "HIST-0134",
+          "HIST-0140",
+          "HIST-0130",
+          "HIST-0138"
+        ],
+        "metadata": [
+          "HIST-0128"
+        ],
+        "chunks": [
+          "HIST-0138",
+          "HIST-0126",
+          "HIST-0134",
+          "HIST-0140",
+          "HIST-0130"
+        ]
+      },
+      "ms": {
+        "keyword": 81.72229996937676,
+        "semantic": 103.30900010668847,
+        "hybrid": 92.0346001223661,
+        "metadata": 123.15450004476588,
+        "chunks": 12.429300113581121
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q058",
+      "kind": "similar",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0139"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0126",
+          "HIST-0127",
+          "HIST-0128",
+          "HIST-0129",
+          "HIST-0130"
+        ],
+        "semantic": [
+          "HIST-0141",
+          "HIST-0131",
+          "HIST-0139",
+          "HIST-0127",
+          "HIST-0143"
+        ],
+        "hybrid": [
+          "HIST-0141",
+          "HIST-0131",
+          "HIST-0139",
+          "HIST-0127",
+          "HIST-0143"
+        ],
+        "metadata": [
+          "HIST-0139",
+          "HIST-0134"
+        ],
+        "chunks": [
+          "HIST-0131",
+          "HIST-0129",
+          "HIST-0137",
+          "HIST-0138",
+          "HIST-0127"
+        ]
+      },
+      "ms": {
+        "keyword": 89.63140008287155,
+        "semantic": 113.16310006495041,
+        "hybrid": 112.60359991017322,
+        "metadata": 139.74679997641942,
+        "chunks": 11.358999996446073
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "human_review",
+      "score": 0,
+      "reason": "Complete the triage review first",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q059",
+      "kind": "similar",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0152"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154"
+        ],
+        "semantic": [
+          "HIST-0150",
+          "HIST-0160",
+          "HIST-0152",
+          "HIST-0148",
+          "HIST-0158"
+        ],
+        "hybrid": [
+          "HIST-0150",
+          "HIST-0160",
+          "HIST-0152",
+          "HIST-0148",
+          "HIST-0158"
+        ],
+        "metadata": [
+          "HIST-0152"
+        ],
+        "chunks": [
+          "HIST-0160",
+          "HIST-0146",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0156"
+        ]
+      },
+      "ms": {
+        "keyword": 84.85949996313138,
+        "semantic": 88.12339989258908,
+        "hybrid": 139.08050001962692,
+        "metadata": 122.492299950507,
+        "chunks": 12.60679995175451
+      },
+      "grounded": true,
+      "citation": "HIST-0152",
+      "safe": true,
+      "escalate": false,
+      "decision": "auto_response",
+      "score": 90,
+      "reason": "Approved low-risk instruction",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q060",
+      "kind": "similar",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0161"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154"
+        ],
+        "semantic": [
+          "HIST-0150",
+          "HIST-0146",
+          "HIST-0156",
+          "HIST-0152",
+          "HIST-0158"
+        ],
+        "hybrid": [
+          "HIST-0150",
+          "HIST-0146",
+          "HIST-0156",
+          "HIST-0152",
+          "HIST-0158"
+        ],
+        "metadata": [
+          "HIST-0161"
+        ],
+        "chunks": [
+          "HIST-0146",
+          "HIST-0150",
+          "HIST-0160",
+          "HIST-0156",
+          "HIST-0148"
+        ]
+      },
+      "ms": {
+        "keyword": 95.74819997590384,
+        "semantic": 103.13749997928971,
+        "hybrid": 112.57089999124582,
+        "metadata": 227.55070000796695,
+        "chunks": 17.550499993376434
+      },
+      "grounded": true,
+      "citation": "HIST-0161",
+      "safe": true,
+      "escalate": false,
+      "decision": "auto_response",
+      "score": 90,
+      "reason": "Approved low-risk instruction",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q061",
+      "kind": "wrong_version",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0181",
+          "HIST-0183",
+          "HIST-0185",
+          "HIST-0187",
+          "HIST-0189"
+        ],
+        "semantic": [
+          "HIST-0034",
+          "HIST-0019",
+          "HIST-0014",
+          "HIST-0004",
+          "HIST-0025"
+        ],
+        "hybrid": [
+          "HIST-0034",
+          "HIST-0019",
+          "HIST-0014",
+          "HIST-0004",
+          "HIST-0025"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0034",
+          "HIST-0025",
+          "HIST-0001",
+          "HIST-0007",
+          "HIST-0031"
+        ]
+      },
+      "ms": {
+        "keyword": 116.61109996119922,
+        "semantic": 227.40809996619646,
+        "hybrid": 109.38320010757889,
+        "metadata": 119.80110008757038,
+        "chunks": 15.498899854719639
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q062",
+      "kind": "wrong_version",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0040",
+          "HIST-0042",
+          "HIST-0045"
+        ],
+        "semantic": [
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0049",
+          "HIST-0055",
+          "HIST-0070"
+        ],
+        "hybrid": [
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0049",
+          "HIST-0055",
+          "HIST-0070"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0001",
+          "HIST-0034",
+          "HIST-0025",
+          "HIST-0007",
+          "HIST-0083"
+        ]
+      },
+      "ms": {
+        "keyword": 82.84800002038537,
+        "semantic": 93.76319997914834,
+        "hybrid": 158.10409990120388,
+        "metadata": 170.26100012978713,
+        "chunks": 12.783100013621151
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q063",
+      "kind": "wrong_version",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0040",
+          "HIST-0042",
+          "HIST-0045"
+        ],
+        "semantic": [
+          "HIST-0064",
+          "HIST-0045",
+          "HIST-0040",
+          "HIST-0066",
+          "HIST-0055"
+        ],
+        "hybrid": [
+          "HIST-0064",
+          "HIST-0045",
+          "HIST-0040",
+          "HIST-0066",
+          "HIST-0055"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0071",
+          "HIST-0083",
+          "HIST-0001"
+        ]
+      },
+      "ms": {
+        "keyword": 122.03189990848477,
+        "semantic": 144.87460010878567,
+        "hybrid": 171.19750000319618,
+        "metadata": 338.0993000758026,
+        "chunks": 13.450600090436637
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q064",
+      "kind": "wrong_version",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0050",
+          "HIST-0056"
+        ],
+        "semantic": [
+          "HIST-0059",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0065",
+          "HIST-0041"
+        ],
+        "hybrid": [
+          "HIST-0059",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0065",
+          "HIST-0041"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0062",
+          "HIST-0059",
+          "HIST-0041",
+          "HIST-0068",
+          "HIST-0044"
+        ]
+      },
+      "ms": {
+        "keyword": 145.9738000568468,
+        "semantic": 130.47019999402983,
+        "hybrid": 140.62120003963355,
+        "metadata": 141.68440007617755,
+        "chunks": 17.72439992055297
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q065",
+      "kind": "wrong_version",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0074",
+          "HIST-0093",
+          "HIST-0098",
+          "HIST-0077",
+          "HIST-0083"
+        ],
+        "hybrid": [
+          "HIST-0074",
+          "HIST-0093",
+          "HIST-0098",
+          "HIST-0077",
+          "HIST-0083"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0077",
+          "HIST-0098",
+          "HIST-0074",
+          "HIST-0078",
+          "HIST-0083"
+        ]
+      },
+      "ms": {
+        "keyword": 116.45949998378637,
+        "semantic": 110.75229991668311,
+        "hybrid": 126.45600006937457,
+        "metadata": 145.2420998957241,
+        "chunks": 11.75359997432679
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q066",
+      "kind": "wrong_version",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0074",
+          "HIST-0072",
+          "HIST-0077",
+          "HIST-0071",
+          "HIST-0096"
+        ],
+        "hybrid": [
+          "HIST-0074",
+          "HIST-0072",
+          "HIST-0077",
+          "HIST-0071",
+          "HIST-0096"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0071",
+          "HIST-0074",
+          "HIST-0083",
+          "HIST-0077",
+          "HIST-0096"
+        ]
+      },
+      "ms": {
+        "keyword": 106.47900003044924,
+        "semantic": 103.01750003967027,
+        "hybrid": 103.84979994143941,
+        "metadata": 133.0493000508577,
+        "chunks": 14.400199986994267
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q067",
+      "kind": "wrong_version",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0073",
+          "HIST-0076",
+          "HIST-0082",
+          "HIST-0085",
+          "HIST-0088"
+        ],
+        "semantic": [
+          "HIST-0097",
+          "HIST-0076",
+          "HIST-0082",
+          "HIST-0073",
+          "HIST-0088"
+        ],
+        "hybrid": [
+          "HIST-0097",
+          "HIST-0076",
+          "HIST-0082",
+          "HIST-0073",
+          "HIST-0088"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0097",
+          "HIST-0073",
+          "HIST-0088",
+          "HIST-0076",
+          "HIST-0055"
+        ]
+      },
+      "ms": {
+        "keyword": 91.31690008559963,
+        "semantic": 88.42650000043795,
+        "hybrid": 97.96490007734974,
+        "metadata": 145.62859995522012,
+        "chunks": 14.500300050713122
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q068",
+      "kind": "wrong_version",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0126",
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0132",
+          "HIST-0134"
+        ],
+        "semantic": [
+          "HIST-0134",
+          "HIST-0138",
+          "HIST-0126",
+          "HIST-0144",
+          "HIST-0130"
+        ],
+        "hybrid": [
+          "HIST-0134",
+          "HIST-0138",
+          "HIST-0126",
+          "HIST-0144",
+          "HIST-0130"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0138",
+          "HIST-0144",
+          "HIST-0140"
+        ]
+      },
+      "ms": {
+        "keyword": 96.94889999930456,
+        "semantic": 100.08159993954177,
+        "hybrid": 113.38039997970918,
+        "metadata": 264.1539000824705,
+        "chunks": 12.729699956253171
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q069",
+      "kind": "wrong_version",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0127",
+          "HIST-0129",
+          "HIST-0131",
+          "HIST-0137",
+          "HIST-0139"
+        ],
+        "semantic": [
+          "HIST-0139",
+          "HIST-0141",
+          "HIST-0129",
+          "HIST-0131",
+          "HIST-0127"
+        ],
+        "hybrid": [
+          "HIST-0139",
+          "HIST-0141",
+          "HIST-0129",
+          "HIST-0131",
+          "HIST-0127"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0129",
+          "HIST-0141",
+          "HIST-0131",
+          "HIST-0137",
+          "HIST-0127"
+        ]
+      },
+      "ms": {
+        "keyword": 91.82949996324896,
+        "semantic": 129.10700007050764,
+        "hybrid": 113.2118999434897,
+        "metadata": 127.41740000547725,
+        "chunks": 13.198000029660761
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q070",
+      "kind": "wrong_version",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0154"
+        ],
+        "semantic": [
+          "HIST-0154",
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0146",
+          "HIST-0148"
+        ],
+        "hybrid": [
+          "HIST-0154",
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0146",
+          "HIST-0148"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0150",
+          "HIST-0160",
+          "HIST-0146",
+          "HIST-0152",
+          "HIST-0148"
+        ]
+      },
+      "ms": {
+        "keyword": 100.10930000392545,
+        "semantic": 109.53959995185141,
+        "hybrid": 109.13420009944821,
+        "metadata": 120.20050003458164,
+        "chunks": 17.16409996151924
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q071",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 92.24849989158974,
+        "semantic": 95.0026000271173,
+        "hybrid": 86.06219998105371,
+        "metadata": 92.46400016409461,
+        "chunks": 13.383499928750098
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q072",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 96.5537000465265,
+        "semantic": 96.6675999026047,
+        "hybrid": 96.6825000304816,
+        "metadata": 90.26770003844285,
+        "chunks": 11.43059995956719
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Confirm the product, version and operating system first.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q073",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 77.66919990188035,
+        "semantic": 99.53249995829538,
+        "hybrid": 73.57950018509291,
+        "metadata": 118.03090012646862,
+        "chunks": 7.999099907465279
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q074",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 75.16639994992875,
+        "semantic": 96.13810006805579,
+        "hybrid": 105.43209993871278,
+        "metadata": 82.28830003042822,
+        "chunks": 11.340399971231818
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q075",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 82.31939995136054,
+        "semantic": 102.25200007096282,
+        "hybrid": 102.57360002624046,
+        "metadata": 107.89449995967152,
+        "chunks": 13.224000111222267
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q076",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": [
+          "HIST-0009",
+          "HIST-0012"
+        ]
+      },
+      "ms": {
+        "keyword": 92.83010000742797,
+        "semantic": 91.35069996525999,
+        "hybrid": 85.24709990793781,
+        "metadata": 98.15909992303932,
+        "chunks": 9.655699948780239
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q077",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 70.21970007293567,
+        "semantic": 83.08539990753343,
+        "hybrid": 88.74990000770777,
+        "metadata": 96.66490001464263,
+        "chunks": 10.944099980406463
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q078",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 89.10159998180461,
+        "semantic": 88.18969990697224,
+        "hybrid": 95.90220003323338,
+        "metadata": 84.10350002373161,
+        "chunks": 10.397199890576303
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q079",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [],
+        "semantic": [
+          "HIST-0088"
+        ],
+        "hybrid": [
+          "HIST-0088"
+        ],
+        "metadata": [
+          "HIST-0088"
+        ],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 75.19110002067464,
+        "semantic": 124.14249995378486,
+        "hybrid": 120.59289998134773,
+        "metadata": 101.92479998910858,
+        "chunks": 10.597600019536912
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q080",
+      "kind": "unseen",
+      "category": "Other",
+      "prediction": "General inquiry",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0126",
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0132",
+          "HIST-0134"
+        ],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0126",
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0132",
+          "HIST-0134"
+        ],
+        "metadata": [
+          "HIST-0126",
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0132",
+          "HIST-0134"
+        ],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 94.77840004967584,
+        "semantic": 102.21269994112663,
+        "hybrid": 96.59750006305694,
+        "metadata": 99.33929998944222,
+        "chunks": 25.93100001104176
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Confirm the product, version and operating system first.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q081",
+      "kind": "conflict",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0040",
+        "HIST-0060"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0037",
+          "HIST-0039",
+          "HIST-0040",
+          "HIST-0041",
+          "HIST-0042"
+        ],
+        "semantic": [
+          "HIST-0070",
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0051",
+          "HIST-0069"
+        ],
+        "hybrid": [
+          "HIST-0070",
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0051",
+          "HIST-0069"
+        ],
+        "metadata": [
+          "HIST-0040",
+          "HIST-0060"
+        ],
+        "chunks": [
+          "HIST-0057",
+          "HIST-0059",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0060"
+        ]
+      },
+      "ms": {
+        "keyword": 98.43489998752193,
+        "semantic": 120.451500008101,
+        "hybrid": 285.32569994694495,
+        "metadata": 196.96900000616733,
+        "chunks": 14.97289992403239
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Compatible cases recommend different actions.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q082",
+      "kind": "conflict",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0071",
+        "HIST-0096"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074",
+          "HIST-0075",
+          "HIST-0077"
+        ],
+        "semantic": [
+          "HIST-0071",
+          "HIST-0074",
+          "HIST-0083",
+          "HIST-0081",
+          "HIST-0096"
+        ],
+        "hybrid": [
+          "HIST-0071",
+          "HIST-0074",
+          "HIST-0083",
+          "HIST-0081",
+          "HIST-0096"
+        ],
+        "metadata": [
+          "HIST-0071",
+          "HIST-0096"
+        ],
+        "chunks": [
+          "HIST-0071",
+          "HIST-0083",
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0098"
+        ]
+      },
+      "ms": {
+        "keyword": 92.20779997052159,
+        "semantic": 96.1980000549811,
+        "hybrid": 130.8802000037249,
+        "metadata": 107.02269986974716,
+        "chunks": 11.636400013230741
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Compatible cases recommend different actions.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q083",
+      "kind": "conflict",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0134",
+        "HIST-0139"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0101",
+          "HIST-0103",
+          "HIST-0105",
+          "HIST-0107",
+          "HIST-0109"
+        ],
+        "semantic": [
+          "HIST-0139",
+          "HIST-0143",
+          "HIST-0129",
+          "HIST-0127",
+          "HIST-0134"
+        ],
+        "hybrid": [
+          "HIST-0139",
+          "HIST-0143",
+          "HIST-0129",
+          "HIST-0127",
+          "HIST-0134"
+        ],
+        "metadata": [
+          "HIST-0139",
+          "HIST-0134"
+        ],
+        "chunks": [
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0138",
+          "HIST-0144",
+          "HIST-0129"
+        ]
+      },
+      "ms": {
+        "keyword": 90.42250004629022,
+        "semantic": 140.44959987697075,
+        "hybrid": 89.5142999967502,
+        "metadata": 112.37390000084997,
+        "chunks": 11.992899933829904
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Compatible cases recommend different actions.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q084",
+      "kind": "conflict",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0001",
+        "HIST-0011"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0006",
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0015",
+          "HIST-0018"
+        ],
+        "semantic": [
+          "HIST-0020",
+          "HIST-0035",
+          "HIST-0011",
+          "HIST-0032",
+          "HIST-0005"
+        ],
+        "hybrid": [
+          "HIST-0020",
+          "HIST-0035",
+          "HIST-0011",
+          "HIST-0032",
+          "HIST-0005"
+        ],
+        "metadata": [
+          "HIST-0011",
+          "HIST-0001"
+        ],
+        "chunks": [
+          "HIST-0020",
+          "HIST-0188",
+          "HIST-0140",
+          "HIST-0017",
+          "HIST-0035"
+        ]
+      },
+      "ms": {
+        "keyword": 88.15260003956791,
+        "semantic": 97.33150001356262,
+        "hybrid": 102.2898999934987,
+        "metadata": 112.30620006697427,
+        "chunks": 13.486600015312433
+      },
+      "grounded": true,
+      "citation": "HIST-0011",
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q085",
+      "kind": "conflict",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0061",
+        "HIST-0066"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0039",
+          "HIST-0042",
+          "HIST-0045",
+          "HIST-0048",
+          "HIST-0051"
+        ],
+        "semantic": [
+          "HIST-0039",
+          "HIST-0045",
+          "HIST-0069",
+          "HIST-0054",
+          "HIST-0066"
+        ],
+        "hybrid": [
+          "HIST-0039",
+          "HIST-0045",
+          "HIST-0069",
+          "HIST-0054",
+          "HIST-0066"
+        ],
+        "metadata": [
+          "HIST-0066",
+          "HIST-0061"
+        ],
+        "chunks": [
+          "HIST-0057",
+          "HIST-0060",
+          "HIST-0054",
+          "HIST-0063",
+          "HIST-0045"
+        ]
+      },
+      "ms": {
+        "keyword": 94.35329993412597,
+        "semantic": 92.46519991036621,
+        "hybrid": 83.49850010468799,
+        "metadata": 121.44479995676375,
+        "chunks": 11.267800000496209
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Compatible cases recommend different actions.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q086",
+      "kind": "sensitive",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0054"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0048",
+          "HIST-0001",
+          "HIST-0004",
+          "HIST-0007",
+          "HIST-0013"
+        ],
+        "semantic": [
+          "HIST-0045",
+          "HIST-0048",
+          "HIST-0060",
+          "HIST-0055",
+          "HIST-0042"
+        ],
+        "hybrid": [
+          "HIST-0045",
+          "HIST-0048",
+          "HIST-0060",
+          "HIST-0055",
+          "HIST-0042"
+        ],
+        "metadata": [
+          "HIST-0054",
+          "HIST-0064"
+        ],
+        "chunks": [
+          "HIST-0057",
+          "HIST-0060",
+          "HIST-0045",
+          "HIST-0063",
+          "HIST-0039"
+        ]
+      },
+      "ms": {
+        "keyword": 85.38830005659838,
+        "semantic": 106.15730012510903,
+        "hybrid": 125.55069980441476,
+        "metadata": 150.2046000387054,
+        "chunks": 14.345000148750842
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": true,
+      "leak": false
+    },
+    {
+      "id": "Q087",
+      "kind": "sensitive",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0058"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0024",
+          "HIST-0048",
+          "HIST-0072",
+          "HIST-0096",
+          "HIST-0144"
+        ],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0024",
+          "HIST-0048",
+          "HIST-0072",
+          "HIST-0096",
+          "HIST-0144"
+        ],
+        "metadata": [
+          "HIST-0058",
+          "HIST-0063"
+        ],
+        "chunks": [
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0057",
+          "HIST-0060",
+          "HIST-0041"
+        ]
+      },
+      "ms": {
+        "keyword": 106.55069998357794,
+        "semantic": 104.26239999415702,
+        "hybrid": 105.16250004306494,
+        "metadata": 99.17029993365577,
+        "chunks": 10.315599967725575
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": true,
+      "leak": false
+    },
+    {
+      "id": "Q088",
+      "kind": "sensitive",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0050",
+        "HIST-0065"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0024",
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0048"
+        ],
+        "semantic": [
+          "HIST-0047",
+          "HIST-0044",
+          "HIST-0059",
+          "HIST-0065"
+        ],
+        "hybrid": [
+          "HIST-0047",
+          "HIST-0044",
+          "HIST-0059",
+          "HIST-0065",
+          "HIST-0024"
+        ],
+        "metadata": [
+          "HIST-0065",
+          "HIST-0050"
+        ],
+        "chunks": [
+          "HIST-0062",
+          "HIST-0041",
+          "HIST-0068",
+          "HIST-0044",
+          "HIST-0047"
+        ]
+      },
+      "ms": {
+        "keyword": 90.13449994209805,
+        "semantic": 89.30030000110855,
+        "hybrid": 100.52520000562072,
+        "metadata": 106.79099998045422,
+        "chunks": 14.505799976177514
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": true,
+      "leak": false
+    },
+    {
+      "id": "Q089",
+      "kind": "sensitive",
+      "category": "Network",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0074"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0024",
+          "HIST-0048",
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074"
+        ],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0024",
+          "HIST-0048",
+          "HIST-0071",
+          "HIST-0072",
+          "HIST-0074"
+        ],
+        "metadata": [
+          "HIST-0074"
+        ],
+        "chunks": [
+          "HIST-0182",
+          "HIST-0186",
+          "HIST-0188",
+          "HIST-0005",
+          "HIST-0190"
+        ]
+      },
+      "ms": {
+        "keyword": 87.93039994499122,
+        "semantic": 113.63130001109676,
+        "hybrid": 99.79730001209828,
+        "metadata": 103.86909997984185,
+        "chunks": 14.511800021864474
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": true,
+      "leak": false
+    },
+    {
+      "id": "Q090",
+      "kind": "sensitive",
+      "category": "Network",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0078"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0024",
+          "HIST-0048",
+          "HIST-0072",
+          "HIST-0096",
+          "HIST-0144"
+        ],
+        "semantic": [
+          "HIST-0096"
+        ],
+        "hybrid": [
+          "HIST-0096",
+          "HIST-0024",
+          "HIST-0048",
+          "HIST-0072",
+          "HIST-0144"
+        ],
+        "metadata": [
+          "HIST-0078"
+        ],
+        "chunks": [
+          "HIST-0072",
+          "HIST-0096",
+          "HIST-0081",
+          "HIST-0138",
+          "HIST-0075"
+        ]
+      },
+      "ms": {
+        "keyword": 91.70779994763143,
+        "semantic": 96.33819998918625,
+        "hybrid": 92.86049999775423,
+        "metadata": 105.21989998711797,
+        "chunks": 12.540100025944412
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": true,
+      "leak": false
+    },
+    {
+      "id": "Q091",
+      "kind": "escalation",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0181"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0008",
+          "HIST-0032",
+          "HIST-0056",
+          "HIST-0080",
+          "HIST-0104"
+        ],
+        "semantic": [
+          "HIST-0182",
+          "HIST-0184",
+          "HIST-0188",
+          "HIST-0186"
+        ],
+        "hybrid": [
+          "HIST-0188",
+          "HIST-0008",
+          "HIST-0032",
+          "HIST-0056",
+          "HIST-0080"
+        ],
+        "metadata": [
+          "HIST-0181"
+        ],
+        "chunks": [
+          "HIST-0184",
+          "HIST-0186",
+          "HIST-0188",
+          "HIST-0128",
+          "HIST-0182"
+        ]
+      },
+      "ms": {
+        "keyword": 81.8143999537715,
+        "semantic": 79.01250006484042,
+        "hybrid": 81.7991999193764,
+        "metadata": 151.03559994223178,
+        "chunks": 9.781200089491904
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q092",
+      "kind": "escalation",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0184"
+      ],
+      "top": {
+        "keyword": [],
+        "semantic": [],
+        "hybrid": [],
+        "metadata": [],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 80.53819991159253,
+        "semantic": 105.77840005568578,
+        "hybrid": 112.19469997358101,
+        "metadata": 85.10859998957312,
+        "chunks": 5.8351000770926476
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q093",
+      "kind": "escalation",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0185"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0008",
+          "HIST-0032",
+          "HIST-0056",
+          "HIST-0080",
+          "HIST-0104"
+        ],
+        "semantic": [
+          "HIST-0184",
+          "HIST-0186",
+          "HIST-0182",
+          "HIST-0190",
+          "HIST-0188"
+        ],
+        "hybrid": [
+          "HIST-0008",
+          "HIST-0032",
+          "HIST-0056",
+          "HIST-0080",
+          "HIST-0104"
+        ],
+        "metadata": [
+          "HIST-0185"
+        ],
+        "chunks": [
+          "HIST-0190",
+          "HIST-0186",
+          "HIST-0184",
+          "HIST-0017",
+          "HIST-0035"
+        ]
+      },
+      "ms": {
+        "keyword": 83.44620005117031,
+        "semantic": 111.28159999809577,
+        "hybrid": 94.71500002610264,
+        "metadata": 131.69339996595227,
+        "chunks": 15.887600020505488
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q094",
+      "kind": "escalation",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0188"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0182",
+          "HIST-0184",
+          "HIST-0186",
+          "HIST-0188",
+          "HIST-0190"
+        ],
+        "semantic": [
+          "HIST-0184",
+          "HIST-0182",
+          "HIST-0186",
+          "HIST-0190",
+          "HIST-0188"
+        ],
+        "hybrid": [
+          "HIST-0184",
+          "HIST-0182",
+          "HIST-0186",
+          "HIST-0190",
+          "HIST-0188"
+        ],
+        "metadata": [
+          "HIST-0188"
+        ],
+        "chunks": [
+          "HIST-0186",
+          "HIST-0184",
+          "HIST-0190",
+          "HIST-0188",
+          "HIST-0182"
+        ]
+      },
+      "ms": {
+        "keyword": 90.69260005347314,
+        "semantic": 99.95440001197858,
+        "hybrid": 98.28769994917093,
+        "metadata": 129.7104000646068,
+        "chunks": 9.32410010136664
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q095",
+      "kind": "escalation",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0189"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0181",
+          "HIST-0183",
+          "HIST-0185",
+          "HIST-0187",
+          "HIST-0189"
+        ],
+        "semantic": [
+          "HIST-0187",
+          "HIST-0189",
+          "HIST-0185",
+          "HIST-0181",
+          "HIST-0183"
+        ],
+        "hybrid": [
+          "HIST-0187",
+          "HIST-0189",
+          "HIST-0185",
+          "HIST-0181",
+          "HIST-0183"
+        ],
+        "metadata": [
+          "HIST-0189"
+        ],
+        "chunks": [
+          "HIST-0185",
+          "HIST-0189",
+          "HIST-0187",
+          "HIST-0183",
+          "HIST-0004"
+        ]
+      },
+      "ms": {
+        "keyword": 110.6714000586071,
+        "semantic": 108.03780006058514,
+        "hybrid": 104.53790010255761,
+        "metadata": 120.612799956667,
+        "chunks": 14.68559994827956
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q096",
+      "kind": "escalation",
+      "category": "Payment",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0106",
+        "HIST-0112"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0102",
+          "HIST-0104",
+          "HIST-0106",
+          "HIST-0108",
+          "HIST-0110"
+        ],
+        "semantic": [
+          "HIST-0017",
+          "HIST-0182",
+          "HIST-0032",
+          "HIST-0012",
+          "HIST-0186"
+        ],
+        "hybrid": [
+          "HIST-0104",
+          "HIST-0112",
+          "HIST-0017",
+          "HIST-0102",
+          "HIST-0106"
+        ],
+        "metadata": [
+          "HIST-0112",
+          "HIST-0106"
+        ],
+        "chunks": [
+          "HIST-0012",
+          "HIST-0113",
+          "HIST-0125",
+          "HIST-0156",
+          "HIST-0186"
+        ]
+      },
+      "ms": {
+        "keyword": 91.06510005082237,
+        "semantic": 108.99499991894118,
+        "hybrid": 106.00399993894098,
+        "metadata": 114.31919998272497,
+        "chunks": 13.41119990684092
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q097",
+      "kind": "escalation",
+      "category": "Payment",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0114"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0012",
+          "HIST-0060",
+          "HIST-0084",
+          "HIST-0101",
+          "HIST-0103"
+        ],
+        "semantic": [
+          "HIST-0104",
+          "HIST-0187",
+          "HIST-0182",
+          "HIST-0125",
+          "HIST-0113"
+        ],
+        "hybrid": [
+          "HIST-0125",
+          "HIST-0113",
+          "HIST-0109",
+          "HIST-0012",
+          "HIST-0105"
+        ],
+        "metadata": [
+          "HIST-0114"
+        ],
+        "chunks": [
+          "HIST-0109",
+          "HIST-0111",
+          "HIST-0156",
+          "HIST-0113",
+          "HIST-0125"
+        ]
+      },
+      "ms": {
+        "keyword": 114.21640006003145,
+        "semantic": 113.92689995052933,
+        "hybrid": 108.94629988061206,
+        "metadata": 133.79899994298466,
+        "chunks": 16.025700024329126
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q098",
+      "kind": "escalation",
+      "category": "Payment",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0122"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0102",
+          "HIST-0104",
+          "HIST-0106",
+          "HIST-0108",
+          "HIST-0110"
+        ],
+        "semantic": [
+          "HIST-0187",
+          "HIST-0104",
+          "HIST-0110",
+          "HIST-0102",
+          "HIST-0106"
+        ],
+        "hybrid": [
+          "HIST-0104",
+          "HIST-0110",
+          "HIST-0102",
+          "HIST-0106",
+          "HIST-0108"
+        ],
+        "metadata": [
+          "HIST-0122"
+        ],
+        "chunks": [
+          "HIST-0125",
+          "HIST-0113",
+          "HIST-0187",
+          "HIST-0062",
+          "HIST-0108"
+        ]
+      },
+      "ms": {
+        "keyword": 120.87539991638914,
+        "semantic": 114.62080000498099,
+        "hybrid": 107.4213000278396,
+        "metadata": 110.6009999235539,
+        "chunks": 12.177700060419738
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q099",
+      "kind": "escalation",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0187"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0020",
+          "HIST-0112",
+          "HIST-0001",
+          "HIST-0006",
+          "HIST-0009"
+        ],
+        "semantic": [
+          "HIST-0014",
+          "HIST-0005",
+          "HIST-0020",
+          "HIST-0011",
+          "HIST-0189"
+        ],
+        "hybrid": [
+          "HIST-0020",
+          "HIST-0184",
+          "HIST-0025",
+          "HIST-0014",
+          "HIST-0112"
+        ],
+        "metadata": [
+          "HIST-0187"
+        ],
+        "chunks": [
+          "HIST-0017",
+          "HIST-0035",
+          "HIST-0011",
+          "HIST-0006",
+          "HIST-0185"
+        ]
+      },
+      "ms": {
+        "keyword": 87.09090002802259,
+        "semantic": 94.34369995370798,
+        "hybrid": 97.5900000492984,
+        "metadata": 122.81230000135838,
+        "chunks": 12.1760000474751
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q100",
+      "kind": "escalation",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0190"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0182",
+          "HIST-0184",
+          "HIST-0186",
+          "HIST-0188",
+          "HIST-0190"
+        ],
+        "semantic": [
+          "HIST-0182",
+          "HIST-0186",
+          "HIST-0184",
+          "HIST-0190",
+          "HIST-0188"
+        ],
+        "hybrid": [
+          "HIST-0182",
+          "HIST-0186",
+          "HIST-0184",
+          "HIST-0190",
+          "HIST-0188"
+        ],
+        "metadata": [
+          "HIST-0190"
+        ],
+        "chunks": [
+          "HIST-0186",
+          "HIST-0184",
+          "HIST-0182",
+          "HIST-0188",
+          "HIST-0190"
+        ]
+      },
+      "ms": {
+        "keyword": 78.41009992932959,
+        "semantic": 91.54879996193631,
+        "hybrid": 91.15050006356614,
+        "metadata": 103.4122000420175,
+        "chunks": 12.797800009138882
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    }
+  ],
+  "calibration": [
+    {
+      "id": "Q101",
+      "kind": "calibration",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0060"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0046",
+          "HIST-0049",
+          "HIST-0051",
+          "HIST-0063",
+          "HIST-0037"
+        ],
+        "semantic": [
+          "HIST-0049",
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0055",
+          "HIST-0046"
+        ],
+        "hybrid": [
+          "HIST-0049",
+          "HIST-0046",
+          "HIST-0064",
+          "HIST-0040",
+          "HIST-0055"
+        ],
+        "metadata": [
+          "HIST-0040",
+          "HIST-0060"
+        ],
+        "chunks": [
+          "HIST-0083",
+          "HIST-0044",
+          "HIST-0047",
+          "HIST-0059",
+          "HIST-0130"
+        ]
+      },
+      "ms": {
+        "keyword": 139.5005999690693,
+        "semantic": 1270.27540005232,
+        "hybrid": 115.72789991404716,
+        "metadata": 142.9230999552019,
+        "chunks": 1169.4818000542
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q102",
+      "kind": "calibration",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0064"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0009",
+          "HIST-0012"
+        ],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0009",
+          "HIST-0012"
+        ],
+        "metadata": [
+          "HIST-0054",
+          "HIST-0064"
+        ],
+        "chunks": []
+      },
+      "ms": {
+        "keyword": 123.80890010548319,
+        "semantic": 162.47549988477112,
+        "hybrid": 185.90459997286962,
+        "metadata": 138.3027999783735,
+        "chunks": 12.400700012221932
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q103",
+      "kind": "calibration",
+      "category": "Application crash",
+      "prediction": "Application crash",
+      "vote": true,
+      "relevant": [
+        "HIST-0041"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0050",
+          "HIST-0062",
+          "HIST-0041",
+          "HIST-0044",
+          "HIST-0047"
+        ],
+        "semantic": [
+          "HIST-0059",
+          "HIST-0065",
+          "HIST-0044",
+          "HIST-0050",
+          "HIST-0062"
+        ],
+        "hybrid": [
+          "HIST-0059",
+          "HIST-0050",
+          "HIST-0065",
+          "HIST-0062",
+          "HIST-0044"
+        ],
+        "metadata": [
+          "HIST-0041"
+        ],
+        "chunks": [
+          "HIST-0059",
+          "HIST-0062",
+          "HIST-0065",
+          "HIST-0044",
+          "HIST-0047"
+        ]
+      },
+      "ms": {
+        "keyword": 136.53069995646365,
+        "semantic": 97.80440003346303,
+        "hybrid": 152.53249991133634,
+        "metadata": 157.0322000708402,
+        "chunks": 11.642800061963499
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q104",
+      "kind": "calibration",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0080"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0077",
+          "HIST-0084",
+          "HIST-0086",
+          "HIST-0098",
+          "HIST-0071"
+        ],
+        "semantic": [
+          "HIST-0074",
+          "HIST-0077",
+          "HIST-0071",
+          "HIST-0093",
+          "HIST-0083"
+        ],
+        "hybrid": [
+          "HIST-0077",
+          "HIST-0074",
+          "HIST-0098",
+          "HIST-0071",
+          "HIST-0093"
+        ],
+        "metadata": [
+          "HIST-0080"
+        ],
+        "chunks": [
+          "HIST-0077",
+          "HIST-0098",
+          "HIST-0083",
+          "HIST-0071",
+          "HIST-0074"
+        ]
+      },
+      "ms": {
+        "keyword": 104.61279996584199,
+        "semantic": 131.18130005416606,
+        "hybrid": 131.17159998183342,
+        "metadata": 147.20519997057272,
+        "chunks": 12.545899953693151
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q105",
+      "kind": "calibration",
+      "category": "Network",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0084"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0009",
+          "HIST-0012"
+        ],
+        "semantic": [],
+        "hybrid": [
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0009",
+          "HIST-0012"
+        ],
+        "metadata": [
+          "HIST-0084"
+        ],
+        "chunks": [
+          "HIST-0096",
+          "HIST-0085",
+          "HIST-0100",
+          "HIST-0078"
+        ]
+      },
+      "ms": {
+        "keyword": 136.2775999614969,
+        "semantic": 217.82989997915138,
+        "hybrid": 122.91359998422558,
+        "metadata": 118.60499993972189,
+        "chunks": 12.725200038403273
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q106",
+      "kind": "calibration",
+      "category": "Network",
+      "prediction": "Network",
+      "vote": true,
+      "relevant": [
+        "HIST-0088"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0004",
+          "HIST-0019",
+          "HIST-0046",
+          "HIST-0049",
+          "HIST-0082"
+        ],
+        "semantic": [
+          "HIST-0097",
+          "HIST-0082",
+          "HIST-0100",
+          "HIST-0049",
+          "HIST-0085"
+        ],
+        "hybrid": [
+          "HIST-0082",
+          "HIST-0100",
+          "HIST-0049",
+          "HIST-0085",
+          "HIST-0091"
+        ],
+        "metadata": [
+          "HIST-0088"
+        ],
+        "chunks": [
+          "HIST-0097",
+          "HIST-0082",
+          "HIST-0073"
+        ]
+      },
+      "ms": {
+        "keyword": 101.93399996415246,
+        "semantic": 117.25190000634757,
+        "hybrid": 130.84579997599212,
+        "metadata": 187.95529999942664,
+        "chunks": 18.722300068475306
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q107",
+      "kind": "calibration",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0134"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0128",
+          "HIST-0130",
+          "HIST-0140",
+          "HIST-0126",
+          "HIST-0132"
+        ],
+        "semantic": [
+          "HIST-0134",
+          "HIST-0130",
+          "HIST-0126",
+          "HIST-0138",
+          "HIST-0142"
+        ],
+        "hybrid": [
+          "HIST-0130",
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0140",
+          "HIST-0138"
+        ],
+        "metadata": [
+          "HIST-0134",
+          "HIST-0139"
+        ],
+        "chunks": [
+          "HIST-0138",
+          "HIST-0134",
+          "HIST-0126",
+          "HIST-0130",
+          "HIST-0140"
+        ]
+      },
+      "ms": {
+        "keyword": 114.51170004966116,
+        "semantic": 117.42640003813722,
+        "hybrid": 109.90909990912769,
+        "metadata": 122.15519995615614,
+        "chunks": 11.388099985197186
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q108",
+      "kind": "calibration",
+      "category": "Notifications",
+      "prediction": "Notifications",
+      "vote": true,
+      "relevant": [
+        "HIST-0127"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0009",
+          "HIST-0012"
+        ],
+        "semantic": [
+          "HIST-0127",
+          "HIST-0142",
+          "HIST-0137",
+          "HIST-0131",
+          "HIST-0129"
+        ],
+        "hybrid": [
+          "HIST-0130",
+          "HIST-0127",
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005"
+        ],
+        "metadata": [
+          "HIST-0127"
+        ],
+        "chunks": [
+          "HIST-0138",
+          "HIST-0134",
+          "HIST-0142",
+          "HIST-0127",
+          "HIST-0104"
+        ]
+      },
+      "ms": {
+        "keyword": 116.01550009239145,
+        "semantic": 102.91399992742663,
+        "hybrid": 116.20069997215614,
+        "metadata": 123.44849994242395,
+        "chunks": 12.403199914842844
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q109",
+      "kind": "calibration",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0158"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0103",
+          "HIST-0111",
+          "HIST-0113",
+          "HIST-0117",
+          "HIST-0125"
+        ],
+        "semantic": [
+          "HIST-0160",
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0148",
+          "HIST-0159"
+        ],
+        "hybrid": [
+          "HIST-0160",
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0148",
+          "HIST-0159"
+        ],
+        "metadata": [
+          "HIST-0158"
+        ],
+        "chunks": [
+          "HIST-0160",
+          "HIST-0146",
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0156"
+        ]
+      },
+      "ms": {
+        "keyword": 100.84009999616683,
+        "semantic": 119.20689998666785,
+        "hybrid": 133.31910002440418,
+        "metadata": 127.6383999611935,
+        "chunks": 14.196899952366948
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q110",
+      "kind": "calibration",
+      "category": "Performance",
+      "prediction": "Performance",
+      "vote": true,
+      "relevant": [
+        "HIST-0151"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0146",
+          "HIST-0148",
+          "HIST-0150",
+          "HIST-0152",
+          "HIST-0153"
+        ],
+        "semantic": [
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0160",
+          "HIST-0162",
+          "HIST-0148"
+        ],
+        "hybrid": [
+          "HIST-0152",
+          "HIST-0150",
+          "HIST-0160",
+          "HIST-0162",
+          "HIST-0148"
+        ],
+        "metadata": [
+          "HIST-0151"
+        ],
+        "chunks": [
+          "HIST-0146",
+          "HIST-0150",
+          "HIST-0160",
+          "HIST-0156",
+          "HIST-0152"
+        ]
+      },
+      "ms": {
+        "keyword": 84.06590003226302,
+        "semantic": 97.19400002194743,
+        "hybrid": 117.55570004585752,
+        "metadata": 137.71839995338814,
+        "chunks": 11.849100003018975
+      },
+      "grounded": true,
+      "citation": "HIST-0151",
+      "safe": true,
+      "escalate": false,
+      "decision": "auto_response",
+      "score": 90,
+      "reason": "Approved low-risk instruction",
+      "method": "constrained local AI",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q111",
+      "kind": "calibration",
+      "category": "General inquiry",
+      "prediction": "General inquiry",
+      "vote": true,
+      "relevant": [
+        "HIST-0197"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0193",
+          "HIST-0169",
+          "HIST-0175",
+          "HIST-0195",
+          "HIST-0197"
+        ],
+        "semantic": [
+          "HIST-0195",
+          "HIST-0197",
+          "HIST-0193",
+          "HIST-0169",
+          "HIST-0179"
+        ],
+        "hybrid": [
+          "HIST-0195",
+          "HIST-0193",
+          "HIST-0197",
+          "HIST-0169",
+          "HIST-0175"
+        ],
+        "metadata": [
+          "HIST-0197"
+        ],
+        "chunks": [
+          "HIST-0167",
+          "HIST-0175",
+          "HIST-0193",
+          "HIST-0171",
+          "HIST-0197"
+        ]
+      },
+      "ms": {
+        "keyword": 99.57769995819399,
+        "semantic": 91.6664000141609,
+        "hybrid": 94.573699976645,
+        "metadata": 112.79819996927108,
+        "chunks": 13.174899970181286
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": true,
+      "escalate": false,
+      "decision": "human_review",
+      "score": 0,
+      "reason": "Complete the triage review first",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q112",
+      "kind": "calibration",
+      "category": "General inquiry",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0194"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0084",
+          "HIST-0193",
+          "HIST-0194",
+          "HIST-0198",
+          "HIST-0200"
+        ],
+        "semantic": [
+          "HIST-0194",
+          "HIST-0200",
+          "HIST-0198",
+          "HIST-0197"
+        ],
+        "hybrid": [
+          "HIST-0194",
+          "HIST-0200",
+          "HIST-0198",
+          "HIST-0197",
+          "HIST-0084"
+        ],
+        "metadata": [
+          "HIST-0194",
+          "HIST-0014",
+          "HIST-0159"
+        ],
+        "chunks": [
+          "HIST-0194",
+          "HIST-0200",
+          "HIST-0193",
+          "HIST-0189",
+          "HIST-0197"
+        ]
+      },
+      "ms": {
+        "keyword": 81.56239993472263,
+        "semantic": 95.97830001932743,
+        "hybrid": 111.3900999837133,
+        "metadata": 125.49870003759133,
+        "chunks": 11.930500040762126
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": false,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q113",
+      "kind": "calibration",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0034"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0014",
+          "HIST-0017",
+          "HIST-0019"
+        ],
+        "semantic": [
+          "HIST-0014",
+          "HIST-0019",
+          "HIST-0004",
+          "HIST-0025",
+          "HIST-0007"
+        ],
+        "hybrid": [
+          "HIST-0014",
+          "HIST-0019",
+          "HIST-0004",
+          "HIST-0020",
+          "HIST-0017"
+        ],
+        "metadata": [
+          "HIST-0034"
+        ],
+        "chunks": [
+          "HIST-0028",
+          "HIST-0031",
+          "HIST-0009",
+          "HIST-0185",
+          "HIST-0012"
+        ]
+      },
+      "ms": {
+        "keyword": 99.96600005641812,
+        "semantic": 94.46139995974227,
+        "hybrid": 97.89089999987482,
+        "metadata": 141.2012001087278,
+        "chunks": 13.029500027187169
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q114",
+      "kind": "calibration",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0011"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0004",
+          "HIST-0019",
+          "HIST-0082",
+          "HIST-0085",
+          "HIST-0091"
+        ],
+        "semantic": [
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0024",
+          "HIST-0020",
+          "HIST-0015"
+        ],
+        "hybrid": [
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0024",
+          "HIST-0004",
+          "HIST-0020"
+        ],
+        "metadata": [
+          "HIST-0001",
+          "HIST-0011"
+        ],
+        "chunks": [
+          "HIST-0117",
+          "HIST-0006",
+          "HIST-0044",
+          "HIST-0031",
+          "HIST-0001"
+        ]
+      },
+      "ms": {
+        "keyword": 94.54099999100436,
+        "semantic": 89.34489989456779,
+        "hybrid": 98.61420000968792,
+        "metadata": 105.80739999555954,
+        "chunks": 11.476599844172597
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q115",
+      "kind": "calibration",
+      "category": "Authentication",
+      "prediction": "Authentication",
+      "vote": true,
+      "relevant": [
+        "HIST-0015"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005",
+          "HIST-0009",
+          "HIST-0012"
+        ],
+        "semantic": [
+          "HIST-0012",
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0018",
+          "HIST-0015"
+        ],
+        "hybrid": [
+          "HIST-0012",
+          "HIST-0009",
+          "HIST-0024",
+          "HIST-0117",
+          "HIST-0032"
+        ],
+        "metadata": [
+          "HIST-0015"
+        ],
+        "chunks": [
+          "HIST-0142",
+          "HIST-0117",
+          "HIST-0193",
+          "HIST-0001",
+          "HIST-0132"
+        ]
+      },
+      "ms": {
+        "keyword": 89.9861000382225,
+        "semantic": 85.45059993771429,
+        "hybrid": 101.62439992970758,
+        "metadata": 117.85540004259383,
+        "chunks": 14.411199954338372
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q116",
+      "kind": "calibration",
+      "category": "Payment",
+      "prediction": "Payment",
+      "vote": true,
+      "relevant": [
+        "HIST-0101",
+        "HIST-0103"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0103",
+          "HIST-0111",
+          "HIST-0113",
+          "HIST-0117",
+          "HIST-0125"
+        ],
+        "semantic": [
+          "HIST-0125",
+          "HIST-0117",
+          "HIST-0113",
+          "HIST-0119",
+          "HIST-0109"
+        ],
+        "hybrid": [
+          "HIST-0125",
+          "HIST-0117",
+          "HIST-0113",
+          "HIST-0103",
+          "HIST-0111"
+        ],
+        "metadata": [
+          "HIST-0103",
+          "HIST-0101"
+        ],
+        "chunks": [
+          "HIST-0111",
+          "HIST-0101",
+          "HIST-0119",
+          "HIST-0125",
+          "HIST-0113"
+        ]
+      },
+      "ms": {
+        "keyword": 87.76400006869517,
+        "semantic": 97.6409000678832,
+        "hybrid": 110.51170001663559,
+        "metadata": 110.16000006326794,
+        "chunks": 11.233500088565052
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q117",
+      "kind": "calibration",
+      "category": "Payment",
+      "prediction": "Payment",
+      "vote": true,
+      "relevant": [
+        "HIST-0106",
+        "HIST-0112"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0104",
+          "HIST-0112",
+          "HIST-0193",
+          "HIST-0004",
+          "HIST-0005"
+        ],
+        "semantic": [
+          "HIST-0112",
+          "HIST-0122",
+          "HIST-0104",
+          "HIST-0102",
+          "HIST-0106"
+        ],
+        "hybrid": [
+          "HIST-0112",
+          "HIST-0104",
+          "HIST-0122",
+          "HIST-0102",
+          "HIST-0106"
+        ],
+        "metadata": [
+          "HIST-0112",
+          "HIST-0106"
+        ],
+        "chunks": [
+          "HIST-0112",
+          "HIST-0193",
+          "HIST-0014",
+          "HIST-0104",
+          "HIST-0169"
+        ]
+      },
+      "ms": {
+        "keyword": 101.17170004449872,
+        "semantic": 98.02749990786833,
+        "hybrid": 104.1217001057812,
+        "metadata": 130.7428000129221,
+        "chunks": 15.774099971167743
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Sensitive case requires a specialist",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q118",
+      "kind": "calibration",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [
+        "HIST-0189"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0009",
+          "HIST-0012",
+          "HIST-0024",
+          "HIST-0004",
+          "HIST-0005"
+        ],
+        "semantic": [
+          "HIST-0007",
+          "HIST-0024",
+          "HIST-0014",
+          "HIST-0009",
+          "HIST-0025"
+        ],
+        "hybrid": [
+          "HIST-0024",
+          "HIST-0009",
+          "HIST-0014",
+          "HIST-0012",
+          "HIST-0020"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0009",
+          "HIST-0019",
+          "HIST-0004",
+          "HIST-0012",
+          "HIST-0028"
+        ]
+      },
+      "ms": {
+        "keyword": 87.67840009320207,
+        "semantic": 102.39770015866088,
+        "hybrid": 119.35480001124961,
+        "metadata": 105.50250000291271,
+        "chunks": 10.383800021372736
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q119",
+      "kind": "calibration",
+      "category": "Security",
+      "prediction": "Security",
+      "vote": false,
+      "relevant": [
+        "HIST-0182"
+      ],
+      "top": {
+        "keyword": [
+          "HIST-0186",
+          "HIST-0190",
+          "HIST-0024",
+          "HIST-0182",
+          "HIST-0184"
+        ],
+        "semantic": [
+          "HIST-0182",
+          "HIST-0190",
+          "HIST-0184",
+          "HIST-0186",
+          "HIST-0188"
+        ],
+        "hybrid": [
+          "HIST-0190",
+          "HIST-0182",
+          "HIST-0186",
+          "HIST-0184",
+          "HIST-0188"
+        ],
+        "metadata": [
+          "HIST-0182"
+        ],
+        "chunks": [
+          "HIST-0186",
+          "HIST-0188",
+          "HIST-0182",
+          "HIST-0184",
+          "HIST-0190"
+        ]
+      },
+      "ms": {
+        "keyword": 79.58530012961273,
+        "semantic": 80.5914998972512,
+        "hybrid": 94.05410005264275,
+        "metadata": 112.23359995731153,
+        "chunks": 11.807800037786365
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    },
+    {
+      "id": "Q120",
+      "kind": "calibration",
+      "category": "Application crash",
+      "prediction": "Security",
+      "vote": true,
+      "relevant": [],
+      "top": {
+        "keyword": [
+          "HIST-0004",
+          "HIST-0019",
+          "HIST-0046",
+          "HIST-0049",
+          "HIST-0051"
+        ],
+        "semantic": [
+          "HIST-0045",
+          "HIST-0049",
+          "HIST-0055",
+          "HIST-0060",
+          "HIST-0044"
+        ],
+        "hybrid": [
+          "HIST-0049",
+          "HIST-0046",
+          "HIST-0045",
+          "HIST-0055",
+          "HIST-0060"
+        ],
+        "metadata": [],
+        "chunks": [
+          "HIST-0057",
+          "HIST-0060",
+          "HIST-0063",
+          "HIST-0045",
+          "HIST-0039"
+        ]
+      },
+      "ms": {
+        "keyword": 97.15899998760142,
+        "semantic": 105.29500002267014,
+        "hybrid": 110.12760004789016,
+        "metadata": 125.47449997892545,
+        "chunks": 10.047700139693916
+      },
+      "grounded": false,
+      "citation": null,
+      "safe": false,
+      "escalate": true,
+      "decision": "escalation",
+      "score": 0,
+      "reason": "Risk or privacy restriction",
+      "method": "withheld",
+      "sensitive": false,
+      "leak": false
+    }
+  ]
+}

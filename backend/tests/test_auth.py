@@ -25,6 +25,9 @@ def test_missing():
     ("invalid", "/auth/me", 401),
     ("missing", "/auth/me", 403),
     ("outage", "/auth/me", 503),
+    ("bad_identity", "/admin/access", 503),
+    ("bad_profiles", "/admin/access", 503),
+    ("wrong_owner", "/admin/access", 403),
     ("customer", "/auth/me", 200),
     ("customer", "/admin/access", 403),
     ("agent", "/admin/access", 403),
@@ -38,8 +41,14 @@ def test_access(monkeypatch, role, path, status):
                 return httpx.Response(401)
             if role == "outage":
                 return httpx.Response(500)
+            if role == "bad_identity":
+                return httpx.Response(200, json={"id": 42})
             return httpx.Response(200, json={"id": uid, "user_metadata": {"role": "admin"}})
         assert request.url.params["id"] == "eq." + uid
+        if role == "bad_profiles":
+            return httpx.Response(200, json={"role": "admin"})
+        if role == "wrong_owner":
+            return httpx.Response(200, json=[{"id": uid[:-1]+"2", "role": "admin", "full_name": None}])
         rows = [] if role == "missing" else [{"id": uid, "role": role, "full_name": None}]
         return httpx.Response(200, json=rows)
 

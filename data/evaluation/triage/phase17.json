@@ -1,0 +1,22 @@
+[
+  ["My calendar reminders stopped buzzing", "Notifications"],
+  ["Network keeps droppping on my commute", "Network"],
+  ["The app exits on load after the last patch", "Application crash"],
+  ["A blank window appears and disappears", "Application crash"],
+  ["Where can I edit the display language?", "General inquiry"],
+  ["Report list is choppy when moving down", "Performance"],
+  ["Sync is disabled while travelling", "Network"],
+  ["I cannot log in after resetting the password", "Authentication"],
+  ["Please refund my yearly subscription", "Payment"],
+  ["Unrecognized device signed into my workspace", "Security"],
+  ["Someone is using my account from overseas", "Security"],
+  ["The card payment was not mine", "Payment"],
+  ["The application is slow even after a reboot", "Performance"],
+  ["No push messages arrive overnight", "Notifications"],
+  ["Projector has a blue line across the lens", "Other"],
+  ["Nothing seems quite right today", "Other"],
+  ["The screen goes black after a minute", "Other"],
+  ["My USB microphone hisses", "Other"],
+  ["The aplication crahses on the first tap", "Application crash"],
+  ["ERR_504", "Other"]
+]

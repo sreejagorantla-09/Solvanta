@@ -10,7 +10,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
 from app.api.retrieval import RetrievalStore
 from app.api.sanitization import private
-from app.rag.generation.pipeline import VERSION, Suggestion, candidates, compose, context, stop
+from app.rag.generation.pipeline import VERSION, Clarification, Suggestion, candidates, compose, context, stop
 from app.rag.retrieval.pipeline import rank
 from app.rag.triage.pipeline import VERSION as TRIAGE
 from app.repositories.sanitization import PrivacyStore
@@ -75,7 +75,7 @@ async def suggest(target: UUID,store: Session):
               "exact","adjustment","reasons")
         hits=[{k:r[k] for k in keys} for r in top]
     assessment=decide(snap,result,selected)
-    if assessment["decision"]=="escalation" and result.reply:
+    if assessment["decision"]=="escalation" and (result.reply or isinstance(result, Clarification)):
         result=stop("escalated",assessment["reason"])
     return await store.job("save",target,expected=snap["revision"],payload=result.model_dump(),
                            hits=hits,assessment=assessment)

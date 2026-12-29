@@ -186,3 +186,18 @@ Exercise — open and cancel the close dialog on a resolved test ticket. Check t
 2. Which fields might be missing from a real complaint, and how could you measure their impact?
 
 Exercise — rehearse the [five-minute demo](DEMO_SCRIPT.md). Explain one retrieval miss and defend one design decision using the [interview guide](INTERVIEW_PREPARATION.md).
+
+## Phase 17 · Triage and clarification
+
+1. Why might a ticket classified as Other still be routed to a security specialist?
+2. Why does reducing escalations tell us little about resolution time?
+3. What could change if more tickets lacked product versions?
+
+Exercise — compare one case that moved to agent review and one that stayed with a specialist in the [two reports](PHASE17.md). Explain why neither should receive an automatic answer.
+
+## Phase 18 · Local review
+
+1. Why must the API verify permissions even when React hides every admin link?
+2. Why can parallel dashboard reads improve waiting time without reducing query count?
+
+Exercise — follow the missing identity and wrong profile tests in [test_auth.py](../backend/tests/test_auth.py). Explain why one returns 503 and the other returns 403.

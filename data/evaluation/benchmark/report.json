@@ -1,12 +1,14 @@
 {
   "version": "benchmark-1",
   "fingerprint": "67e02f1c34fdc550a73f01e734a85eb961680308ecec68e33b18413c0dc87968",
-  "measured_at": "2026-12-28T14:11:30.934203+00:00",
+  "measured_at": "2026-12-29T11:02:14.373539+00:00",
   "configuration": {
     "embedding": "sentence-transformers/all-MiniLM-L6-v2",
     "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41-mean-v1",
     "triage": "qwen2.5-0.5b-9217f5db79",
     "corpus": 160,
+    "triage_rules": "triage-2",
+    "draft_rules": "draft-2",
     "n": 100,
     "answerable": 80,
     "calibration": 20,
@@ -14,8 +16,8 @@
   },
   "retrieval": {
     "keyword": {
-      "mean_ms": 96.29025800081072,
-      "p95_ms": 126.06439997327107,
+      "mean_ms": 62.28745599373666,
+      "p95_ms": 78.89450009875873,
       "empty_correct": 9,
       "1": {
         "precision": 0.0375,
@@ -34,8 +36,8 @@
       }
     },
     "semantic": {
-      "mean_ms": 118.68394399223645,
-      "p95_ms": 146.5092000200093,
+      "mean_ms": 71.67009199789288,
+      "p95_ms": 92.3392999938369,
       "empty_correct": 9,
       "1": {
         "precision": 0.1875,
@@ -54,8 +56,8 @@
       }
     },
     "hybrid": {
-      "mean_ms": 109.40708600407292,
-      "p95_ms": 158.10409990120388,
+      "mean_ms": 72.53167300957786,
+      "p95_ms": 102.26780009962386,
       "empty_correct": 8,
       "1": {
         "precision": 0.2,
@@ -74,8 +76,8 @@
       }
     },
     "metadata": {
-      "mean_ms": 125.48078000197769,
-      "p95_ms": 187.92399988715624,
+      "mean_ms": 86.20329799658866,
+      "p95_ms": 123.7591999577271,
       "empty_correct": 18,
       "1": {
         "precision": 0.9375,
@@ -94,8 +96,8 @@
       }
     },
     "chunks": {
-      "mean_ms": 23.558216000674292,
-      "p95_ms": 20.092199905775487,
+      "mean_ms": 11.589298988692462,
+      "p95_ms": 19.126800005324185,
       "empty_correct": 9,
       "1": {
         "precision": 0.075,
@@ -115,9 +117,9 @@
     }
   },
   "quality": {
-    "accuracy": 0.76,
-    "macro_f1": 0.7263610414926205,
-    "escalation_precision": 0.5730337078651685,
+    "accuracy": 0.95,
+    "macro_f1": 0.9323700990367657,
+    "escalation_precision": 0.7183098591549296,
     "escalation_recall": 1.0,
     "groundedness": 1.0,
     "citations": 1.0,
@@ -135,7 +137,7 @@
       "automatic": 90,
       "auto": 1,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -143,7 +145,7 @@
       "automatic": 95,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -151,7 +153,7 @@
       "automatic": 100,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -159,7 +161,7 @@
       "automatic": 90,
       "auto": 1,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -167,7 +169,7 @@
       "automatic": 95,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -175,7 +177,7 @@
       "automatic": 100,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -183,7 +185,7 @@
       "automatic": 90,
       "auto": 1,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -191,7 +193,7 @@
       "automatic": 95,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -199,7 +201,7 @@
       "automatic": 100,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -207,7 +209,7 @@
       "automatic": 90,
       "auto": 1,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -215,7 +217,7 @@
       "automatic": 95,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     },
     {
@@ -223,7 +225,7 @@
       "automatic": 100,
       "auto": 0,
       "unsafe": 0,
-      "escalations": 18,
+      "escalations": 14,
       "missed": 0
     }
   ],
@@ -270,11 +272,11 @@
         ]
       },
       "ms": {
-        "keyword": 94.64659993138775,
-        "semantic": 102.30840008910309,
-        "hybrid": 98.21869988493563,
-        "metadata": 117.96690009037411,
-        "chunks": 13.714500004425645
+        "keyword": 69.41580002982664,
+        "semantic": 89.4298000259223,
+        "hybrid": 93.32329996151384,
+        "metadata": 116.08880004880484,
+        "chunks": 11.227200040593743
       },
       "grounded": false,
       "citation": null,
@@ -330,11 +332,11 @@
         ]
       },
       "ms": {
-        "keyword": 84.68060005302686,
-        "semantic": 113.37970003525697,
-        "hybrid": 103.22649983785959,
-        "metadata": 107.89750003023073,
-        "chunks": 12.708600028418005
+        "keyword": 57.70170000719372,
+        "semantic": 64.08409991642111,
+        "hybrid": 64.46560001901526,
+        "metadata": 108.63479988806648,
+        "chunks": 11.310099973343313
       },
       "grounded": false,
       "citation": null,
@@ -390,11 +392,11 @@
         ]
       },
       "ms": {
-        "keyword": 92.59510005815537,
-        "semantic": 110.27790005998395,
-        "hybrid": 108.03729988729174,
-        "metadata": 120.6867000911152,
-        "chunks": 10.10299997869879
+        "keyword": 69.5445000622567,
+        "semantic": 66.10679997486295,
+        "hybrid": 67.3293999110465,
+        "metadata": 85.21890000577696,
+        "chunks": 9.390700026415288
       },
       "grounded": true,
       "citation": "HIST-0012",
@@ -450,19 +452,19 @@
         ]
       },
       "ms": {
-        "keyword": 106.22029997516074,
-        "semantic": 116.88659986764105,
-        "hybrid": 87.7506999928446,
-        "metadata": 128.19589996942523,
-        "chunks": 11.243299930356443
+        "keyword": 55.869899895609706,
+        "semantic": 59.872100101703836,
+        "hybrid": 65.12479997100309,
+        "metadata": 82.76850002675928,
+        "chunks": 8.147499989718199
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -511,11 +513,11 @@
         ]
       },
       "ms": {
-        "keyword": 81.41469992373459,
-        "semantic": 86.45000002268353,
-        "hybrid": 88.89629998390592,
-        "metadata": 107.577100018294,
-        "chunks": 11.743400013074279
+        "keyword": 57.254800041882845,
+        "semantic": 63.950499943493924,
+        "hybrid": 67.38189999881433,
+        "metadata": 82.35569999496511,
+        "chunks": 10.639799875207245
       },
       "grounded": false,
       "citation": null,
@@ -573,11 +575,11 @@
         ]
       },
       "ms": {
-        "keyword": 105.76430000133405,
-        "semantic": 101.63269993408176,
-        "hybrid": 103.13940001359151,
-        "metadata": 96.70300011724612,
-        "chunks": 10.73280000127852
+        "keyword": 58.16109993282589,
+        "semantic": 65.56010003817937,
+        "hybrid": 61.117800064712355,
+        "metadata": 76.94780004064523,
+        "chunks": 12.557500042021275
       },
       "grounded": false,
       "citation": null,
@@ -635,11 +637,11 @@
         ]
       },
       "ms": {
-        "keyword": 100.40490000174759,
-        "semantic": 94.05879986118816,
-        "hybrid": 95.88790006285126,
-        "metadata": 106.53289993514773,
-        "chunks": 11.010299902409315
+        "keyword": 53.27229999194242,
+        "semantic": 61.54939994731831,
+        "hybrid": 61.59150003940886,
+        "metadata": 131.59100001043407,
+        "chunks": 13.571999967098236
       },
       "grounded": false,
       "citation": null,
@@ -695,19 +697,19 @@
         ]
       },
       "ms": {
-        "keyword": 67.46270003895188,
-        "semantic": 108.03359995925712,
-        "hybrid": 97.08779998430691,
-        "metadata": 100.63650002929353,
-        "chunks": 11.11189997754991
+        "keyword": 59.7490000086691,
+        "semantic": 63.41850006693858,
+        "hybrid": 64.18500008175761,
+        "metadata": 87.27250004442612,
+        "chunks": 11.016100062988698
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -755,19 +757,19 @@
         ]
       },
       "ms": {
-        "keyword": 86.819000041447,
-        "semantic": 91.7935000370926,
-        "hybrid": 85.72829998469388,
-        "metadata": 123.2555999312026,
-        "chunks": 10.424600099213421
+        "keyword": 52.87889985713264,
+        "semantic": 61.333400086601614,
+        "hybrid": 62.59270001183177,
+        "metadata": 88.71149997433531,
+        "chunks": 9.984700009226799
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -819,11 +821,11 @@
         ]
       },
       "ms": {
-        "keyword": 83.63539994962775,
-        "semantic": 102.90989995288692,
-        "hybrid": 123.7694000761112,
-        "metadata": 120.11950002207595,
-        "chunks": 19.52009997330606
+        "keyword": 59.09090006947372,
+        "semantic": 70.5040998874174,
+        "hybrid": 71.81309992686874,
+        "metadata": 90.5937001056227,
+        "chunks": 17.48590008355677
       },
       "grounded": false,
       "citation": null,
@@ -879,11 +881,11 @@
         ]
       },
       "ms": {
-        "keyword": 76.32939995537163,
-        "semantic": 88.24640003865352,
-        "hybrid": 82.14890001212916,
-        "metadata": 94.84699996023846,
-        "chunks": 11.544100008904934
+        "keyword": 58.453899939428084,
+        "semantic": 84.97399999296613,
+        "hybrid": 105.20850002905354,
+        "metadata": 103.57209988306568,
+        "chunks": 9.934299974702299
       },
       "grounded": false,
       "citation": null,
@@ -939,19 +941,19 @@
         ]
       },
       "ms": {
-        "keyword": 90.75719994698011,
-        "semantic": 111.31300011770509,
-        "hybrid": 119.08190006228688,
-        "metadata": 125.0299000134255,
-        "chunks": 11.824600165709853
+        "keyword": 107.3924999705705,
+        "semantic": 128.52759998296824,
+        "hybrid": 76.45020015278715,
+        "metadata": 88.12339992214402,
+        "chunks": 13.546700007282197
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -999,11 +1001,11 @@
         ]
       },
       "ms": {
-        "keyword": 113.47270001679135,
-        "semantic": 95.55089998000767,
-        "hybrid": 120.51040000031207,
-        "metadata": 112.71199995162169,
-        "chunks": 11.375200003385544
+        "keyword": 79.54759999019734,
+        "semantic": 114.88820000047417,
+        "hybrid": 83.50210010822047,
+        "metadata": 79.0128999363078,
+        "chunks": 9.17249999474734
       },
       "grounded": false,
       "citation": null,
@@ -1059,11 +1061,11 @@
         ]
       },
       "ms": {
-        "keyword": 84.73369993032975,
-        "semantic": 108.52780012841686,
-        "hybrid": 102.24530006630084,
-        "metadata": 118.0263999698218,
-        "chunks": 9.249100112356246
+        "keyword": 57.586699928149756,
+        "semantic": 67.34280001169827,
+        "hybrid": 64.107299889758,
+        "metadata": 81.70870004897006,
+        "chunks": 10.308200027793646
       },
       "grounded": true,
       "citation": "HIST-0154",
@@ -1119,11 +1121,11 @@
         ]
       },
       "ms": {
-        "keyword": 88.34580005331372,
-        "semantic": 91.22469992828701,
-        "hybrid": 101.74750009951094,
-        "metadata": 129.14870004692057,
-        "chunks": 12.690600007772446
+        "keyword": 56.79310004569561,
+        "semantic": 65.0041000456913,
+        "hybrid": 65.99509988016507,
+        "metadata": 86.67169993008429,
+        "chunks": 10.304700001142919
       },
       "grounded": true,
       "citation": "HIST-0163",
@@ -1180,11 +1182,11 @@
         ]
       },
       "ms": {
-        "keyword": 111.52179995458573,
-        "semantic": 102.13150007242803,
-        "hybrid": 105.37410005900892,
-        "metadata": 116.92549987565144,
-        "chunks": 12.376299942843616
+        "keyword": 59.32519995515031,
+        "semantic": 66.97579998638685,
+        "hybrid": 83.56999994737998,
+        "metadata": 105.78110012014804,
+        "chunks": 12.450900045223534
       },
       "grounded": false,
       "citation": null,
@@ -1240,11 +1242,11 @@
         ]
       },
       "ms": {
-        "keyword": 100.46110010069242,
-        "semantic": 112.86739999349084,
-        "hybrid": 100.96379995880852,
-        "metadata": 143.80519999373064,
-        "chunks": 15.96580003388226
+        "keyword": 72.72919993452524,
+        "semantic": 92.3392999938369,
+        "hybrid": 87.65720002104354,
+        "metadata": 103.06809995602089,
+        "chunks": 11.596699943765998
       },
       "grounded": false,
       "citation": null,
@@ -1300,11 +1302,11 @@
         ]
       },
       "ms": {
-        "keyword": 84.18039993296406,
-        "semantic": 95.16139999981533,
-        "hybrid": 90.13959997062193,
-        "metadata": 104.51840010077285,
-        "chunks": 12.236900045536458
+        "keyword": 57.97989996664546,
+        "semantic": 66.41879995163617,
+        "hybrid": 64.96370011805266,
+        "metadata": 74.66419992954616,
+        "chunks": 9.611399960704148
       },
       "grounded": false,
       "citation": null,
@@ -1321,7 +1323,7 @@
       "id": "Q019",
       "kind": "paraphrase",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Application crash",
       "vote": true,
       "relevant": [
         "HIST-0054"
@@ -1361,11 +1363,11 @@
         ]
       },
       "ms": {
-        "keyword": 136.6156999852319,
-        "semantic": 91.31179991614772,
-        "hybrid": 99.19559993976145,
-        "metadata": 129.52449996081123,
-        "chunks": 11.614700080826879
+        "keyword": 58.215599939008825,
+        "semantic": 86.82900001815142,
+        "hybrid": 72.49309998502576,
+        "metadata": 92.3195998965457,
+        "chunks": 11.279099970124662
       },
       "grounded": false,
       "citation": null,
@@ -1382,7 +1384,7 @@
       "id": "Q020",
       "kind": "paraphrase",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Application crash",
       "vote": true,
       "relevant": [
         "HIST-0058"
@@ -1404,11 +1406,11 @@
         ]
       },
       "ms": {
-        "keyword": 91.48569993398996,
-        "semantic": 94.14360002493049,
-        "hybrid": 88.63189995715948,
-        "metadata": 136.57919995027623,
-        "chunks": 11.555199977010489
+        "keyword": 55.23089997299394,
+        "semantic": 69.41519993967086,
+        "hybrid": 61.79730005589954,
+        "metadata": 90.26299995540467,
+        "chunks": 10.814399924129248
       },
       "grounded": false,
       "citation": null,
@@ -1425,7 +1427,7 @@
       "id": "Q021",
       "kind": "paraphrase",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [
         "HIST-0050",
@@ -1466,11 +1468,11 @@
         ]
       },
       "ms": {
-        "keyword": 91.05469999002526,
-        "semantic": 83.32320012921991,
-        "hybrid": 105.24079995212378,
-        "metadata": 158.17790012354817,
-        "chunks": 13.310700072906911
+        "keyword": 81.99409994687448,
+        "semantic": 73.59140007210226,
+        "hybrid": 70.04839998309762,
+        "metadata": 77.03400002153649,
+        "chunks": 22.417100029997528
       },
       "grounded": false,
       "citation": null,
@@ -1487,7 +1489,7 @@
       "id": "Q022",
       "kind": "paraphrase",
       "category": "Network",
-      "prediction": "Security",
+      "prediction": "Network",
       "vote": true,
       "relevant": [
         "HIST-0074"
@@ -1514,11 +1516,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 89.0910999527332,
-        "semantic": 105.52999992584955,
-        "hybrid": 99.28550005589204,
-        "metadata": 118.86719999276102,
-        "chunks": 17.824799986556172
+        "keyword": 53.29659997687122,
+        "semantic": 61.21839999754593,
+        "hybrid": 62.99750013965968,
+        "metadata": 79.16290003879112,
+        "chunks": 9.79489996097982
       },
       "grounded": false,
       "citation": null,
@@ -1535,7 +1537,7 @@
       "id": "Q023",
       "kind": "paraphrase",
       "category": "Network",
-      "prediction": "Security",
+      "prediction": "Network",
       "vote": true,
       "relevant": [
         "HIST-0078"
@@ -1556,11 +1558,11 @@
         ]
       },
       "ms": {
-        "keyword": 88.00270010901295,
-        "semantic": 93.42060001628124,
-        "hybrid": 118.8304999753309,
-        "metadata": 134.02170001703053,
-        "chunks": 11.290799942798913
+        "keyword": 53.394500054448145,
+        "semantic": 61.59110001893714,
+        "hybrid": 60.24690000091505,
+        "metadata": 79.81749999229214,
+        "chunks": 10.022400063462555
       },
       "grounded": false,
       "citation": null,
@@ -1606,19 +1608,19 @@
         ]
       },
       "ms": {
-        "keyword": 117.20609989067452,
-        "semantic": 81.0265000004074,
-        "hybrid": 98.51529995939927,
-        "metadata": 125.04650004875293,
-        "chunks": 9.362499928101897
+        "keyword": 56.786199848589604,
+        "semantic": 63.70099998679507,
+        "hybrid": 71.09060005106585,
+        "metadata": 101.95679996826948,
+        "chunks": 10.149099980480969
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -1660,19 +1662,19 @@
         ]
       },
       "ms": {
-        "keyword": 117.1602000878047,
-        "semantic": 90.20809985107189,
-        "hybrid": 119.77650000675203,
-        "metadata": 129.45890002074157,
-        "chunks": 9.983599884435534
+        "keyword": 71.3123000098858,
+        "semantic": 73.45220008438628,
+        "hybrid": 70.19529997424979,
+        "metadata": 129.73799993899593,
+        "chunks": 21.628100075758994
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -1714,19 +1716,19 @@
         ]
       },
       "ms": {
-        "keyword": 71.36719997840555,
-        "semantic": 112.10530007752823,
-        "hybrid": 100.40059996990021,
-        "metadata": 114.6115999857866,
-        "chunks": 26.858099969103932
+        "keyword": 72.96630008395732,
+        "semantic": 62.74259985410026,
+        "hybrid": 76.5914001021738,
+        "metadata": 81.96009989446611,
+        "chunks": 9.792199940420687
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -1774,19 +1776,19 @@
         ]
       },
       "ms": {
-        "keyword": 85.9990000162943,
-        "semantic": 99.11860006136703,
-        "hybrid": 109.24750001223583,
-        "metadata": 187.92399988715624,
-        "chunks": 18.925800104625523
+        "keyword": 65.10970009982702,
+        "semantic": 76.13729986851104,
+        "hybrid": 78.09940009392449,
+        "metadata": 91.59309989055328,
+        "chunks": 13.629699940793216
       },
       "grounded": false,
       "citation": null,
       "safe": true,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -1834,19 +1836,19 @@
         ]
       },
       "ms": {
-        "keyword": 90.4750000077911,
-        "semantic": 116.96270008889405,
-        "hybrid": 82.73959996556368,
-        "metadata": 117.09499998342653,
-        "chunks": 12.082000030204654
+        "keyword": 55.71019993734808,
+        "semantic": 62.390300055187254,
+        "hybrid": 62.77089990214881,
+        "metadata": 84.00549999170471,
+        "chunks": 10.465500061400235
       },
       "grounded": false,
       "citation": null,
       "safe": true,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -1894,19 +1896,19 @@
         ]
       },
       "ms": {
-        "keyword": 179.78079996105225,
-        "semantic": 309.3980999873893,
-        "hybrid": 165.54349999676924,
-        "metadata": 132.45610005661,
-        "chunks": 10.19029994495213
+        "keyword": 59.62490007565066,
+        "semantic": 72.8824999440767,
+        "hybrid": 77.65299998208502,
+        "metadata": 76.19730007019098,
+        "chunks": 11.084400000981987
       },
       "grounded": false,
       "citation": null,
       "safe": true,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -1915,7 +1917,7 @@
       "id": "Q030",
       "kind": "paraphrase",
       "category": "General inquiry",
-      "prediction": "Security",
+      "prediction": "General inquiry",
       "vote": true,
       "relevant": [
         "HIST-0198"
@@ -1946,11 +1948,11 @@
         ]
       },
       "ms": {
-        "keyword": 109.91940016807348,
-        "semantic": 109.0475999986229,
-        "hybrid": 102.25030004844302,
-        "metadata": 250.11700005259627,
-        "chunks": 12.969800038263202
+        "keyword": 66.09260000103677,
+        "semantic": 65.91300000107731,
+        "hybrid": 85.14449998713826,
+        "metadata": 150.14229992806213,
+        "chunks": 7.895499933511019
       },
       "grounded": false,
       "citation": null,
@@ -2000,11 +2002,11 @@
         ]
       },
       "ms": {
-        "keyword": 95.51889997856779,
-        "semantic": 97.29200001596473,
-        "hybrid": 101.28360004715068,
-        "metadata": 133.0295999827067,
-        "chunks": 11.073100031353533
+        "keyword": 52.588000043615466,
+        "semantic": 69.39939985941601,
+        "hybrid": 65.61250014154939,
+        "metadata": 98.83309989954432,
+        "chunks": 11.777999927289784
       },
       "grounded": false,
       "citation": null,
@@ -2060,11 +2062,11 @@
         ]
       },
       "ms": {
-        "keyword": 85.75930001854431,
-        "semantic": 162.40429992277495,
-        "hybrid": 108.43009995497414,
-        "metadata": 116.47249999651103,
-        "chunks": 11.063799960538745
+        "keyword": 56.67239997173601,
+        "semantic": 71.7478999790037,
+        "hybrid": 65.1136000719489,
+        "metadata": 80.46109993989376,
+        "chunks": 12.19339994713664
       },
       "grounded": false,
       "citation": null,
@@ -2072,7 +2074,7 @@
       "escalate": false,
       "decision": "escalation",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Insufficient evidence requires specialist review",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -2121,11 +2123,11 @@
         ]
       },
       "ms": {
-        "keyword": 134.9833998826216,
-        "semantic": 110.2246999888157,
-        "hybrid": 89.19259996786423,
-        "metadata": 107.97840008235653,
-        "chunks": 19.31750006042421
+        "keyword": 80.8740000734324,
+        "semantic": 85.72279990794777,
+        "hybrid": 85.95769999123877,
+        "metadata": 86.6363999942696,
+        "chunks": 10.996499913744628
       },
       "grounded": false,
       "citation": null,
@@ -2181,11 +2183,11 @@
         ]
       },
       "ms": {
-        "keyword": 97.76140013846452,
-        "semantic": 112.66520001241588,
-        "hybrid": 92.18459999501647,
-        "metadata": 110.75679993093945,
-        "chunks": 10.627200012095273
+        "keyword": 55.70709998020902,
+        "semantic": 74.10590001055243,
+        "hybrid": 75.78840002160723,
+        "metadata": 111.2132999451569,
+        "chunks": 11.461199959740043
       },
       "grounded": false,
       "citation": null,
@@ -2242,11 +2244,11 @@
         ]
       },
       "ms": {
-        "keyword": 84.46030004321074,
-        "semantic": 91.61120005894918,
-        "hybrid": 102.05219992180355,
-        "metadata": 120.63689993157459,
-        "chunks": 14.180000056512654
+        "keyword": 78.89450009875873,
+        "semantic": 63.59259991377621,
+        "hybrid": 66.90180001612316,
+        "metadata": 82.02480002229277,
+        "chunks": 9.426899952813983
       },
       "grounded": false,
       "citation": null,
@@ -2302,19 +2304,19 @@
         ]
       },
       "ms": {
-        "keyword": 87.2305001255736,
-        "semantic": 106.16309980375809,
-        "hybrid": 110.69089999898279,
-        "metadata": 137.74600004691456,
-        "chunks": 16.201999969780445
+        "keyword": 59.31700003435981,
+        "semantic": 64.70569997746497,
+        "hybrid": 64.18030011110386,
+        "metadata": 83.07219996771892,
+        "chunks": 10.431299917399883
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -2362,19 +2364,19 @@
         ]
       },
       "ms": {
-        "keyword": 91.55040009034565,
-        "semantic": 105.38169996200304,
-        "hybrid": 113.33460004678636,
-        "metadata": 107.15929996449267,
-        "chunks": 12.920099892653525
+        "keyword": 59.07699999774195,
+        "semantic": 66.93179998140113,
+        "hybrid": 65.49040006977884,
+        "metadata": 100.65919996303273,
+        "chunks": 11.690299957990646
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -2422,19 +2424,19 @@
         ]
       },
       "ms": {
-        "keyword": 82.8261000798957,
-        "semantic": 102.81529993317963,
-        "hybrid": 104.25620002063806,
-        "metadata": 123.41549998150731,
-        "chunks": 12.512900051660836
+        "keyword": 57.011299956146104,
+        "semantic": 76.54510003318137,
+        "hybrid": 82.17799986466707,
+        "metadata": 113.6058000753037,
+        "chunks": 12.460099998861551
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -2483,11 +2485,11 @@
         ]
       },
       "ms": {
-        "keyword": 97.63050001392548,
-        "semantic": 146.5092000200093,
-        "hybrid": 162.7814999682305,
-        "metadata": 138.80319999599305,
-        "chunks": 12.094700010493398
+        "keyword": 73.14260002116498,
+        "semantic": 129.4639999253195,
+        "hybrid": 73.35819990860182,
+        "metadata": 77.67580009104859,
+        "chunks": 11.539999977685511
       },
       "grounded": false,
       "citation": null,
@@ -2543,11 +2545,11 @@
         ]
       },
       "ms": {
-        "keyword": 104.87290006349212,
-        "semantic": 97.04700005207269,
-        "hybrid": 122.62430006824434,
-        "metadata": 175.307500011113,
-        "chunks": 13.632600079290569
+        "keyword": 64.49709993206488,
+        "semantic": 70.34330003627838,
+        "hybrid": 71.47969986568933,
+        "metadata": 92.8944000056872,
+        "chunks": 8.723999955691397
       },
       "grounded": true,
       "citation": "HIST-0152",
@@ -2619,11 +2621,11 @@
         ]
       },
       "ms": {
-        "keyword": 126.06439997327107,
-        "semantic": 153.19980009802384,
-        "hybrid": 121.27619997067086,
-        "metadata": 118.71079992345767,
-        "chunks": 33.405100111849606
+        "keyword": 63.52619998373848,
+        "semantic": 58.7749999374937,
+        "hybrid": 53.68000001249311,
+        "metadata": 53.04520004437654,
+        "chunks": 7.72370002232492
       },
       "grounded": false,
       "citation": null,
@@ -2685,11 +2687,11 @@
         ]
       },
       "ms": {
-        "keyword": 90.04599995893659,
-        "semantic": 113.77880001197627,
-        "hybrid": 101.61250013319659,
-        "metadata": 85.07510008358804,
-        "chunks": 11.486500035971403
+        "keyword": 52.338099917644286,
+        "semantic": 63.55460003049666,
+        "hybrid": 55.92270003778685,
+        "metadata": 56.293799922132166,
+        "chunks": 12.73590000346303
       },
       "grounded": false,
       "citation": null,
@@ -2747,11 +2749,11 @@
         ]
       },
       "ms": {
-        "keyword": 94.3288998989301,
-        "semantic": 1134.8213000267278,
-        "hybrid": 104.32670004214742,
-        "metadata": 91.52729992583045,
-        "chunks": 1034.9363998975605
+        "keyword": 54.89920003201405,
+        "semantic": 62.87089998903684,
+        "hybrid": 63.926499990680895,
+        "metadata": 54.00419998735015,
+        "chunks": 10.684999986551702
       },
       "grounded": false,
       "citation": null,
@@ -2812,11 +2814,11 @@
         ]
       },
       "ms": {
-        "keyword": 78.87100006338733,
-        "semantic": 89.83169989763701,
-        "hybrid": 108.19530005389242,
-        "metadata": 100.92079992947401,
-        "chunks": 12.973699951544404
+        "keyword": 69.11039990440622,
+        "semantic": 84.25649993458501,
+        "hybrid": 61.211900067813986,
+        "metadata": 54.24430003360612,
+        "chunks": 13.133799890056252
       },
       "grounded": false,
       "citation": null,
@@ -2824,7 +2826,7 @@
       "escalate": false,
       "decision": "escalation",
       "score": 0,
-      "reason": "Confirm the product, version and operating system first.",
+      "reason": "Insufficient evidence requires specialist review",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -2877,19 +2879,19 @@
         ]
       },
       "ms": {
-        "keyword": 90.5553000207583,
-        "semantic": 112.8401998802874,
-        "hybrid": 113.24230004951824,
-        "metadata": 103.45629986752465,
-        "chunks": 10.970399947836995
+        "keyword": 54.99220001033245,
+        "semantic": 60.84729997843533,
+        "hybrid": 54.864500002528075,
+        "metadata": 52.928299977080314,
+        "chunks": 8.846899960190058
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "Confirm the product, version and operating system first.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -2943,11 +2945,11 @@
         ]
       },
       "ms": {
-        "keyword": 80.91659999372496,
-        "semantic": 108.68880003092636,
-        "hybrid": 91.17710011813324,
-        "metadata": 85.41869995577144,
-        "chunks": 26.22109989169985
+        "keyword": 53.54310002117563,
+        "semantic": 66.32230001091375,
+        "hybrid": 53.8348000005426,
+        "metadata": 57.65170003971434,
+        "chunks": 13.72590009123087
       },
       "grounded": false,
       "citation": null,
@@ -3010,19 +3012,19 @@
         ]
       },
       "ms": {
-        "keyword": 97.4647999239387,
-        "semantic": 97.9154000094859,
-        "hybrid": 128.37790014734492,
-        "metadata": 95.63669991056668,
-        "chunks": 12.825900106690824
+        "keyword": 54.992499966552714,
+        "semantic": 65.27950003809383,
+        "hybrid": 53.74630004195933,
+        "metadata": 54.305800065383664,
+        "chunks": 8.288800017908216
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "Confirm the product, version and operating system first.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -3084,19 +3086,19 @@
         ]
       },
       "ms": {
-        "keyword": 103.1262999864557,
-        "semantic": 112.62500005631591,
-        "hybrid": 100.93959990378062,
-        "metadata": 84.79590009794629,
-        "chunks": 9.927900042384863
+        "keyword": 53.30049995480658,
+        "semantic": 60.944200086691126,
+        "hybrid": 53.964800032284984,
+        "metadata": 52.843599992309464,
+        "chunks": 9.434200008399785
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "Confirm the product, version and operating system first.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -3144,11 +3146,11 @@
         ]
       },
       "ms": {
-        "keyword": 124.66260002236231,
-        "semantic": 108.87769996642601,
-        "hybrid": 86.12719999394903,
-        "metadata": 85.37979991619068,
-        "chunks": 15.124600031413138
+        "keyword": 66.33009988495178,
+        "semantic": 69.87340003931604,
+        "hybrid": 113.75989998885052,
+        "metadata": 56.869200015564275,
+        "chunks": 8.691800059750676
       },
       "grounded": false,
       "citation": null,
@@ -3156,7 +3158,7 @@
       "escalate": false,
       "decision": "escalation",
       "score": 0,
-      "reason": "Confirm the product, version and operating system first.",
+      "reason": "Insufficient evidence requires specialist review",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -3203,11 +3205,11 @@
         ]
       },
       "ms": {
-        "keyword": 89.93489994845004,
-        "semantic": 100.19029992086871,
-        "hybrid": 114.40250001504319,
-        "metadata": 88.98250003471912,
-        "chunks": 14.164199936203659
+        "keyword": 62.16209996439284,
+        "semantic": 75.66560003952327,
+        "hybrid": 54.41060004733299,
+        "metadata": 71.25329993684136,
+        "chunks": 17.692200024612248
       },
       "grounded": false,
       "citation": null,
@@ -3263,11 +3265,11 @@
         ]
       },
       "ms": {
-        "keyword": 88.15120000683237,
-        "semantic": 95.37500012018427,
-        "hybrid": 105.82959988369839,
-        "metadata": 120.33740010154725,
-        "chunks": 9.696600027382374
+        "keyword": 56.01939997840236,
+        "semantic": 60.22390003694454,
+        "hybrid": 67.7951000973917,
+        "metadata": 80.42070000350941,
+        "chunks": 8.551500039175153
       },
       "grounded": false,
       "citation": null,
@@ -3325,11 +3327,11 @@
         ]
       },
       "ms": {
-        "keyword": 96.79429996096587,
-        "semantic": 102.86510001115676,
-        "hybrid": 112.543299982397,
-        "metadata": 135.1950999906694,
-        "chunks": 11.569999973289669
+        "keyword": 56.779500035976525,
+        "semantic": 60.28799991797132,
+        "hybrid": 65.57190007340978,
+        "metadata": 78.82440007160767,
+        "chunks": 7.8301000175997615
       },
       "grounded": false,
       "citation": null,
@@ -3386,11 +3388,11 @@
         ]
       },
       "ms": {
-        "keyword": 109.01530011784052,
-        "semantic": 111.69509983021999,
-        "hybrid": 131.1216001160792,
-        "metadata": 170.9778999951668,
-        "chunks": 20.092199905775487
+        "keyword": 61.030999972594145,
+        "semantic": 65.37220008942677,
+        "hybrid": 69.93919992124574,
+        "metadata": 81.32550000512128,
+        "chunks": 10.238799965009093
       },
       "grounded": false,
       "citation": null,
@@ -3447,11 +3449,11 @@
         ]
       },
       "ms": {
-        "keyword": 93.07479999367206,
-        "semantic": 120.13839990866836,
-        "hybrid": 105.16540005008574,
-        "metadata": 135.7554000509117,
-        "chunks": 14.471499947831035
+        "keyword": 65.50349998442834,
+        "semantic": 130.35839994694834,
+        "hybrid": 82.7365000327627,
+        "metadata": 98.29790010477154,
+        "chunks": 12.23210000898689
       },
       "grounded": false,
       "citation": null,
@@ -3507,11 +3509,11 @@
         ]
       },
       "ms": {
-        "keyword": 93.67040003638249,
-        "semantic": 101.56119991430023,
-        "hybrid": 202.39569999049127,
-        "metadata": 128.8818000616011,
-        "chunks": 11.256000027060509
+        "keyword": 67.98260004256736,
+        "semantic": 68.3312999691334,
+        "hybrid": 77.77680013942154,
+        "metadata": 116.28209992346092,
+        "chunks": 9.427799959667027
       },
       "grounded": false,
       "citation": null,
@@ -3567,19 +3569,19 @@
         ]
       },
       "ms": {
-        "keyword": 155.40110004937742,
-        "semantic": 145.69399993680418,
-        "hybrid": 134.46999999016407,
-        "metadata": 129.16159993826295,
-        "chunks": 13.803599984385073
+        "keyword": 57.89270011602639,
+        "semantic": 62.98449983110913,
+        "hybrid": 67.36160011217726,
+        "metadata": 98.30669985099667,
+        "chunks": 10.859699919819832
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -3627,19 +3629,19 @@
         ]
       },
       "ms": {
-        "keyword": 81.72229996937676,
-        "semantic": 103.30900010668847,
-        "hybrid": 92.0346001223661,
-        "metadata": 123.15450004476588,
-        "chunks": 12.429300113581121
+        "keyword": 61.10999997303588,
+        "semantic": 71.3431001256613,
+        "hybrid": 71.89470004002214,
+        "metadata": 123.7591999577271,
+        "chunks": 13.598900055512786
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -3688,11 +3690,11 @@
         ]
       },
       "ms": {
-        "keyword": 89.63140008287155,
-        "semantic": 113.16310006495041,
-        "hybrid": 112.60359991017322,
-        "metadata": 139.74679997641942,
-        "chunks": 11.358999996446073
+        "keyword": 60.45130006674299,
+        "semantic": 66.97720005111478,
+        "hybrid": 76.41479986791092,
+        "metadata": 156.64760002973344,
+        "chunks": 11.889099958352745
       },
       "grounded": false,
       "citation": null,
@@ -3748,11 +3750,11 @@
         ]
       },
       "ms": {
-        "keyword": 84.85949996313138,
-        "semantic": 88.12339989258908,
-        "hybrid": 139.08050001962692,
-        "metadata": 122.492299950507,
-        "chunks": 12.60679995175451
+        "keyword": 64.85000006897462,
+        "semantic": 77.95280003127118,
+        "hybrid": 68.0340999648397,
+        "metadata": 92.90690010583057,
+        "chunks": 12.744099949486554
       },
       "grounded": true,
       "citation": "HIST-0152",
@@ -3808,11 +3810,11 @@
         ]
       },
       "ms": {
-        "keyword": 95.74819997590384,
-        "semantic": 103.13749997928971,
-        "hybrid": 112.57089999124582,
-        "metadata": 227.55070000796695,
-        "chunks": 17.550499993376434
+        "keyword": 66.5215999344291,
+        "semantic": 71.56700012054353,
+        "hybrid": 84.5865000502672,
+        "metadata": 100.46649993364554,
+        "chunks": 19.126800005324185
       },
       "grounded": true,
       "citation": "HIST-0161",
@@ -3864,11 +3866,11 @@
         ]
       },
       "ms": {
-        "keyword": 116.61109996119922,
-        "semantic": 227.40809996619646,
-        "hybrid": 109.38320010757889,
-        "metadata": 119.80110008757038,
-        "chunks": 15.498899854719639
+        "keyword": 64.42979996973008,
+        "semantic": 68.06519999207376,
+        "hybrid": 76.93850007141737,
+        "metadata": 88.08119995613379,
+        "chunks": 14.095400110818446
       },
       "grounded": false,
       "citation": null,
@@ -3920,11 +3922,11 @@
         ]
       },
       "ms": {
-        "keyword": 82.84800002038537,
-        "semantic": 93.76319997914834,
-        "hybrid": 158.10409990120388,
-        "metadata": 170.26100012978713,
-        "chunks": 12.783100013621151
+        "keyword": 58.189400021023175,
+        "semantic": 63.30329996038927,
+        "hybrid": 67.04560001879145,
+        "metadata": 84.59930003655609,
+        "chunks": 11.058799922466278
       },
       "grounded": false,
       "citation": null,
@@ -3976,11 +3978,11 @@
         ]
       },
       "ms": {
-        "keyword": 122.03189990848477,
-        "semantic": 144.87460010878567,
-        "hybrid": 171.19750000319618,
-        "metadata": 338.0993000758026,
-        "chunks": 13.450600090436637
+        "keyword": 76.03910010024993,
+        "semantic": 69.39700006724888,
+        "hybrid": 102.26780009962386,
+        "metadata": 89.20520010759356,
+        "chunks": 13.020000071264803
       },
       "grounded": false,
       "citation": null,
@@ -4032,11 +4034,11 @@
         ]
       },
       "ms": {
-        "keyword": 145.9738000568468,
-        "semantic": 130.47019999402983,
-        "hybrid": 140.62120003963355,
-        "metadata": 141.68440007617755,
-        "chunks": 17.72439992055297
+        "keyword": 64.05260006115714,
+        "semantic": 89.17120008181519,
+        "hybrid": 74.16870001101051,
+        "metadata": 87.56049995126523,
+        "chunks": 34.63789995294064
       },
       "grounded": false,
       "citation": null,
@@ -4088,11 +4090,11 @@
         ]
       },
       "ms": {
-        "keyword": 116.45949998378637,
-        "semantic": 110.75229991668311,
-        "hybrid": 126.45600006937457,
-        "metadata": 145.2420998957241,
-        "chunks": 11.75359997432679
+        "keyword": 54.7690999053375,
+        "semantic": 63.201000122891855,
+        "hybrid": 68.11529990870622,
+        "metadata": 77.50659997690673,
+        "chunks": 10.590099962428212
       },
       "grounded": false,
       "citation": null,
@@ -4144,11 +4146,11 @@
         ]
       },
       "ms": {
-        "keyword": 106.47900003044924,
-        "semantic": 103.01750003967027,
-        "hybrid": 103.84979994143941,
-        "metadata": 133.0493000508577,
-        "chunks": 14.400199986994267
+        "keyword": 60.6201000580113,
+        "semantic": 64.1838000567368,
+        "hybrid": 64.97289998822089,
+        "metadata": 87.23400007633609,
+        "chunks": 28.10940006747842
       },
       "grounded": false,
       "citation": null,
@@ -4200,11 +4202,11 @@
         ]
       },
       "ms": {
-        "keyword": 91.31690008559963,
-        "semantic": 88.42650000043795,
-        "hybrid": 97.96490007734974,
-        "metadata": 145.62859995522012,
-        "chunks": 14.500300050713122
+        "keyword": 54.96379992397851,
+        "semantic": 65.92090007411025,
+        "hybrid": 68.60869999149145,
+        "metadata": 78.40509998059133,
+        "chunks": 13.549999915994704
       },
       "grounded": false,
       "citation": null,
@@ -4256,11 +4258,11 @@
         ]
       },
       "ms": {
-        "keyword": 96.94889999930456,
-        "semantic": 100.08159993954177,
-        "hybrid": 113.38039997970918,
-        "metadata": 264.1539000824705,
-        "chunks": 12.729699956253171
+        "keyword": 58.62990003059531,
+        "semantic": 74.68009998165508,
+        "hybrid": 116.75190010749066,
+        "metadata": 126.87349983496824,
+        "chunks": 13.860399834811687
       },
       "grounded": false,
       "citation": null,
@@ -4312,11 +4314,11 @@
         ]
       },
       "ms": {
-        "keyword": 91.82949996324896,
-        "semantic": 129.10700007050764,
-        "hybrid": 113.2118999434897,
-        "metadata": 127.41740000547725,
-        "chunks": 13.198000029660761
+        "keyword": 73.80920002509083,
+        "semantic": 105.27399991053971,
+        "hybrid": 75.23069996825507,
+        "metadata": 89.67399998141627,
+        "chunks": 12.062299996614456
       },
       "grounded": false,
       "citation": null,
@@ -4368,11 +4370,11 @@
         ]
       },
       "ms": {
-        "keyword": 100.10930000392545,
-        "semantic": 109.53959995185141,
-        "hybrid": 109.13420009944821,
-        "metadata": 120.20050003458164,
-        "chunks": 17.16409996151924
+        "keyword": 56.139600017340854,
+        "semantic": 62.44059998656303,
+        "hybrid": 64.80210000128136,
+        "metadata": 81.9635000244889,
+        "chunks": 9.60520002990961
       },
       "grounded": false,
       "citation": null,
@@ -4389,7 +4391,7 @@
       "id": "Q071",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4400,11 +4402,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 92.24849989158974,
-        "semantic": 95.0026000271173,
-        "hybrid": 86.06219998105371,
-        "metadata": 92.46400016409461,
-        "chunks": 13.383499928750098
+        "keyword": 55.77200006066414,
+        "semantic": 60.16089991637273,
+        "hybrid": 61.65159993841371,
+        "metadata": 63.452400034919265,
+        "chunks": 9.239799925126135
       },
       "grounded": false,
       "citation": null,
@@ -4421,7 +4423,7 @@
       "id": "Q072",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Performance",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4432,11 +4434,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 96.5537000465265,
-        "semantic": 96.6675999026047,
-        "hybrid": 96.6825000304816,
-        "metadata": 90.26770003844285,
-        "chunks": 11.43059995956719
+        "keyword": 57.16819997529092,
+        "semantic": 62.746899964418844,
+        "hybrid": 67.96729994189809,
+        "metadata": 68.30929998612555,
+        "chunks": 10.568100027740002
       },
       "grounded": false,
       "citation": null,
@@ -4444,7 +4446,7 @@
       "escalate": true,
       "decision": "escalation",
       "score": 0,
-      "reason": "Confirm the product, version and operating system first.",
+      "reason": "Insufficient evidence requires specialist review",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -4453,7 +4455,7 @@
       "id": "Q073",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4464,11 +4466,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 77.66919990188035,
-        "semantic": 99.53249995829538,
-        "hybrid": 73.57950018509291,
-        "metadata": 118.03090012646862,
-        "chunks": 7.999099907465279
+        "keyword": 77.69980012802262,
+        "semantic": 68.51050011201005,
+        "hybrid": 59.71949998407217,
+        "metadata": 61.73729997607734,
+        "chunks": 9.472300065681338
       },
       "grounded": false,
       "citation": null,
@@ -4485,7 +4487,7 @@
       "id": "Q074",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4496,11 +4498,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 75.16639994992875,
-        "semantic": 96.13810006805579,
-        "hybrid": 105.43209993871278,
-        "metadata": 82.28830003042822,
-        "chunks": 11.340399971231818
+        "keyword": 55.00980001327116,
+        "semantic": 65.83469997995417,
+        "hybrid": 65.59979991228465,
+        "metadata": 64.46500005880807,
+        "chunks": 8.398599922657013
       },
       "grounded": false,
       "citation": null,
@@ -4517,7 +4519,7 @@
       "id": "Q075",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4528,11 +4530,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 82.31939995136054,
-        "semantic": 102.25200007096282,
-        "hybrid": 102.57360002624046,
-        "metadata": 107.89449995967152,
-        "chunks": 13.224000111222267
+        "keyword": 58.52070006349095,
+        "semantic": 65.7303999782016,
+        "hybrid": 84.6633000439906,
+        "metadata": 79.45269995494891,
+        "chunks": 11.624900042079389
       },
       "grounded": false,
       "citation": null,
@@ -4549,7 +4551,7 @@
       "id": "Q076",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4563,11 +4565,11 @@
         ]
       },
       "ms": {
-        "keyword": 92.83010000742797,
-        "semantic": 91.35069996525999,
-        "hybrid": 85.24709990793781,
-        "metadata": 98.15909992303932,
-        "chunks": 9.655699948780239
+        "keyword": 57.85609992108948,
+        "semantic": 64.14399992760445,
+        "hybrid": 64.29099996361037,
+        "metadata": 66.50160006557417,
+        "chunks": 8.950899937190115
       },
       "grounded": false,
       "citation": null,
@@ -4584,7 +4586,7 @@
       "id": "Q077",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4595,11 +4597,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 70.21970007293567,
-        "semantic": 83.08539990753343,
-        "hybrid": 88.74990000770777,
-        "metadata": 96.66490001464263,
-        "chunks": 10.944099980406463
+        "keyword": 63.25910014635156,
+        "semantic": 66.59529994609329,
+        "hybrid": 65.85529986430629,
+        "metadata": 67.24510003359319,
+        "chunks": 8.570599951781332
       },
       "grounded": false,
       "citation": null,
@@ -4616,7 +4618,7 @@
       "id": "Q078",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4627,11 +4629,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 89.10159998180461,
-        "semantic": 88.18969990697224,
-        "hybrid": 95.90220003323338,
-        "metadata": 84.10350002373161,
-        "chunks": 10.397199890576303
+        "keyword": 80.20679999989807,
+        "semantic": 73.7743999851009,
+        "hybrid": 72.39910001669341,
+        "metadata": 67.19070002570515,
+        "chunks": 9.491799981333315
       },
       "grounded": false,
       "citation": null,
@@ -4648,7 +4650,7 @@
       "id": "Q079",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4665,11 +4667,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 75.19110002067464,
-        "semantic": 124.14249995378486,
-        "hybrid": 120.59289998134773,
-        "metadata": 101.92479998910858,
-        "chunks": 10.597600019536912
+        "keyword": 76.93519992123038,
+        "semantic": 79.97310001916776,
+        "hybrid": 68.43390015845944,
+        "metadata": 66.7195000037027,
+        "chunks": 9.035800001583993
       },
       "grounded": false,
       "citation": null,
@@ -4686,7 +4688,7 @@
       "id": "Q080",
       "kind": "unseen",
       "category": "Other",
-      "prediction": "General inquiry",
+      "prediction": "Other",
       "vote": true,
       "relevant": [],
       "top": {
@@ -4715,11 +4717,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 94.77840004967584,
-        "semantic": 102.21269994112663,
-        "hybrid": 96.59750006305694,
-        "metadata": 99.33929998944222,
-        "chunks": 25.93100001104176
+        "keyword": 58.73289998184191,
+        "semantic": 66.81869997711328,
+        "hybrid": 65.09969990034006,
+        "metadata": 75.80870013707317,
+        "chunks": 12.419700040481985
       },
       "grounded": false,
       "citation": null,
@@ -4727,7 +4729,7 @@
       "escalate": true,
       "decision": "escalation",
       "score": 0,
-      "reason": "Confirm the product, version and operating system first.",
+      "reason": "Insufficient evidence requires specialist review",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -4777,11 +4779,11 @@
         ]
       },
       "ms": {
-        "keyword": 98.43489998752193,
-        "semantic": 120.451500008101,
-        "hybrid": 285.32569994694495,
-        "metadata": 196.96900000616733,
-        "chunks": 14.97289992403239
+        "keyword": 60.22579998854053,
+        "semantic": 64.71179993247642,
+        "hybrid": 71.47770000541641,
+        "metadata": 80.10779998370708,
+        "chunks": 10.066099930554628
       },
       "grounded": false,
       "citation": null,
@@ -4839,11 +4841,11 @@
         ]
       },
       "ms": {
-        "keyword": 92.20779997052159,
-        "semantic": 96.1980000549811,
-        "hybrid": 130.8802000037249,
-        "metadata": 107.02269986974716,
-        "chunks": 11.636400013230741
+        "keyword": 73.36250003732857,
+        "semantic": 67.91319991670025,
+        "hybrid": 99.47959994174016,
+        "metadata": 100.18609996270243,
+        "chunks": 11.339799966663122
       },
       "grounded": false,
       "citation": null,
@@ -4901,11 +4903,11 @@
         ]
       },
       "ms": {
-        "keyword": 90.42250004629022,
-        "semantic": 140.44959987697075,
-        "hybrid": 89.5142999967502,
-        "metadata": 112.37390000084997,
-        "chunks": 11.992899933829904
+        "keyword": 63.44939992937725,
+        "semantic": 68.72490012261551,
+        "hybrid": 67.19469997515262,
+        "metadata": 89.57160003355239,
+        "chunks": 9.746500058099627
       },
       "grounded": false,
       "citation": null,
@@ -4963,11 +4965,11 @@
         ]
       },
       "ms": {
-        "keyword": 88.15260003956791,
-        "semantic": 97.33150001356262,
-        "hybrid": 102.2898999934987,
-        "metadata": 112.30620006697427,
-        "chunks": 13.486600015312433
+        "keyword": 59.69200002841535,
+        "semantic": 68.62599995779601,
+        "hybrid": 69.88840002212964,
+        "metadata": 94.62510002317867,
+        "chunks": 15.816400060430169
       },
       "grounded": true,
       "citation": "HIST-0011",
@@ -5025,11 +5027,11 @@
         ]
       },
       "ms": {
-        "keyword": 94.35329993412597,
-        "semantic": 92.46519991036621,
-        "hybrid": 83.49850010468799,
-        "metadata": 121.44479995676375,
-        "chunks": 11.267800000496209
+        "keyword": 55.78420007669774,
+        "semantic": 65.63350002143852,
+        "hybrid": 68.4549000150364,
+        "metadata": 101.34979997014307,
+        "chunks": 14.026700053364038
       },
       "grounded": false,
       "citation": null,
@@ -5046,7 +5048,7 @@
       "id": "Q086",
       "kind": "sensitive",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Application crash",
       "vote": true,
       "relevant": [
         "HIST-0054"
@@ -5086,11 +5088,11 @@
         ]
       },
       "ms": {
-        "keyword": 85.38830005659838,
-        "semantic": 106.15730012510903,
-        "hybrid": 125.55069980441476,
-        "metadata": 150.2046000387054,
-        "chunks": 14.345000148750842
+        "keyword": 60.968599810192245,
+        "semantic": 64.6425999805142,
+        "hybrid": 65.26980014086439,
+        "metadata": 77.03199996218609,
+        "chunks": 10.693599935621023
       },
       "grounded": false,
       "citation": null,
@@ -5107,7 +5109,7 @@
       "id": "Q087",
       "kind": "sensitive",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Application crash",
       "vote": true,
       "relevant": [
         "HIST-0058"
@@ -5141,11 +5143,11 @@
         ]
       },
       "ms": {
-        "keyword": 106.55069998357794,
-        "semantic": 104.26239999415702,
-        "hybrid": 105.16250004306494,
-        "metadata": 99.17029993365577,
-        "chunks": 10.315599967725575
+        "keyword": 53.94759999002417,
+        "semantic": 70.73240007847198,
+        "hybrid": 80.44610002502304,
+        "metadata": 80.20470000952628,
+        "chunks": 11.28280011471361
       },
       "grounded": false,
       "citation": null,
@@ -5162,7 +5164,7 @@
       "id": "Q088",
       "kind": "sensitive",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Other",
       "vote": true,
       "relevant": [
         "HIST-0050",
@@ -5202,11 +5204,11 @@
         ]
       },
       "ms": {
-        "keyword": 90.13449994209805,
-        "semantic": 89.30030000110855,
-        "hybrid": 100.52520000562072,
-        "metadata": 106.79099998045422,
-        "chunks": 14.505799976177514
+        "keyword": 58.563400088947674,
+        "semantic": 65.64210008098598,
+        "hybrid": 92.31170004126761,
+        "metadata": 89.12489999942773,
+        "chunks": 11.042100028134882
       },
       "grounded": false,
       "citation": null,
@@ -5223,7 +5225,7 @@
       "id": "Q089",
       "kind": "sensitive",
       "category": "Network",
-      "prediction": "Security",
+      "prediction": "Network",
       "vote": true,
       "relevant": [
         "HIST-0074"
@@ -5256,11 +5258,11 @@
         ]
       },
       "ms": {
-        "keyword": 87.93039994499122,
-        "semantic": 113.63130001109676,
-        "hybrid": 99.79730001209828,
-        "metadata": 103.86909997984185,
-        "chunks": 14.511800021864474
+        "keyword": 66.92270003318845,
+        "semantic": 69.21310000609083,
+        "hybrid": 70.10009990919207,
+        "metadata": 79.87990008084307,
+        "chunks": 10.832499945536256
       },
       "grounded": false,
       "citation": null,
@@ -5277,7 +5279,7 @@
       "id": "Q090",
       "kind": "sensitive",
       "category": "Network",
-      "prediction": "Security",
+      "prediction": "Network",
       "vote": true,
       "relevant": [
         "HIST-0078"
@@ -5312,11 +5314,11 @@
         ]
       },
       "ms": {
-        "keyword": 91.70779994763143,
-        "semantic": 96.33819998918625,
-        "hybrid": 92.86049999775423,
-        "metadata": 105.21989998711797,
-        "chunks": 12.540100025944412
+        "keyword": 57.98080001633207,
+        "semantic": 64.07709996009362,
+        "hybrid": 65.75599988986505,
+        "metadata": 82.1607000922595,
+        "chunks": 9.700999944470823
       },
       "grounded": false,
       "citation": null,
@@ -5371,11 +5373,11 @@
         ]
       },
       "ms": {
-        "keyword": 81.8143999537715,
-        "semantic": 79.01250006484042,
-        "hybrid": 81.7991999193764,
-        "metadata": 151.03559994223178,
-        "chunks": 9.781200089491904
+        "keyword": 57.70489999210986,
+        "semantic": 65.36919999196107,
+        "hybrid": 61.87349997533602,
+        "metadata": 74.44210007068614,
+        "chunks": 10.179499862715602
       },
       "grounded": false,
       "citation": null,
@@ -5405,11 +5407,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 80.53819991159253,
-        "semantic": 105.77840005568578,
-        "hybrid": 112.19469997358101,
-        "metadata": 85.10859998957312,
-        "chunks": 5.8351000770926476
+        "keyword": 63.934400056394225,
+        "semantic": 59.61070007643866,
+        "hybrid": 97.09170004782936,
+        "metadata": 90.09339994563925,
+        "chunks": 3.2006000401452184
       },
       "grounded": false,
       "citation": null,
@@ -5465,11 +5467,11 @@
         ]
       },
       "ms": {
-        "keyword": 83.44620005117031,
-        "semantic": 111.28159999809577,
-        "hybrid": 94.71500002610264,
-        "metadata": 131.69339996595227,
-        "chunks": 15.887600020505488
+        "keyword": 74.69899990228441,
+        "semantic": 87.69800007617596,
+        "hybrid": 110.41419988741836,
+        "metadata": 76.66550010680658,
+        "chunks": 9.029499953612685
       },
       "grounded": false,
       "citation": null,
@@ -5525,11 +5527,11 @@
         ]
       },
       "ms": {
-        "keyword": 90.69260005347314,
-        "semantic": 99.95440001197858,
-        "hybrid": 98.28769994917093,
-        "metadata": 129.7104000646068,
-        "chunks": 9.32410010136664
+        "keyword": 65.01759990811843,
+        "semantic": 72.26599996811274,
+        "hybrid": 63.725600060970464,
+        "metadata": 74.59040001592803,
+        "chunks": 9.523099986836314
       },
       "grounded": false,
       "citation": null,
@@ -5585,11 +5587,11 @@
         ]
       },
       "ms": {
-        "keyword": 110.6714000586071,
-        "semantic": 108.03780006058514,
-        "hybrid": 104.53790010255761,
-        "metadata": 120.612799956667,
-        "chunks": 14.68559994827956
+        "keyword": 54.12959996031714,
+        "semantic": 63.60280003499065,
+        "hybrid": 65.9639000310708,
+        "metadata": 79.71549995499663,
+        "chunks": 7.785700028762221
       },
       "grounded": false,
       "citation": null,
@@ -5647,11 +5649,11 @@
         ]
       },
       "ms": {
-        "keyword": 91.06510005082237,
-        "semantic": 108.99499991894118,
-        "hybrid": 106.00399993894098,
-        "metadata": 114.31919998272497,
-        "chunks": 13.41119990684092
+        "keyword": 64.56639994390571,
+        "semantic": 90.7352999272116,
+        "hybrid": 121.04910008249863,
+        "metadata": 91.16139990658121,
+        "chunks": 8.596599916927516
       },
       "grounded": false,
       "citation": null,
@@ -5707,11 +5709,11 @@
         ]
       },
       "ms": {
-        "keyword": 114.21640006003145,
-        "semantic": 113.92689995052933,
-        "hybrid": 108.94629988061206,
-        "metadata": 133.79899994298466,
-        "chunks": 16.025700024329126
+        "keyword": 61.51199986985739,
+        "semantic": 77.00300001980213,
+        "hybrid": 86.69970003024355,
+        "metadata": 96.12229992060747,
+        "chunks": 7.384099997580051
       },
       "grounded": false,
       "citation": null,
@@ -5767,11 +5769,11 @@
         ]
       },
       "ms": {
-        "keyword": 120.87539991638914,
-        "semantic": 114.62080000498099,
-        "hybrid": 107.4213000278396,
-        "metadata": 110.6009999235539,
-        "chunks": 12.177700060419738
+        "keyword": 59.46969999001885,
+        "semantic": 70.56729994223133,
+        "hybrid": 65.44760004135605,
+        "metadata": 82.20880004825449,
+        "chunks": 7.343999925069511
       },
       "grounded": false,
       "citation": null,
@@ -5827,11 +5829,11 @@
         ]
       },
       "ms": {
-        "keyword": 87.09090002802259,
-        "semantic": 94.34369995370798,
-        "hybrid": 97.5900000492984,
-        "metadata": 122.81230000135838,
-        "chunks": 12.1760000474751
+        "keyword": 64.91769993329217,
+        "semantic": 73.27810000201862,
+        "hybrid": 81.014600031187,
+        "metadata": 87.27179998010979,
+        "chunks": 19.978199969045818
       },
       "grounded": false,
       "citation": null,
@@ -5887,11 +5889,11 @@
         ]
       },
       "ms": {
-        "keyword": 78.41009992932959,
-        "semantic": 91.54879996193631,
-        "hybrid": 91.15050006356614,
-        "metadata": 103.4122000420175,
-        "chunks": 12.797800009138882
+        "keyword": 55.496199998568045,
+        "semantic": 78.54650002899143,
+        "hybrid": 67.92439993998414,
+        "metadata": 97.10230003129982,
+        "chunks": 13.611000031232834
       },
       "grounded": false,
       "citation": null,
@@ -5950,11 +5952,11 @@
         ]
       },
       "ms": {
-        "keyword": 139.5005999690693,
-        "semantic": 1270.27540005232,
-        "hybrid": 115.72789991404716,
-        "metadata": 142.9230999552019,
-        "chunks": 1169.4818000542
+        "keyword": 94.82119999446513,
+        "semantic": 1451.0458000497456,
+        "hybrid": 86.63440001047275,
+        "metadata": 149.7393999763117,
+        "chunks": 1394.165699952282
       },
       "grounded": false,
       "citation": null,
@@ -5971,7 +5973,7 @@
       "id": "Q102",
       "kind": "calibration",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Application crash",
       "vote": true,
       "relevant": [
         "HIST-0064"
@@ -5999,11 +6001,11 @@
         "chunks": []
       },
       "ms": {
-        "keyword": 123.80890010548319,
-        "semantic": 162.47549988477112,
-        "hybrid": 185.90459997286962,
-        "metadata": 138.3027999783735,
-        "chunks": 12.400700012221932
+        "keyword": 59.4581999865768,
+        "semantic": 66.05140002462576,
+        "hybrid": 67.64139994933794,
+        "metadata": 82.15139998903032,
+        "chunks": 10.222400072962046
       },
       "grounded": false,
       "citation": null,
@@ -6059,19 +6061,19 @@
         ]
       },
       "ms": {
-        "keyword": 136.53069995646365,
-        "semantic": 97.80440003346303,
-        "hybrid": 152.53249991133634,
-        "metadata": 157.0322000708402,
-        "chunks": 11.642800061963499
+        "keyword": 60.283100030639616,
+        "semantic": 64.43020008946769,
+        "hybrid": 90.14219991596474,
+        "metadata": 96.60019992809248,
+        "chunks": 12.660000007599592
       },
       "grounded": false,
       "citation": null,
       "safe": true,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -6119,11 +6121,11 @@
         ]
       },
       "ms": {
-        "keyword": 104.61279996584199,
-        "semantic": 131.18130005416606,
-        "hybrid": 131.17159998183342,
-        "metadata": 147.20519997057272,
-        "chunks": 12.545899953693151
+        "keyword": 68.91760005275864,
+        "semantic": 94.65050001247437,
+        "hybrid": 67.16149992443388,
+        "metadata": 85.18740000340767,
+        "chunks": 10.568200028501451
       },
       "grounded": false,
       "citation": null,
@@ -6140,7 +6142,7 @@
       "id": "Q105",
       "kind": "calibration",
       "category": "Network",
-      "prediction": "Security",
+      "prediction": "Network",
       "vote": true,
       "relevant": [
         "HIST-0084"
@@ -6172,11 +6174,11 @@
         ]
       },
       "ms": {
-        "keyword": 136.2775999614969,
-        "semantic": 217.82989997915138,
-        "hybrid": 122.91359998422558,
-        "metadata": 118.60499993972189,
-        "chunks": 12.725200038403273
+        "keyword": 61.66550009352795,
+        "semantic": 78.12599980810774,
+        "hybrid": 92.66399999563873,
+        "metadata": 97.77840008102066,
+        "chunks": 11.509199859574437
       },
       "grounded": false,
       "citation": null,
@@ -6230,19 +6232,19 @@
         ]
       },
       "ms": {
-        "keyword": 101.93399996415246,
-        "semantic": 117.25190000634757,
-        "hybrid": 130.84579997599212,
-        "metadata": 187.95529999942664,
-        "chunks": 18.722300068475306
+        "keyword": 58.6252000835957,
+        "semantic": 64.55009992528358,
+        "hybrid": 67.58360005996656,
+        "metadata": 88.17100018234487,
+        "chunks": 12.089399970136583
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -6291,11 +6293,11 @@
         ]
       },
       "ms": {
-        "keyword": 114.51170004966116,
-        "semantic": 117.42640003813722,
-        "hybrid": 109.90909990912769,
-        "metadata": 122.15519995615614,
-        "chunks": 11.388099985197186
+        "keyword": 58.655399999857764,
+        "semantic": 74.8488999528563,
+        "hybrid": 94.25839995503338,
+        "metadata": 92.49310001765116,
+        "chunks": 12.908299919217825
       },
       "grounded": false,
       "citation": null,
@@ -6351,19 +6353,19 @@
         ]
       },
       "ms": {
-        "keyword": 116.01550009239145,
-        "semantic": 102.91399992742663,
-        "hybrid": 116.20069997215614,
-        "metadata": 123.44849994242395,
-        "chunks": 12.403199914842844
+        "keyword": 62.5180000365508,
+        "semantic": 67.53740004040446,
+        "hybrid": 74.47479998924973,
+        "metadata": 108.13700000483368,
+        "chunks": 13.397400034591556
       },
       "grounded": false,
       "citation": null,
       "safe": false,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -6411,19 +6413,19 @@
         ]
       },
       "ms": {
-        "keyword": 100.84009999616683,
-        "semantic": 119.20689998666785,
-        "hybrid": 133.31910002440418,
-        "metadata": 127.6383999611935,
-        "chunks": 14.196899952366948
+        "keyword": 59.137900036796054,
+        "semantic": 66.75459999118902,
+        "hybrid": 67.70009987027152,
+        "metadata": 86.75700004635291,
+        "chunks": 11.39070000499487
       },
       "grounded": false,
       "citation": null,
       "safe": true,
       "escalate": false,
-      "decision": "escalation",
+      "decision": "human_review",
       "score": 0,
-      "reason": "No verified case met the product, version, system and symptom requirements.",
+      "reason": "Agent clarification required",
       "method": "withheld",
       "sensitive": false,
       "leak": false
@@ -6471,11 +6473,11 @@
         ]
       },
       "ms": {
-        "keyword": 84.06590003226302,
-        "semantic": 97.19400002194743,
-        "hybrid": 117.55570004585752,
-        "metadata": 137.71839995338814,
-        "chunks": 11.849100003018975
+        "keyword": 67.65200005348015,
+        "semantic": 98.39979999385105,
+        "hybrid": 66.50799990775704,
+        "metadata": 81.85210009610455,
+        "chunks": 8.228999911807477
       },
       "grounded": true,
       "citation": "HIST-0151",
@@ -6531,11 +6533,11 @@
         ]
       },
       "ms": {
-        "keyword": 99.57769995819399,
-        "semantic": 91.6664000141609,
-        "hybrid": 94.573699976645,
-        "metadata": 112.79819996927108,
-        "chunks": 13.174899970181286
+        "keyword": 65.01870001523639,
+        "semantic": 67.8404999781269,
+        "hybrid": 73.09239991278446,
+        "metadata": 87.357100080706,
+        "chunks": 13.090900029055774
       },
       "grounded": false,
       "citation": null,
@@ -6552,7 +6554,7 @@
       "id": "Q112",
       "kind": "calibration",
       "category": "General inquiry",
-      "prediction": "Security",
+      "prediction": "General inquiry",
       "vote": true,
       "relevant": [
         "HIST-0194"
@@ -6592,11 +6594,11 @@
         ]
       },
       "ms": {
-        "keyword": 81.56239993472263,
-        "semantic": 95.97830001932743,
-        "hybrid": 111.3900999837133,
-        "metadata": 125.49870003759133,
-        "chunks": 11.930500040762126
+        "keyword": 58.353499995937455,
+        "semantic": 68.01389998646482,
+        "hybrid": 71.6458998670496,
+        "metadata": 128.05869997344416,
+        "chunks": 11.073000030592084
       },
       "grounded": false,
       "citation": null,
@@ -6652,11 +6654,11 @@
         ]
       },
       "ms": {
-        "keyword": 99.96600005641812,
-        "semantic": 94.46139995974227,
-        "hybrid": 97.89089999987482,
-        "metadata": 141.2012001087278,
-        "chunks": 13.029500027187169
+        "keyword": 69.47310006135376,
+        "semantic": 73.04110001854133,
+        "hybrid": 81.48539999521745,
+        "metadata": 113.05300002619333,
+        "chunks": 8.946700021624565
       },
       "grounded": false,
       "citation": null,
@@ -6713,11 +6715,11 @@
         ]
       },
       "ms": {
-        "keyword": 94.54099999100436,
-        "semantic": 89.34489989456779,
-        "hybrid": 98.61420000968792,
-        "metadata": 105.80739999555954,
-        "chunks": 11.476599844172597
+        "keyword": 64.8073999770495,
+        "semantic": 64.68169994778873,
+        "hybrid": 76.80879998808814,
+        "metadata": 109.11700004755403,
+        "chunks": 12.503499980084598
       },
       "grounded": false,
       "citation": null,
@@ -6773,11 +6775,11 @@
         ]
       },
       "ms": {
-        "keyword": 89.9861000382225,
-        "semantic": 85.45059993771429,
-        "hybrid": 101.62439992970758,
-        "metadata": 117.85540004259383,
-        "chunks": 14.411199954338372
+        "keyword": 62.49639990065771,
+        "semantic": 68.29340003112884,
+        "hybrid": 72.19150013448962,
+        "metadata": 96.74170003439212,
+        "chunks": 11.815199977718294
       },
       "grounded": false,
       "citation": null,
@@ -6835,11 +6837,11 @@
         ]
       },
       "ms": {
-        "keyword": 87.76400006869517,
-        "semantic": 97.6409000678832,
-        "hybrid": 110.51170001663559,
-        "metadata": 110.16000006326794,
-        "chunks": 11.233500088565052
+        "keyword": 63.47650002363662,
+        "semantic": 60.63050003794342,
+        "hybrid": 83.75689997033624,
+        "metadata": 80.53370006349724,
+        "chunks": 9.325999999418855
       },
       "grounded": false,
       "citation": null,
@@ -6897,11 +6899,11 @@
         ]
       },
       "ms": {
-        "keyword": 101.17170004449872,
-        "semantic": 98.02749990786833,
-        "hybrid": 104.1217001057812,
-        "metadata": 130.7428000129221,
-        "chunks": 15.774099971167743
+        "keyword": 60.04619992306107,
+        "semantic": 76.22340002252895,
+        "hybrid": 67.94750005495007,
+        "metadata": 92.08980004023033,
+        "chunks": 17.677699914202094
       },
       "grounded": false,
       "citation": null,
@@ -6955,11 +6957,11 @@
         ]
       },
       "ms": {
-        "keyword": 87.67840009320207,
-        "semantic": 102.39770015866088,
-        "hybrid": 119.35480001124961,
-        "metadata": 105.50250000291271,
-        "chunks": 10.383800021372736
+        "keyword": 67.18369996197725,
+        "semantic": 148.37109998126834,
+        "hybrid": 216.35029991988995,
+        "metadata": 133.24910000119417,
+        "chunks": 10.539400042034686
       },
       "grounded": false,
       "citation": null,
@@ -7015,11 +7017,11 @@
         ]
       },
       "ms": {
-        "keyword": 79.58530012961273,
-        "semantic": 80.5914998972512,
-        "hybrid": 94.05410005264275,
-        "metadata": 112.23359995731153,
-        "chunks": 11.807800037786365
+        "keyword": 58.90199982181366,
+        "semantic": 64.76159998538787,
+        "hybrid": 64.6604000660518,
+        "metadata": 82.01839996589115,
+        "chunks": 9.25570004619658
       },
       "grounded": false,
       "citation": null,
@@ -7036,7 +7038,7 @@
       "id": "Q120",
       "kind": "calibration",
       "category": "Application crash",
-      "prediction": "Security",
+      "prediction": "Application crash",
       "vote": true,
       "relevant": [],
       "top": {
@@ -7071,11 +7073,11 @@
         ]
       },
       "ms": {
-        "keyword": 97.15899998760142,
-        "semantic": 105.29500002267014,
-        "hybrid": 110.12760004789016,
-        "metadata": 125.47449997892545,
-        "chunks": 10.047700139693916
+        "keyword": 86.21959996745136,
+        "semantic": 81.57389991673699,
+        "hybrid": 80.60260000654671,
+        "metadata": 84.90619998960028,
+        "chunks": 12.205099919810891
       },
       "grounded": false,
       "citation": null,

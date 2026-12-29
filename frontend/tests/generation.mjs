@@ -56,6 +56,15 @@ print(json.dumps([compose(ctx,best,ev).model_dump(),best]))`,[ctx,matches.rows,e
     "select resolution_job($1,'test','v1','tri','gen',$2,$3,$4,$5,$6) result",
     [op,ticket,expected,JSON.stringify(data),JSON.stringify(hits),JSON.stringify(assessment)])
   await assert.rejects(job("read"),{code:"42501"})
+  await db.exec("begin")
+  await resolve("save",snap.revision,{status:"insufficient",next_action:"Ask for the app version."},
+    {decision:"human_review",reason:"Agent clarification required",score:0,eligible:false})
+  const question=await resolve("read")
+  assert.equal(question.current.response.next_action,"Ask for the app version.")
+  assert.equal(question.current.response.reply,undefined)
+  assert.deepEqual(question.queues,[])
+  await assert.rejects(resolve("approve",question.current.id),{code:"PT409"})
+  await db.exec("rollback")
   const score={decision:"human_review",score:95}
   await resolve("save",snap.revision,reply,score,[hit])
   const current=(await resolve("read")).current

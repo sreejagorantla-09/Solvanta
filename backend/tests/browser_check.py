@@ -8,7 +8,8 @@ from pathlib import Path
 from urllib.request import urlopen
 
 root = Path(__file__).resolve().parents[2]
-edge = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
+chrome = Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
+browser = chrome if chrome.is_file() else Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 frontend = "http://localhost:5173"
 api = "http://localhost:8000"
 
@@ -27,13 +28,13 @@ def ready(url):
 def check(expected, path=""):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as profile:
         result = subprocess.run(
-            [edge, "--headless", "--disable-gpu", "--no-first-run",
+            [browser, "--headless", "--disable-gpu", "--no-first-run",
              f"--user-data-dir={profile}", "--virtual-time-budget=8000",
              "--dump-dom", frontend + path],
             capture_output=True, timeout=35, check=True,
         )
         assert expected.encode() in result.stdout, result.stdout[-1300:]
-        print("PASS", expected, flush=True)
+        print("PASS", path, expected, flush=True)
 
 
 if __name__ == "__main__":
@@ -46,11 +47,12 @@ if __name__ == "__main__":
     )
     try:
         ready(frontend)
+        check("Solvanta support", "/")
         check("Sign in</h1>", "/login")
         check("Create account</h1>", "/register")
         check("Page not found", "/status")
         check("Sign in</h1>", "/admin/status")
-        for _ in range(2):
+        for path in ("/ADMIN/status/", "/desk"):
             server = subprocess.Popen(
                 [sys.executable, "-m", "uvicorn", "app.main:app"],
                 cwd=root / "backend",
@@ -58,7 +60,7 @@ if __name__ == "__main__":
             try:
                 ready(api + "/docs")
                 ready(api + "/api/v1/health")
-                check("Sign in</h1>", "/admin/status")
+                check("Sign in</h1>", path)
             finally:
                 server.terminate()
                 server.wait()

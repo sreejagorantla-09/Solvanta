@@ -3,7 +3,7 @@ from app.rag.sanitization.pipeline import sanitize, for_ai, POLICY
 from app.rag.retrieval.pipeline import CODE, OS
 from .classifier import predict, MODEL
 
-VERSION = "triage-1"
+VERSION = "triage-2"
 QUEUES = {"Security":"Security Team","Payment":"Billing Support",
           "Authentication":"Account Support","General inquiry":"General Support",
           "Other":"Manual Review"}
@@ -23,6 +23,14 @@ RULES = {
     "Performance":r"\b(?:slow\w*|lag\w*|freez\w*|frozen|sluggish|SLOW_\d+)\b",
     "General inquiry":r"\b(?:how (?:do|can|to)|where (?:do|is|can)|change (?:my )?language|downloaded report)\b",
 }
+# Context matters for a shared timeout code. Never infer the issue from ERR_504 alone.
+CONTEXT = {
+    "Application crash": r"\b(?:app|program|window|splash screen|launch\w*|start[- ]?up)\b.{0,55}\b(?:vanish\w*|disappear\w*|quits?|kicks? me out|terminat\w*|closes?|cras+h\w*|crashs?)\b",
+    "Network": r"\b(?:disconnected|airplane|flight) mode\b|\b(?:proxy|gateway|router|wireless|connectivity|reconnect\w*|signal (?:drops?|fades?))\b",
+    "General inquiry": r"\b(?:language|locale)\s+(?:settings?|chang\w*|preferences?)\b|\b(?:menus?|interface)\b.{0,40}\b(?:language|locale)\b",
+    "Notifications": r"\b(?:push messages?|notification channels?|remind[ae]rs?|quiet hours|muted channel)\b",
+    "Performance": r"\b(?:stutter\w*|choppy|unresponsive|sluggish|delayed scrolling)\b",
+}
 BLOCKED = r"\b(?:unusable|cannot open|can't open|unable to open|every time|immediately|completely blocked|locked out|won't start|cannot work|can't work|unable to work|cannot use|can't use)\b"
 
 
@@ -41,10 +49,18 @@ def classify(problem, technical, flags, vote=None):
     launch_failure = re.search(r"\b(disappears?|vanishes?|exits?|closes?|quits?)\b.{0,55}\b(launch\w*|start\w*|open\w*|logo)\b",text,re.I)
     if launch_failure and "Application crash" not in matches:
         matches.insert(0,"Application crash")
+    # New context must not cancel an existing specialist signal.
+    specialist = not matches and vote and vote.category in ("Security","Payment","Authentication")
+    for name,pattern in CONTEXT.items():
+        if name not in matches and re.search(pattern, problem, re.I):
+            matches.append(name)
     if len(problem.split())<4 and not matches:
         vote=None
-    category = matches[0] if matches else vote.category if vote else "Other"
+    # Abstain on unsupported predictions. Preserve specialist routing independently.
+    category = matches[0] if matches else "Other"
     reasons = ["Rule matched "+name for name in matches]
+    if specialist and vote:
+        flags = [*flags, "Unconfirmed sensitive category"]
     if "Critical outage" in flags:
         category="Network"
     if "Suspected fraud" in flags or "Security incident" in flags:
@@ -75,13 +91,15 @@ def classify(problem, technical, flags, vote=None):
         reasons.append("No specific category rule")
     review=bool(flags or not vote or conflict or len(matches)!=1 or category=="Other")
     queue=QUEUES.get(category,"Technical Support")
+    if "Unconfirmed sensitive category" in flags and not urgent:
+        queue=QUEUES[vote.category]
     if "Critical outage" in flags and category!="Security":
         queue="Urgent Technical Support"
     if ("Instruction conflict" in flags or "Privacy review" in flags) and not urgent and category!="Security":
         queue="Manual Review"
     level="Limited" if not vote or category=="Other" else "Mixed" if review else "Strong"
     return dict(category=category,severity=severity,priority=priority,queue=queue,
-                risk_flags=flags,escalate=urgent or category=="Security",review=review,
+                risk_flags=flags,escalate=urgent or category=="Security" or "Unconfirmed sensitive category" in flags,review=review,
                 reasons=reasons,confidence=level,technical=technical,
                 model=MODEL if vote else "rules",vote=vote.model_dump() if vote else None)
 

@@ -48,7 +48,7 @@ The synthetic questions and histories share authored scenarios. Supplied metadat
 
 ### 12. What trade-off did you observe?
 
-The simulated escalation policy caught all 51 required referrals but made 89 referrals overall. The extra 38 create workload. I would examine the 22 cases missing compatible evidence before relaxing any safety rule.
+The [updated policy](PHASE17.md) caught all 51 required referrals and reduced total referrals from 89 to 71. Agents still need to ask for information on the 18 cases that changed routes. I would measure follow-up time before claiming any time savings.
 
 ### 13. What would you investigate before scaling up?
 

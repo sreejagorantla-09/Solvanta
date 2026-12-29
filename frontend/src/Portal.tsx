@@ -1,5 +1,5 @@
 import {useState,useEffect,type ReactNode} from "react"
-import {Activity,Archive,ArrowRight,BookOpen,Boxes,ChartColumn,CheckCheck,CircleUserRound,Database,FileUp,FlaskConical,Inbox,LayoutDashboard,LogOut,Menu,PlusCircle,Search,ShieldCheck,ShieldAlert,Users,X,type LucideIcon} from "lucide-react"
+import {Activity,Archive,ArrowRight,BookOpen,Boxes,ChartColumn,CheckCheck,CircleUserRound,FileUp,FlaskConical,Inbox,LayoutDashboard,LogOut,Menu,PlusCircle,Search,ShieldCheck,ShieldAlert,Users,X,type LucideIcon} from "lucide-react"
 import {supabase} from "./services/supabase"
 import {request,type Profile} from "./services/tickets"
 
@@ -19,14 +19,18 @@ const customer:Item[]=[["/desk","Overview",LayoutDashboard],["/desk?view=new","S
 export function Brand({compact=false}:{compact?:boolean}){
  return <a href="/" className="brand"><img src={compact?"/solvanta-light.svg":"/solvanta.svg"} alt="Solvanta" /></a>
 }
-export default function Portal({children}:{children:(p:Profile)=>ReactNode}){
+// Use the registered route so alternate casing or a trailing slash cannot change access.
+export default function Portal({path,children}:{path:string;children:(p:Profile)=>ReactNode}){
  const [user,set]=useState<Profile>()
  const [error,warn]=useState("")
  const [open,toggle]=useState(false)
- const path=location.pathname
  useEffect(()=>{
+   if(!supabase){
+     location.replace("/login")
+     return
+   }
    let active=true
-   const listener=supabase?.auth.onAuthStateChange((_,s)=>{
+   const listener=supabase.auth.onAuthStateChange((_,s)=>{
      if(!s){
        const view = new URLSearchParams(location.search).get("view")
        location.replace(path==="/desk" && (view==="new" || view==="list") ? "/login?view="+view : "/login")
@@ -36,11 +40,14 @@ export default function Portal({children}:{children:(p:Profile)=>ReactNode}){
    if(!user)request<Profile>("auth/me").then(p=>{
      if(!active)return
      const home=p.role==="admin"?"/admin":"/desk"
-     if((path==="/desk"&&p.role==="agent"&&new URLSearchParams(location.search).get("view")==="new")||(path.startsWith("/admin")&&p.role!=="admin")||(path==="/desk"&&p.role==="admin")||
-        (path==="/retrieval"&&p.role==="customer"))location.replace(home)
+     const newTicket=new URLSearchParams(location.search).get("view")==="new"
+     const allowed=path==="/desk" ? p.role==="customer" || (p.role==="agent" && !newTicket)
+       : path==="/retrieval" ? p.role==="admin" || p.role==="agent"
+       : p.role==="admin"
+     if(!allowed)location.replace(home)
      else set(p)
    }).catch(e=>warn(e.message))
-   return ()=>{active=false;listener?.data.subscription.unsubscribe()}
+   return ()=>{active=false;listener.data.subscription.unsubscribe()}
  },[user,path])
  if(!user)return <main className="p-10 text-center" role="status">{error||"Checking your account…"} {error&&<a href="/account">Open account</a>}</main>
  const role=user.role

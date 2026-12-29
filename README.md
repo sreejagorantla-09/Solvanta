@@ -39,6 +39,10 @@ The offline benchmark searched 160 verified synthetic cases. The first three met
 
 The synthetic prompts share scenarios with the corpus and supply structured technical fields. These results measure evidence retrieval. Customer resolution rates and real-world performance remain unmeasured. [Methodology](docs/PHASE13.md) · [Recorded results](data/evaluation/benchmark/report.json)
 
+## Triage and review
+
+On the same 100 synthetic queries, revised triage rules increased classification accuracy from 76% to 95%. Agents could request clarification on 18 cases previously sent to specialists. All 51 labeled specialist cases still escalated. [Results and limitations](docs/PHASE17.md)
+
 ## Local development
 
 Start with the [Windows setup below](#windows-setup), then follow the [complete setup, API guide, demo and deployment checklist](docs/RELEASE.md). See the [verification report](docs/PHASE14.md) for test coverage and open checks. The [early development walkthroughs](docs/EARLY_SETUP.md) cover individual migrations.
@@ -54,6 +58,7 @@ node --version
 npm.cmd --version
 git --version
 & $python -m venv backend\.venv
+backend\.venv\Scripts\python.exe -m pip install --upgrade "pip>=26.2"
 backend\.venv\Scripts\python.exe -m pip install -r backend\requirements.lock
 backend\.venv\Scripts\python.exe -m pip install -r backend\requirements-triage.txt
 backend\.venv\Scripts\python.exe backend/app/rag/embeddings/model.py
@@ -93,11 +98,11 @@ Invoke-RestMethod http://localhost:8000/api/v1/health
 git status --short
 ```
 
-Expect status ok and PASS local regression suite. The build checks TypeScript before generating frontend/dist.
+Expect status ok and PASS local regression suite. The build checks TypeScript before generating frontend/dist. See the [local security and performance review](docs/PHASE18.md) for coverage and limitations.
 
 With the admin System status page open, stop the backend with Ctrl+C and click Check connection. Expect Connection failed. Restart it and click again. Expect Backend connected. Stop both servers with Ctrl+C when done.
 
-Optional automated check with both servers stopped and Microsoft Edge installed at the standard path
+Optional automated check with both servers stopped and Chrome or Microsoft Edge installed at the standard Windows path
 
 ```powershell
 backend\.venv\Scripts\python.exe backend\tests\browser_check.py

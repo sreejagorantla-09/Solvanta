@@ -16,6 +16,12 @@ try{
  grant usage on schema auth to authenticated;`)
  for(const name of readdirSync(dir).filter(n=>n.endsWith(".sql")).sort())
    await db.exec(readFileSync(new URL(name,dir),"utf8"))
+ const tables=(await db.query(`select relname, relrowsecurity,
+     has_table_privilege('anon',oid,'SELECT,INSERT,UPDATE,DELETE') as anonymous_access
+   from pg_class where relnamespace='public'::regnamespace and relkind in ('r','p')`)).rows
+ assert.ok(tables.some(t=>t.relname==="tickets"))
+ assert.deepEqual(tables.filter(t=>!t.relrowsecurity || t.anonymous_access),[])
+ console.log("PASS row security and anonymous grants on",tables.length,"public tables")
  for(const [i,role] of ["customer","agent","admin","customer"].entries()){
    await db.query("insert into auth.users values($1,$2)",[uid(i),"user"+i+"@example.com"])
    await db.query("update profiles set role=$1 where id=$2",[role,uid(i)])

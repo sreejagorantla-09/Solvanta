@@ -11,6 +11,8 @@ async def read_profile(client: httpx.AsyncClient, user_id: UUID) -> Profile | No
     })
     response.raise_for_status()
     rows = response.json()
+    if not isinstance(rows, list) or len(rows) > 1:
+        raise ValueError("Invalid profile response")
     if not rows:
         return None
     profile = Profile.model_validate(rows[0])

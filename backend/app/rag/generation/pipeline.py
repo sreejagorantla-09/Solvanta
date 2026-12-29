@@ -7,7 +7,7 @@ from app.rag.triage.pipeline import flags_for
 from app.rag.triage.classifier import MODEL
 from .generator import Draft, generate, variants
 
-VERSION="draft-1"
+VERSION="draft-2"
 # Audited demo action vocabulary. New historical instructions require review.
 ACTIONS={
     "install the approved 2.4.1 patch", "use a device with sufficient free space",
@@ -34,6 +34,17 @@ class Suggestion(BaseModel):
     reply: str | None=None
     method: str="withheld"
     model: str | None=None
+
+
+class Clarification(Suggestion):
+    """Private agent guidance. Never a sendable draft."""
+    status: Literal["insufficient"] = "insufficient"
+    reply: None = None
+
+
+def clarify(reason, request):
+    return Clarification(issue_summary="More information needed", evidence_explanation=reason,
+                         next_action=request)
 
 
 def stop(status,reason):
@@ -63,8 +74,6 @@ def context(snapshot):
         details={k:scrub(v) for k,v in src["technical"].items() if v}
     except ValueError:
         return stop("blocked","A privacy check did not pass.")
-    if not all(details.get(k) for k in ("product","product_version","operating_system")):
-        return stop("insufficient","Confirm the product, version and operating system first.")
     problem="\n".join([subject,*messages])
     codes={m.group().upper() for m in CODE.finditer(problem)}
     if details.get("error_code"):
@@ -73,6 +82,11 @@ def context(snapshot):
         return stop("conflict","Multiple error codes need clarification.")
     if codes:
         details["error_code"]=codes.pop()
+    fields={"product":"product name","product_version":"app version","operating_system":"operating system"}
+    missing=[label for key,label in fields.items() if not details.get(key)]
+    if missing:
+        return clarify("Technical details are missing.",
+                       "Ask the customer to confirm the following before suggesting a fix: "+", ".join(missing)+".")
     category=decision.get("category",triage["category"])
     if category in ("Security","Payment","Other"):
         return stop("blocked","The category requires specialist review or clarification.")
@@ -86,17 +100,24 @@ def context(snapshot):
 def candidates(ctx,rows):
     ranked=rank(rows,ctx["hints"],len(rows))
     supported=[]
+    plausible=set()
     for row in ranked:
         if any((row.get(k) or "").casefold()!=v.casefold() for k,v in ctx["details"].items() if k!="error_code"):
             continue
         if ctx["details"].get("error_code") and not row["exact"]:
             continue
+        if row["verification"] and row["resolution"] and (row["exact"] or row["keyword"]):
+            plausible.add(row["resolution"].rstrip(".").lower())
         if (row["semantic"] or 0)<.50 or not (row["keyword"] or row["exact"]):
             continue
         if not row["verification"] or not row["resolution"]:
             continue
         supported.append(row)
     if not supported:
+        if len(plausible)==1 and plausible.issubset(ACTIONS):
+            return clarify("The technical details match, but the symptoms are too uncertain.",
+                           "Ask what happened immediately before the problem and what appeared on screen. "
+                           "Do not suggest a fix until the symptoms are confirmed.")
         return stop("insufficient","No verified case met the product, version, system and symptom requirements.")
     if len({r["resolution"].lower().strip() for r in supported})>1:
         return stop("conflict","Compatible cases recommend different actions.")

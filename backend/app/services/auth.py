@@ -21,7 +21,10 @@ async def current_profile(
             if response.status_code in (400, 401, 403):
                 raise unauthorized
             response.raise_for_status()
-            profile = await read_profile(client, UUID(response.json()["id"]))
+            identity = response.json()
+            if not isinstance(identity, dict) or not isinstance(identity.get("id"), str):
+                raise ValueError("Invalid identity response")
+            profile = await read_profile(client, UUID(identity["id"]))
     except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
         raise HTTPException(503, "Identity service unavailable") from exc
     if not profile:

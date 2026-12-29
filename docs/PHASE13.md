@@ -16,7 +16,7 @@ All live totals use support tickets, excluding historical imports. Counts cover 
 
 ## Offline benchmark 1
 
-[Measured report](../data/evaluation/benchmark/report.json) · [Test set](../data/evaluation/benchmark/test.json) · [Calibration](../data/evaluation/benchmark/calibration.json)
+[Original measured report](../data/evaluation/benchmark/baseline-13.json) · [Updated comparison](PHASE17.md) · [Test set](../data/evaluation/benchmark/test.json) · [Calibration](../data/evaluation/benchmark/calibration.json)
 
 Only 160 verified cases from the 200 synthetic histories were searchable. The 20 calibration and 100 test prompts stay outside the index. They share authored scenarios with the corpus and are not an independent sample of real customers. Structured product, version, OS and code fields supplied by the scenarios give metadata filtering an advantage. Live promoted tickets are excluded.
 

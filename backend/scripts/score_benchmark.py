@@ -10,7 +10,8 @@ import numpy as np
 from scripts.benchmark_inputs import OUT, dataset, fingerprint
 from app.rag.embeddings.provider import embed, MiniLM
 from app.rag.generation.decision import decide, LOW_RISK
-from app.rag.generation.pipeline import context, candidates, compose, Suggestion, stop
+from app.rag.generation.pipeline import context, candidates, compose, Suggestion, stop, VERSION as DRAFT_VERSION
+from app.rag.triage.pipeline import VERSION as TRIAGE_VERSION
 from app.rag.retrieval.pipeline import rank, MIN_COSINE
 from app.rag.triage.classifier import MODEL
 
@@ -145,6 +146,7 @@ def main():
     assert len(test)==100 and len(calibration)==20
     report=dict(version="benchmark-1",fingerprint=fingerprint(),measured_at=datetime.now(timezone.utc).isoformat(),
         configuration=dict(embedding=MiniLM.name,revision=MiniLM.revision,triage=MODEL,corpus=len(ev),
+            triage_rules=TRIAGE_VERSION,draft_rules=DRAFT_VERSION,
             n=len(test),answerable=sum(bool(r["relevant"]) for r in test),calibration=len(calibration),
             environment="Local CPU · PGlite · synthetic cases · simulated decisions"),
         retrieval={m:retrieval(test,m) for m in METHODS},quality=quality(test),thresholds=sweep(calibration),

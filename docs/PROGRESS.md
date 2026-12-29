@@ -12,3 +12,5 @@ Phase 1 verified. Phase 2 customer and agent sign-in demonstrated. Phase 3 migra
 | 14 | [Local validation and security review](PHASE14.md), [deployment preparation](RELEASE.md) and planned hosted checks complete. [Learner walkthrough](LEARNING_JOURNAL.md) remains open. No deployment performed. |
 | 15 | Desktop refinements, customer-only ticket shortcuts and admin-only System status. Signed-out homepage and login captured in Phase 16. |
 | 16 | [Portfolio walkthrough](PROJECT_OVERVIEW.md), [demo script](DEMO_SCRIPT.md), [résumé](RESUME.md) and [interview practice](INTERVIEW_PREPARATION.md). Local regression suite passed. Authenticated demo rehearsal remains open. |
+| 17 | [Triage and clarification](PHASE17.md) verified locally. 95/100 correct categories, 51/51 required referrals and 18 additional cases routed to agent review. |
+| 18 | [Code cleanup, performance and local security review](PHASE18.md). No hosted configuration changes or deployment. |

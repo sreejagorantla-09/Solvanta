@@ -3,7 +3,6 @@ import { lazy, Suspense, useEffect, useState, type FormEvent } from "react"
 import { request, categories, priorities, states, type Profile, type Ticket, type QueueItem, type Summary } from "../services/tickets"
 import {Inbox,Activity,Clock3,CheckCheck} from "lucide-react"
 const Thread=lazy(()=>import("./Thread"))
-import "./desk.css"
 
 const params = new URLSearchParams(location.search)
 const view = params.get("view") || "dashboard"
@@ -58,12 +57,16 @@ function List({agent,act}:{agent:boolean;act:Act}) {
     }
     if(view==="resolved")query.set("status","resolved")
     if(view==="archive") query.set("archived","true")
-    async function load() {
-      if(dashboard) setSummary(await request<Summary>("tickets/summary"))
-      setRows(await request<Ticket[]>((referrals?"tickets/referrals?":queue?"tickets/queue?":"tickets?")+query))
-    }
-    load().catch(e=>setError(e.message))
-  },[])
+    const endpoint=referrals?"tickets/referrals":queue?"tickets/queue":"tickets"
+    let active=true
+    Promise.all([
+      dashboard ? request<Summary>("tickets/summary") : undefined,
+      request<(Ticket|QueueItem)[]>(endpoint+"?"+query),
+    ]).then(([totals,tickets])=>{
+      if(active){setSummary(totals);setRows(tickets)}
+    }).catch(e=>{if(active)setError(e.message)})
+    return ()=>{active=false}
+  },[dashboard,queue,referrals])
   if(error) return <p role="alert">{error}</p>
   return <>
     {summary && <div className="metrics deskMetrics">

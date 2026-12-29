@@ -2,7 +2,7 @@
 import os
 import re
 from .generator import variants
-from .pipeline import ACTIONS, INJECTION
+from .pipeline import ACTIONS, FAILED, INJECTION, Clarification
 from app.rag.triage.pipeline import flags_for
 from app.rag.retrieval.pipeline import scrub
 
@@ -23,7 +23,7 @@ def decide(snap, suggestion, selected):
 
     def result(route, reason):
         return dict(decision=route, reason=reason, points=parts, score=sum(parts.values()),
-                    eligible=False, policy="provisional-1")
+                    eligible=False, policy="provisional-2")
 
     if snap["risk"] or tri.get("escalate") or tri.get("risk_flags") or tri.get("privacy") == "blocked":
         return result("escalation", "Risk or privacy restriction")
@@ -34,6 +34,14 @@ def decide(snap, suggestion, selected):
         return result("escalation", "Sensitive case requires a specialist")
     if status == "blocked" and (not tri or suggestion.evidence_explanation.startswith("Review the mixed")):
         return result("human_review", "Complete the triage review first")
+    if isinstance(suggestion, Clarification):
+        # A support agent must ask the question. Never assign evidence points or send it.
+        if (snap.get("first_contact") and len(snap["turns"]) == 1
+                and tri.get("privacy") == "passed" and tri.get("priority") in ("low","medium")
+                and tri.get("category") in ("Application crash","Network","Notifications","Performance","General inquiry")
+                and not FAILED.search(src["subject"]+"\n"+snap["turns"][0])):
+            return result("human_review", "Agent clarification required")
+        return result("escalation", "Insufficient evidence requires specialist review")
     if status != "draft" or not selected:
         return result("escalation", suggestion.evidence_explanation)
     row = selected
