@@ -1,0 +1,151 @@
+[
+  {
+    "source_ticket_id": "HIST-0001",
+    "subject": "Sign-in loops",
+    "product": "",
+    "product_version": "2.4",
+    "operating_system": "Android 14",
+    "error_codes": [
+      "AUTH_401"
+    ],
+    "category": "Authentication",
+    "subtype": "",
+    "priority": "medium",
+    "status": "resolved",
+    "is_verified": true,
+    "verification_sequence": 7,
+    "messages": [
+      {
+        "sequence_no": 1,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T06:07:00+00:00",
+        "body": "Can someone help? Could you help with CloudVault? Since moving to 2.4, the login screen keeps coming back."
+      },
+      {
+        "sequence_no": 2,
+        "speaker": "agent",
+        "timestamp": "2025-01-01T06:14:00+00:00",
+        "body": "What system are you using and what does the status panel show?"
+      },
+      {
+        "sequence_no": 3,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T06:21:00+00:00",
+        "body": "Using Android 14 here. I copied this from the status page: Cookies blocked AUTH_401"
+      },
+      {
+        "sequence_no": 4,
+        "speaker": "agent",
+        "timestamp": "2025-01-01T06:28:00+00:00",
+        "body": "Can you check the status again in a few minutes?"
+      },
+      {
+        "sequence_no": 5,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T06:35:00+00:00",
+        "body": "Still happening. Sorry for the late reply."
+      },
+      {
+        "sequence_no": 6,
+        "speaker": "agent",
+        "timestamp": "2025-01-01T06:42:00+00:00",
+        "body": "Our checks suggest the browser blocked the session cookie. Please allow cookies for the app site."
+      },
+      {
+        "sequence_no": 7,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T06:49:00+00:00",
+        "body": "That worked. Everything looks normal again on Android 14."
+      }
+    ]
+  },
+  {
+    "source_ticket_id": "HIST-0002",
+    "subject": "Sign-in loops",
+    "product": "PayBridge",
+    "product_version": "2.1",
+    "operating_system": "Android 14",
+    "error_codes": [
+      "AUTH_401"
+    ],
+    "category": "Authentication",
+    "subtype": "",
+    "priority": "medium",
+    "status": "reopened",
+    "is_verified": false,
+    "verification_sequence": null,
+    "messages": []
+  },
+  {
+    "source_ticket_id": "HIST-0003",
+    "subject": "Delayed login codes",
+    "product": "ConnectHub",
+    "product_version": "2.1",
+    "operating_system": "macOS 14",
+    "error_codes": [
+      "OTP_03"
+    ],
+    "category": "Authentication",
+    "subtype": "",
+    "priority": "medium",
+    "status": "unknown",
+    "is_verified": false,
+    "verification_sequence": null,
+    "messages": [
+      {
+        "sequence_no": 1,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T18:07:00+00:00",
+        "body": "Hi, sorry for the long note. My login codes arrive too late. This started yesterday on ConnectHub 2.1."
+      },
+      {
+        "sequence_no": 2,
+        "speaker": "agent",
+        "timestamp": "2025-01-01T18:14:00+00:00",
+        "body": "Could you share the OS and any diagnostic text? Please leave out personal details."
+      },
+      {
+        "sequence_no": 3,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T18:21:00+00:00",
+        "body": "macOS 14. The panel says Mail grouped in Digest. OTP_03"
+      },
+      {
+        "sequence_no": 4,
+        "speaker": "agent",
+        "timestamp": "2025-01-01T18:28:00+00:00",
+        "body": "Does refreshing the view make any difference?"
+      },
+      {
+        "sequence_no": 5,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T18:35:00+00:00",
+        "body": "Still happening. Sorry for the late reply."
+      },
+      {
+        "sequence_no": 6,
+        "speaker": "agent",
+        "timestamp": "2025-01-01T18:42:00+00:00",
+        "body": "Our checks suggest the inbox batches messages. Please turn off digest delivery for the sign-in sender."
+      },
+      {
+        "sequence_no": 7,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T18:49:00+00:00",
+        "body": "It worked this morning."
+      },
+      {
+        "sequence_no": 8,
+        "speaker": "agent",
+        "timestamp": "2025-01-01T18:56:00+00:00",
+        "body": "Thanks, we will close the case."
+      },
+      {
+        "sequence_no": 9,
+        "speaker": "customer",
+        "timestamp": "2025-01-01T19:03:00+00:00",
+        "body": "It came back tonight. Please reopen this."
+      }
+    ]
+  }
+]

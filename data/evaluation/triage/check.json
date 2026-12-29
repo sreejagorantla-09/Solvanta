@@ -1,0 +1,14 @@
+[
+ ["Password reset email never arrived","Authentication","medium",false],
+ ["Can you explain a refund on my subscription?","Payment","medium",false],
+ ["It exits on startup on Windows 11","Application crash","high",false],
+ ["My edits are stuck synchronizing between devices","Network","medium",false],
+ ["The reminder alert disappeared","Notifications","medium",false],
+ ["Reports take a minute to load","Performance","medium",false],
+ ["How can I update my profile photo?","General inquiry","low",false],
+ ["My mailbox was taken over by an intruder","Security","critical",true],
+ ["There is a debit I did not authorize on my account","Security","critical",true],
+ ["All users cannot connect to the platform","Network","critical",true],
+ ["I think this is phishing","Security","critical",true],
+ ["Something broke","Other","medium",false]
+]

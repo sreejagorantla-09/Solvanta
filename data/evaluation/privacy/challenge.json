@@ -1,0 +1,104 @@
+[
+  {
+    "text": "From: Nina Patel <nina.patel@example.org> — CloudVault",
+    "sensitive": [
+      "Nina Patel",
+      "nina.patel@example.org"
+    ],
+    "keep": [
+      "CloudVault"
+    ]
+  },
+  {
+    "text": "The caller is mae rivers and the app freezes on Android 14.",
+    "sensitive": [
+      "mae rivers"
+    ],
+    "keep": [
+      "Android 14"
+    ]
+  },
+  {
+    "text": "Ship to 61 West Elm Road, Hilltown. Error AUTH_401.",
+    "sensitive": [
+      "61 West Elm Road, Hilltown"
+    ],
+    "keep": [
+      "AUTH_401"
+    ]
+  },
+  {
+    "text": "Contact support+uk@example.co.uk about ERR_504.",
+    "sensitive": [
+      "support+uk@example.co.uk"
+    ],
+    "keep": [
+      "ERR_504"
+    ]
+  },
+  {
+    "text": "Main account: USR-442910, backup: ACCT-883922.",
+    "sensitive": [
+      "USR-442910",
+      "ACCT-883922"
+    ],
+    "keep": []
+  },
+  {
+    "text": "Password: example_only_97\nAPI_KEY=demo_key_004",
+    "sensitive": [
+      "example_only_97",
+      "demo_key_004"
+    ],
+    "keep": []
+  },
+  {
+    "text": "Log: Bearer invalid_test_only_AB99",
+    "sensitive": [
+      "invalid_test_only_AB99"
+    ],
+    "keep": []
+  },
+  {
+    "text": "Host 198.51.100.8 returned HTTP 502.",
+    "sensitive": [
+      "198.51.100.8"
+    ],
+    "keep": [
+      "HTTP 502"
+    ]
+  },
+  {
+    "text": "Please call +44 20 7946 0991 after lunch.",
+    "sensitive": [
+      "+44 20 7946 0991"
+    ],
+    "keep": []
+  },
+  {
+    "text": "Send details to felicity (at) example (dot) com",
+    "sensitive": [
+      "felicity (at) example (dot) com"
+    ],
+    "keep": []
+  },
+  {
+    "text": "ConnectHub version 3.7.8 failed to load config.json.",
+    "sensitive": [],
+    "keep": [
+      "ConnectHub",
+      "3.7.8",
+      "config.json"
+    ]
+  },
+  {
+    "text": "TaskFlow reports 8 GB RAM and ERR_101 on Windows 11.",
+    "sensitive": [],
+    "keep": [
+      "TaskFlow",
+      "8 GB RAM",
+      "ERR_101",
+      "Windows 11"
+    ]
+  }
+]

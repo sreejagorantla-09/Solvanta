@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme static {
+  --color-mocha: #5B4632;
+  --color-champagne: #F4D9A0;
+  --color-burnt: #C8792C;
+  --color-ink: #352618;
+  --color-canvas: #faf6ef;
+  --color-russet: #91460f;
+  --color-slate-50: var(--color-canvas);
+  --color-slate-100: #f4ede3;
+  --color-slate-200: #e7dccd;
+  --color-slate-300: #cbb9a4;
+  --color-slate-400: #897663;
+  --color-slate-500: #78634f;
+  --color-slate-600: #675440;
+  --color-slate-700: var(--color-mocha);
+  --color-slate-800: #473322;
+  --color-slate-900: var(--color-ink);
+  --color-indigo-50: #fff3d9;
+  --color-indigo-100: #fae7bd;
+  --color-indigo-200: var(--color-champagne);
+  --color-indigo-500: var(--color-burnt);
+  --color-indigo-600: #ad5919;
+  --color-indigo-700: var(--color-russet);
+  --color-indigo-800: #72360f;
+  --color-indigo-950: #39200e;
+}
+
+::selection { background: var(--color-champagne); color: var(--color-ink); }
+html { accent-color: var(--color-burnt); }
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+[data-state] { --tone: var(--color-mocha); }
+[data-state="online"] { --tone: #008563; }
+[data-state="offline"] { --tone: #c43838; }
+.diagram {
+  background: radial-gradient(#ead2ad 1px, transparent 1px) center / 15px 15px #fff6e4;
+  font-size: 14px;
+  font-weight: 600;
+}
+.node {
+  @apply mb-2 grid size-16 place-items-center rounded-2xl border border-indigo-100 bg-white shadow-sm;
+}
+.node svg {
+  @apply size-8 fill-none stroke-indigo-700 stroke-2;
+  stroke-linecap: round;
+}

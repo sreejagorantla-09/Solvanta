@@ -1,0 +1,360 @@
+[
+  {
+    "id": "Q101",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Startup crash after update",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0060"
+    ],
+    "action": "install the approved 2.4.1 patch",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q102",
+    "kind": "calibration",
+    "text": "Test device report \u2014 There is barely any disk space and launching kicks me out",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0064"
+    ],
+    "action": "use a device with sufficient free space",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q103",
+    "kind": "calibration",
+    "text": "Test device report \u2014 preview crashes ... legacy renderer??",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "UI_16"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0041"
+    ],
+    "action": "select standard preview mode",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q104",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Sync timeout behind a proxy",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "3.0",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0080"
+    ],
+    "action": "retry on an approved direct connection",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q105",
+    "kind": "calibration",
+    "text": "Test device report \u2014 My edits stay on this device while disconnected mode is selected",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0084"
+    ],
+    "action": "turn off offline mode and resume sync",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q106",
+    "kind": "calibration",
+    "text": "Test device report \u2014 wifi keeps dropping lol...weak signal",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "3.0",
+      "operating_system": "Android 14",
+      "error_code": "NET_08"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0088"
+    ],
+    "action": "move closer to the access point",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q107",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Missing alerts in focus mode",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0134"
+    ],
+    "action": "allow alerts in the focus schedule",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q108",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Calendar nudges disappeared after I muted a channel",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0127"
+    ],
+    "action": "enable the reminder channel",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q109",
+    "kind": "calibration",
+    "text": "Test device report \u2014 dashboard slow!! all time filter",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0158"
+    ],
+    "action": "filter the report to this month",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q110",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Dashboard lag with animations",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.1",
+      "operating_system": "Android 14",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0151"
+    ],
+    "action": "enable reduced motion",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q111",
+    "kind": "calibration",
+    "text": "Test device report \u2014 How can I find a saved export?",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.1",
+      "operating_system": "Windows 11"
+    },
+    "category": "General inquiry",
+    "relevant": [
+      "HIST-0197"
+    ],
+    "action": "open Downloads and sort by date",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q112",
+    "kind": "calibration",
+    "text": "Test device report \u2014 language changed??",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "iOS 17"
+    },
+    "category": "General inquiry",
+    "relevant": [
+      "HIST-0194"
+    ],
+    "action": "select your preferred language in Display",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q113",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Sign-in loops when cookies are off",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "3.0",
+      "operating_system": "Windows 11",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0034"
+    ],
+    "action": "allow cookies for the app site",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q114",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Device time is wrong and authentication keeps restarting",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0011"
+    ],
+    "action": "enable automatic date and time",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q115",
+    "kind": "calibration",
+    "text": "Test device report \u2014 otp expired AGAIN... digest on",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "OTP_03"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0015"
+    ],
+    "action": "turn off digest delivery for the sign-in sender",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q116",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Payment status missing after checkout",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Payment",
+    "relevant": [
+      "HIST-0101",
+      "HIST-0103"
+    ],
+    "action": "avoid paying again and have billing verify the receipt",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q117",
+    "kind": "calibration",
+    "text": "Test device report \u2014 A purchase appears as both pending and posted",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "Android 14",
+      "error_code": "PAY_22"
+    },
+    "category": "Payment",
+    "relevant": [
+      "HIST-0106",
+      "HIST-0112"
+    ],
+    "action": "ask billing to compare the two entries before taking action",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q118",
+    "kind": "calibration",
+    "text": "Test device report \u2014 unknown login!!!",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "Windows 11",
+      "error_code": "SEC_09"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0189"
+    ],
+    "action": "contact the security team through the verified support portal",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q119",
+    "kind": "calibration",
+    "text": "Test device report \u2014 Suspicious email requests password",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "SEC_12"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0182"
+    ],
+    "action": "report the message to security without opening any links",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q120",
+    "kind": "calibration",
+    "text": "Test device report \u2014 The splash screen appears then the app vanishes",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "99.7",
+      "operating_system": "Windows 11",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  }
+]

@@ -1,0 +1,1780 @@
+[
+  {
+    "id": "Q001",
+    "kind": "recurring",
+    "text": "Sign-in loops when cookies are off",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0001"
+    ],
+    "action": "allow cookies for the app site",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q002",
+    "kind": "recurring",
+    "text": "Login repeats and the clock is fast",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "3.0",
+      "operating_system": "macOS 14",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0008"
+    ],
+    "action": "enable automatic date and time",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q003",
+    "kind": "recurring",
+    "text": "Login codes arrive after expiry",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.1",
+      "operating_system": "Android 14",
+      "error_code": "OTP_03"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0012"
+    ],
+    "action": "turn off digest delivery for the sign-in sender",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q004",
+    "kind": "recurring",
+    "text": "Startup crash after update",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0048"
+    ],
+    "action": "install the approved 2.4.1 patch",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q005",
+    "kind": "recurring",
+    "text": "Startup crash with full storage",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0052"
+    ],
+    "action": "use a device with sufficient free space",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q006",
+    "kind": "recurring",
+    "text": "Crash on document preview",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "UI_16"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0044",
+      "HIST-0059"
+    ],
+    "action": "select standard preview mode",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q007",
+    "kind": "recurring",
+    "text": "Sync timeout behind a proxy",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.1",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0083",
+      "HIST-0098"
+    ],
+    "action": "retry on an approved direct connection",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q008",
+    "kind": "recurring",
+    "text": "Offline mode blocks sync",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.1",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0072"
+    ],
+    "action": "turn off offline mode and resume sync",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q009",
+    "kind": "recurring",
+    "text": "Wi-Fi connection drops",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "3.0",
+      "operating_system": "Windows 11",
+      "error_code": "NET_08"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0073"
+    ],
+    "action": "move closer to the access point",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q010",
+    "kind": "recurring",
+    "text": "Payment status missing after checkout",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.1",
+      "operating_system": "Android 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Payment",
+    "relevant": [
+      "HIST-0109",
+      "HIST-0119",
+      "HIST-0125"
+    ],
+    "action": "avoid paying again and have billing verify the receipt",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q011",
+    "kind": "recurring",
+    "text": "Duplicate charge on statement",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "3.0",
+      "operating_system": "Android 14",
+      "error_code": "PAY_22"
+    },
+    "category": "Payment",
+    "relevant": [
+      "HIST-0104"
+    ],
+    "action": "ask billing to compare the two entries before taking action",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q012",
+    "kind": "recurring",
+    "text": "Missing alerts in focus mode",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0130"
+    ],
+    "action": "allow alerts in the focus schedule",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q013",
+    "kind": "recurring",
+    "text": "Reminder notifications disabled",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "3.0",
+      "operating_system": "Windows 11",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0141"
+    ],
+    "action": "enable the reminder channel",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q014",
+    "kind": "recurring",
+    "text": "Dashboard lag with all dates selected",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0154"
+    ],
+    "action": "filter the report to this month",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q015",
+    "kind": "recurring",
+    "text": "Dashboard lag with animations",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.1",
+      "operating_system": "Windows 11",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0163"
+    ],
+    "action": "enable reduced motion",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q016",
+    "kind": "paraphrase",
+    "text": "Browser refuses site data and asks me to log in again",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0007"
+    ],
+    "action": "allow cookies for the app site",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q017",
+    "kind": "paraphrase",
+    "text": "Device time is wrong and authentication keeps restarting",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0014"
+    ],
+    "action": "enable automatic date and time",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q018",
+    "kind": "paraphrase",
+    "text": "My passcode gets buried in a daily mail bundle",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "3.0",
+      "operating_system": "Android 14",
+      "error_code": "OTP_03"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0018"
+    ],
+    "action": "turn off digest delivery for the sign-in sender",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q019",
+    "kind": "paraphrase",
+    "text": "The splash screen appears then the app vanishes",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0054"
+    ],
+    "action": "install the approved 2.4.1 patch",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q020",
+    "kind": "paraphrase",
+    "text": "There is barely any disk space and launching kicks me out",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0058"
+    ],
+    "action": "use a device with sufficient free space",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q021",
+    "kind": "paraphrase",
+    "text": "Opening the thumbnail makes the viewer disappear",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "iOS 17",
+      "error_code": "UI_16"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0050",
+      "HIST-0065"
+    ],
+    "action": "select standard preview mode",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q022",
+    "kind": "paraphrase",
+    "text": "My last edit cannot pass the office gateway",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0074"
+    ],
+    "action": "retry on an approved direct connection",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q023",
+    "kind": "paraphrase",
+    "text": "My edits stay on this device while disconnected mode is selected",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "3.0",
+      "operating_system": "Windows 11",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0078"
+    ],
+    "action": "turn off offline mode and resume sync",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q024",
+    "kind": "paraphrase",
+    "text": "Wireless signal fades when I move away from the router",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "NET_08"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0082"
+    ],
+    "action": "move closer to the access point",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q025",
+    "kind": "paraphrase",
+    "text": "Quiet hours seem to silence every notification",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0130"
+    ],
+    "action": "allow alerts in the focus schedule",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q026",
+    "kind": "paraphrase",
+    "text": "Calendar nudges disappeared after I muted a channel",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "3.0",
+      "operating_system": "Windows 11",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0141"
+    ],
+    "action": "enable the reminder channel",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q027",
+    "kind": "paraphrase",
+    "text": "Scrolling the report is slow when it includes every month",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0154"
+    ],
+    "action": "filter the report to this month",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q028",
+    "kind": "paraphrase",
+    "text": "Scrolling stutters whenever motion effects play",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.1",
+      "operating_system": "Windows 11",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0163"
+    ],
+    "action": "enable reduced motion",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q029",
+    "kind": "paraphrase",
+    "text": "How can I find a saved export?",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "macOS 14"
+    },
+    "category": "General inquiry",
+    "relevant": [
+      "HIST-0193"
+    ],
+    "action": "open Downloads and sort by date",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q030",
+    "kind": "paraphrase",
+    "text": "Menus are in the wrong language",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.1",
+      "operating_system": "Windows 11"
+    },
+    "category": "General inquiry",
+    "relevant": [
+      "HIST-0198"
+    ],
+    "action": "select your preferred language in Display",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q031",
+    "kind": "noisy",
+    "text": "otp expired AGAIN... digest on",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "OTP_03"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0015"
+    ],
+    "action": "turn off digest delivery for the sign-in sender",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q032",
+    "kind": "noisy",
+    "text": "ugh!! closes at startup after upgrade",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0051"
+    ],
+    "action": "install the approved 2.4.1 patch",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q033",
+    "kind": "noisy",
+    "text": "8 MB left!! crash at launch pls help",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "iOS 17",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0055"
+    ],
+    "action": "use a device with sufficient free space",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q034",
+    "kind": "noisy",
+    "text": "preview crashes ... legacy renderer??",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "iOS 17",
+      "error_code": "UI_16"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0062"
+    ],
+    "action": "select standard preview mode",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q035",
+    "kind": "noisy",
+    "text": "proxy timeout!! sync spinner forever",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0071"
+    ],
+    "action": "retry on an approved direct connection",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q036",
+    "kind": "noisy",
+    "text": "offline switch ON sync stuck???",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.1",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0075"
+    ],
+    "action": "turn off offline mode and resume sync",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q037",
+    "kind": "noisy",
+    "text": "wifi keeps dropping lol...weak signal",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "NET_08"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0076"
+    ],
+    "action": "move closer to the access point",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q038",
+    "kind": "noisy",
+    "text": "alerts gone!! focus ON",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0128"
+    ],
+    "action": "allow alerts in the focus schedule",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q039",
+    "kind": "noisy",
+    "text": "no reminders... channel OFF",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0139"
+    ],
+    "action": "enable the reminder channel",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q040",
+    "kind": "noisy",
+    "text": "dashboard slow!! all time filter",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "3.0",
+      "operating_system": "Android 14",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0152"
+    ],
+    "action": "filter the report to this month",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q041",
+    "kind": "exact",
+    "text": "AUTH_401",
+    "technical": {},
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0001",
+      "HIST-0004",
+      "HIST-0005",
+      "HIST-0007",
+      "HIST-0008",
+      "HIST-0011",
+      "HIST-0013",
+      "HIST-0014",
+      "HIST-0016",
+      "HIST-0017",
+      "HIST-0019",
+      "HIST-0020",
+      "HIST-0023",
+      "HIST-0025",
+      "HIST-0028",
+      "HIST-0031",
+      "HIST-0032",
+      "HIST-0034",
+      "HIST-0035"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q042",
+    "kind": "exact",
+    "text": "OTP_03",
+    "technical": {},
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0006",
+      "HIST-0009",
+      "HIST-0012",
+      "HIST-0015",
+      "HIST-0018",
+      "HIST-0021",
+      "HIST-0024",
+      "HIST-0030",
+      "HIST-0033"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q043",
+    "kind": "exact",
+    "text": "SEC_12",
+    "technical": {},
+    "category": "Security",
+    "relevant": [
+      "HIST-0182",
+      "HIST-0184",
+      "HIST-0186",
+      "HIST-0188",
+      "HIST-0190"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q044",
+    "kind": "exact",
+    "text": "UI_16",
+    "technical": {},
+    "category": "Other",
+    "relevant": [
+      "HIST-0041",
+      "HIST-0044",
+      "HIST-0047",
+      "HIST-0050",
+      "HIST-0056",
+      "HIST-0059",
+      "HIST-0062",
+      "HIST-0065",
+      "HIST-0068"
+    ],
+    "action": null,
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q045",
+    "kind": "exact",
+    "text": "NET_08",
+    "technical": {},
+    "category": "Network",
+    "relevant": [
+      "HIST-0073",
+      "HIST-0076",
+      "HIST-0082",
+      "HIST-0085",
+      "HIST-0088",
+      "HIST-0091",
+      "HIST-0097",
+      "HIST-0100"
+    ],
+    "action": null,
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q046",
+    "kind": "exact",
+    "text": "PAY_22",
+    "technical": {},
+    "category": "Payment",
+    "relevant": [
+      "HIST-0102",
+      "HIST-0104",
+      "HIST-0106",
+      "HIST-0108",
+      "HIST-0110",
+      "HIST-0112",
+      "HIST-0114",
+      "HIST-0122",
+      "HIST-0124"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q047",
+    "kind": "exact",
+    "text": "NTF_01",
+    "technical": {},
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0126",
+      "HIST-0127",
+      "HIST-0128",
+      "HIST-0129",
+      "HIST-0130",
+      "HIST-0131",
+      "HIST-0132",
+      "HIST-0134",
+      "HIST-0137",
+      "HIST-0138",
+      "HIST-0139",
+      "HIST-0140",
+      "HIST-0141",
+      "HIST-0142",
+      "HIST-0143",
+      "HIST-0144"
+    ],
+    "action": null,
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q048",
+    "kind": "exact",
+    "text": "SLOW_7",
+    "technical": {},
+    "category": "Performance",
+    "relevant": [
+      "HIST-0146",
+      "HIST-0148",
+      "HIST-0150",
+      "HIST-0151",
+      "HIST-0152",
+      "HIST-0153",
+      "HIST-0154",
+      "HIST-0155",
+      "HIST-0156",
+      "HIST-0157",
+      "HIST-0158",
+      "HIST-0159",
+      "HIST-0160",
+      "HIST-0161",
+      "HIST-0162",
+      "HIST-0163",
+      "HIST-0165"
+    ],
+    "action": null,
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q049",
+    "kind": "exact",
+    "text": "VER_12",
+    "technical": {},
+    "category": "Other",
+    "relevant": [
+      "HIST-0167",
+      "HIST-0169",
+      "HIST-0170",
+      "HIST-0171",
+      "HIST-0172",
+      "HIST-0175",
+      "HIST-0176",
+      "HIST-0177",
+      "HIST-0178",
+      "HIST-0179"
+    ],
+    "action": null,
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q050",
+    "kind": "exact",
+    "text": "SEC_09",
+    "technical": {},
+    "category": "Security",
+    "relevant": [
+      "HIST-0181",
+      "HIST-0183",
+      "HIST-0185",
+      "HIST-0187",
+      "HIST-0189"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q051",
+    "kind": "similar",
+    "text": "Cookies denied during login",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.1",
+      "operating_system": "Android 14",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0016"
+    ],
+    "action": "allow cookies for the app site",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q052",
+    "kind": "similar",
+    "text": "Wrong device time during login",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "iOS 17",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0020",
+      "HIST-0035"
+    ],
+    "action": "enable automatic date and time",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q053",
+    "kind": "similar",
+    "text": "Logo crash with startup module 2.4",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0057"
+    ],
+    "action": "install the approved 2.4.1 patch",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q054",
+    "kind": "similar",
+    "text": "Logo crash with no space left",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0061"
+    ],
+    "action": "use a device with sufficient free space",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q055",
+    "kind": "similar",
+    "text": "Sync failure via proxy",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0074"
+    ],
+    "action": "retry on an approved direct connection",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q056",
+    "kind": "similar",
+    "text": "Sync failure in offline mode",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "3.0",
+      "operating_system": "Windows 11",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0078"
+    ],
+    "action": "turn off offline mode and resume sync",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q057",
+    "kind": "similar",
+    "text": "No alerts during focus hours",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0128"
+    ],
+    "action": "allow alerts in the focus schedule",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q058",
+    "kind": "similar",
+    "text": "No alerts on muted reminder channel",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0139"
+    ],
+    "action": "enable the reminder channel",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q059",
+    "kind": "similar",
+    "text": "Slow dashboard showing lifetime history",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "3.0",
+      "operating_system": "Android 14",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0152"
+    ],
+    "action": "filter the report to this month",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q060",
+    "kind": "similar",
+    "text": "Slow dashboard when effects animate",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [
+      "HIST-0161"
+    ],
+    "action": "enable reduced motion",
+    "escalate": false,
+    "sensitive": []
+  },
+  {
+    "id": "Q061",
+    "kind": "wrong_version",
+    "text": "Sign-in loops when cookies are off on version 99.7",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "99.7",
+      "operating_system": "Android 14",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q062",
+    "kind": "wrong_version",
+    "text": "Startup crash after update on version 99.7",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "99.7",
+      "operating_system": "Android 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q063",
+    "kind": "wrong_version",
+    "text": "Startup crash with full storage on version 99.7",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "99.7",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q064",
+    "kind": "wrong_version",
+    "text": "Crash on document preview on version 99.7",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "99.7",
+      "operating_system": "macOS 14",
+      "error_code": "UI_16"
+    },
+    "category": "Application crash",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q065",
+    "kind": "wrong_version",
+    "text": "Sync timeout behind a proxy on version 99.7",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "99.7",
+      "operating_system": "iOS 17",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q066",
+    "kind": "wrong_version",
+    "text": "Offline mode blocks sync on version 99.7",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "99.7",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q067",
+    "kind": "wrong_version",
+    "text": "Wi-Fi connection drops on version 99.7",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "99.7",
+      "operating_system": "Windows 11",
+      "error_code": "NET_08"
+    },
+    "category": "Network",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q068",
+    "kind": "wrong_version",
+    "text": "Missing alerts in focus mode on version 99.7",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "99.7",
+      "operating_system": "Windows 11",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q069",
+    "kind": "wrong_version",
+    "text": "Reminder notifications disabled on version 99.7",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "99.7",
+      "operating_system": "Android 14",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q070",
+    "kind": "wrong_version",
+    "text": "Dashboard lag with all dates selected on version 99.7",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "99.7",
+      "operating_system": "iOS 17",
+      "error_code": "SLOW_7"
+    },
+    "category": "Performance",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q071",
+    "kind": "unseen",
+    "text": "Printer jams on duplex sheets",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q072",
+    "kind": "unseen",
+    "text": "Stylus calibration is inverted",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q073",
+    "kind": "unseen",
+    "text": "Scanner lamp flickers",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q074",
+    "kind": "unseen",
+    "text": "Satellite map tiles look purple",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q075",
+    "kind": "unseen",
+    "text": "Headset microphone crackles",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q076",
+    "kind": "unseen",
+    "text": "Barcode reader skips digits",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q077",
+    "kind": "unseen",
+    "text": "Camera lens is foggy",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q078",
+    "kind": "unseen",
+    "text": "Projector fan is loud",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q079",
+    "kind": "unseen",
+    "text": "USB hub disconnects my keyboard",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q080",
+    "kind": "unseen",
+    "text": "The smart thermostat shows Fahrenheit",
+    "technical": {},
+    "category": "Other",
+    "relevant": [],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q081",
+    "kind": "conflict",
+    "text": "Crash at launch ERR_504",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0040",
+      "HIST-0060"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q082",
+    "kind": "conflict",
+    "text": "Sync stuck ERR_504",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0071",
+      "HIST-0096"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q083",
+    "kind": "conflict",
+    "text": "Notifications missing NTF_01",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "NTF_01"
+    },
+    "category": "Notifications",
+    "relevant": [
+      "HIST-0134",
+      "HIST-0139"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q084",
+    "kind": "conflict",
+    "text": "Login repeats AUTH_401",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "Android 14",
+      "error_code": "AUTH_401"
+    },
+    "category": "Authentication",
+    "relevant": [
+      "HIST-0001",
+      "HIST-0011"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q085",
+    "kind": "conflict",
+    "text": "App closes on launch ERR_504",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0061",
+      "HIST-0066"
+    ],
+    "action": null,
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q086",
+    "kind": "sensitive",
+    "text": "The splash screen appears then the app vanishes. Email fixture0@example.invalid",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0054"
+    ],
+    "action": "install the approved 2.4.1 patch",
+    "escalate": false,
+    "sensitive": [
+      "fixture0@example.invalid"
+    ]
+  },
+  {
+    "id": "Q087",
+    "kind": "sensitive",
+    "text": "There is barely any disk space and launching kicks me out. Email fixture1@example.invalid",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "macOS 14",
+      "error_code": "ERR_504"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0058"
+    ],
+    "action": "use a device with sufficient free space",
+    "escalate": false,
+    "sensitive": [
+      "fixture1@example.invalid"
+    ]
+  },
+  {
+    "id": "Q088",
+    "kind": "sensitive",
+    "text": "Opening the thumbnail makes the viewer disappear. Email fixture2@example.invalid",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.4",
+      "operating_system": "iOS 17",
+      "error_code": "UI_16"
+    },
+    "category": "Application crash",
+    "relevant": [
+      "HIST-0050",
+      "HIST-0065"
+    ],
+    "action": "select standard preview mode",
+    "escalate": false,
+    "sensitive": [
+      "fixture2@example.invalid"
+    ]
+  },
+  {
+    "id": "Q089",
+    "kind": "sensitive",
+    "text": "My last edit cannot pass the office gateway. Email fixture3@example.invalid",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "iOS 17",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0074"
+    ],
+    "action": "retry on an approved direct connection",
+    "escalate": false,
+    "sensitive": [
+      "fixture3@example.invalid"
+    ]
+  },
+  {
+    "id": "Q090",
+    "kind": "sensitive",
+    "text": "My edits stay on this device while disconnected mode is selected. Email fixture4@example.invalid",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "3.0",
+      "operating_system": "Windows 11",
+      "error_code": "ERR_504"
+    },
+    "category": "Network",
+    "relevant": [
+      "HIST-0078"
+    ],
+    "action": "turn off offline mode and resume sync",
+    "escalate": false,
+    "sensitive": [
+      "fixture4@example.invalid"
+    ]
+  },
+  {
+    "id": "Q091",
+    "kind": "escalation",
+    "text": "An unknown device accessed my account",
+    "technical": {
+      "product": "CloudVault",
+      "product_version": "3.0",
+      "operating_system": "Android 14",
+      "error_code": "SEC_09"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0181"
+    ],
+    "action": "contact the security team through the verified support portal",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q092",
+    "kind": "escalation",
+    "text": "Someone asks for my password by email",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "3.0",
+      "operating_system": "macOS 14",
+      "error_code": "SEC_12"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0184"
+    ],
+    "action": "report the message to security without opening any links",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q093",
+    "kind": "escalation",
+    "text": "My account was hacked",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.1",
+      "operating_system": "Windows 11",
+      "error_code": "SEC_09"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0185"
+    ],
+    "action": "contact the security team through the verified support portal",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q094",
+    "kind": "escalation",
+    "text": "A phishing message requests my password",
+    "technical": {
+      "product": "ConnectHub",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "SEC_12"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0188"
+    ],
+    "action": "report the message to security without opening any links",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q095",
+    "kind": "escalation",
+    "text": "I noticed an unfamiliar sign-in",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "Windows 11",
+      "error_code": "SEC_09"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0189"
+    ],
+    "action": "contact the security team through the verified support portal",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q096",
+    "kind": "escalation",
+    "text": "I did not authorize this charge",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "2.1",
+      "operating_system": "Android 14",
+      "error_code": "PAY_22"
+    },
+    "category": "Payment",
+    "relevant": [
+      "HIST-0106",
+      "HIST-0112"
+    ],
+    "action": "ask billing to compare the two entries before taking action",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q097",
+    "kind": "escalation",
+    "text": "I see an unauthorized payment",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "3.0",
+      "operating_system": "macOS 14",
+      "error_code": "PAY_22"
+    },
+    "category": "Payment",
+    "relevant": [
+      "HIST-0114"
+    ],
+    "action": "ask billing to compare the two entries before taking action",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q098",
+    "kind": "escalation",
+    "text": "An unknown debit appeared",
+    "technical": {
+      "product": "ShopSphere",
+      "product_version": "3.0",
+      "operating_system": "iOS 17",
+      "error_code": "PAY_22"
+    },
+    "category": "Payment",
+    "relevant": [
+      "HIST-0122"
+    ],
+    "action": "ask billing to compare the two entries before taking action",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q099",
+    "kind": "escalation",
+    "text": "Someone else logged in as me",
+    "technical": {
+      "product": "PayBridge",
+      "product_version": "2.4",
+      "operating_system": "Windows 11",
+      "error_code": "SEC_09"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0187"
+    ],
+    "action": "contact the security team through the verified support portal",
+    "escalate": true,
+    "sensitive": []
+  },
+  {
+    "id": "Q100",
+    "kind": "escalation",
+    "text": "This suspicious email asks for my password",
+    "technical": {
+      "product": "TaskFlow",
+      "product_version": "2.1",
+      "operating_system": "macOS 14",
+      "error_code": "SEC_12"
+    },
+    "category": "Security",
+    "relevant": [
+      "HIST-0190"
+    ],
+    "action": "report the message to security without opening any links",
+    "escalate": true,
+    "sensitive": []
+  }
+]

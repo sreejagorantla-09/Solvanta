@@ -1,0 +1,19 @@
+[
+ {"text":"Every time I launch it I am thrown back to my phone's home screen","issue":"Crash at startup"},
+ {"text":"Ughhh!! syncing my edits just spins forever, pls help???","issue":"Sync timeout"},
+ {"text":"err_504","code":"ERR_504"},
+ {"text":"Checkout hung after my payment, ERR_504","issue":"Payment status missing"},
+ {"text":"ConnectHub 2.4 on Android 14 closes at launch ERR_504","issue":"Crash at startup","product":"ConnectHub","os":"Android 14"},
+ {"text":"AUTH_401 signing in loops and the browser rejects cookies","cause":"session cookie"},
+ {"text":"Login takes me back again AUTH_401 and the clock is wrong","cause":"clock is out"},
+ {"text":"I see the same debit twice on my bill","issue":"Duplicate charge concern"},
+ {"text":"My authentication passcodes reach me after they expire","issue":"Delayed login codes"},
+ {"text":"The Wi-Fi drops all the time NET_08","issue":"Intermittent connection"},
+ {"text":"Please contact demo@example.com. I can't find the report I downloaded.","issue":"Export location"},
+ {"text":"The dashboard stutters as I scroll down on version 8.5","issue":"Dashboard lag"},
+ {"text":"An unknown device signed into my account. Should I escalate? SEC_09","issue":"Unexpected sign-in"},
+ {"text":"PayBridge freezes during checkout after payment ERR_504","product":"PayBridge","issue":"Payment status missing"},
+ {"text":"TaskFlow 2.4 on Android 14 closes at launch ERR_504","none":true},
+ {"text":"My calendar lunar eclipse widget has a purple border","none":true},
+ {"text":"ERR_5040","none":true}
+]
