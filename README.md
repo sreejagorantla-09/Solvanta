@@ -1,6 +1,6 @@
-<h1>Solvanta<br><sub>Intelligent Ticket Resolution</sub></h1>
+<h1>Solvanta<br><sub>Intelligent Ticket Resolution with Hybrid RAG</sub></h1>
 
-Solvanta helps support agents find fixes that worked in similar tickets. Each suggested fix links back to the original conversation so agents can check the evidence before replying.
+Solvanta uses **Retrieval-Augmented Generation (RAG)** to draft support replies based on verified fixes from past tickets. Agents can review the original conversation behind each suggestion before sending it.
 
 ![Solvanta homepage showing a support conversation](docs/screenshots/home.png)
 
@@ -11,7 +11,7 @@ Solvanta helps support agents find fixes that worked in similar tickets. Each su
 ## Key features
 
 - **AI triage** suggests a category and priority for each ticket.
-- **Hybrid search** combines keywords, semantic similarity and exact error codes to find relevant fixes.
+- **Hybrid RAG** combines keyword and semantic search with exact error codes to find cases that support a draft reply.
 - **Agent review** lets agents inspect the evidence and edit suggested replies before sending.
 - **Automatic escalation** routes sensitive cases to specialists.
 - **Role-based dashboards** give customers, agents and admins separate views of their work.
@@ -58,7 +58,7 @@ Customers and agents can reopen closed tickets. Admins manage the knowledge base
 | Frontend | React, TypeScript, Tailwind CSS, Recharts |
 | Backend | Python, FastAPI, Pydantic |
 | Data and authentication | PostgreSQL, pgvector, Supabase Auth |
-| AI and search | MiniLM, Qwen 2.5, ONNX Runtime |
+| **Hybrid RAG** | MiniLM embeddings, Reciprocal Rank Fusion (RRF), Qwen 2.5, ONNX Runtime |
 | Privacy | Microsoft Presidio, spaCy |
 
 ## Development tools
