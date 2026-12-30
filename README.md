@@ -1,6 +1,4 @@
-# Solvanta
-
-**Intelligent Ticket Resolution**
+<h1>Solvanta<br><sub>Intelligent Ticket Resolution</sub></h1>
 
 Solvanta helps support agents find fixes that worked in similar tickets. Each suggested fix links back to the original conversation so agents can check the evidence before replying.
 
