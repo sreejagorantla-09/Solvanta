@@ -8,6 +8,23 @@ Solvanta helps support agents find fixes that worked in similar tickets. Each su
 |---|---|---|
 | [![Customer tickets](docs/screenshots/customer.jpg)](docs/screenshots/customer.jpg) | [![Agent queue](docs/screenshots/agent.jpg)](docs/screenshots/agent.jpg) | [![Admin overview](docs/screenshots/admin.jpg)](docs/screenshots/admin.jpg) |
 
+## Key features
+
+- **AI triage** suggests a category and priority for each ticket.
+- **Hybrid search** combines keywords, semantic similarity and exact error codes to find relevant fixes.
+- **Agent review** lets agents inspect the evidence and edit suggested replies before sending.
+- **Automatic escalation** routes sensitive cases to specialists.
+- **Role-based dashboards** give customers, agents and admins separate views of their work.
+
+## Performance metrics
+
+| Metric | Change tested | Baseline | Improved |
+|---|---|---:|---:|
+| [Recall@5](docs/PHASE13.md) | Added product, version and system details to hybrid search | 41.04% | **93.33%** |
+| [Triage category accuracy](docs/PHASE17.md) | Revised classification rules | 76% | **95%** |
+
+Both benchmarks used synthetic data. Recall@5 measures the share of relevant cases found in the top five results, averaged over 80 answerable queries. Triage accuracy covers all 100 tickets.
+
 ## Workflow
 
 ```mermaid
