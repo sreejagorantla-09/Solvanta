@@ -1,8 +1,6 @@
-# Solvanta · Intelligent Ticket Resolution
+# Solvanta
 
-## Solution
-
-Solvanta helps support agents find fixes that worked for customers with the same product, app version and operating system. It searches verified conversations and shows the original messages alongside each suggested fix. Agents can check what the customer already tried, ask for missing details or refer the issue to a specialist.
+Solvanta helps support agents find fixes that worked in similar tickets. Each suggested fix links back to the original conversation so agents can check the evidence before replying.
 
 ![Solvanta homepage showing a support conversation](docs/screenshots/home.png)
 
@@ -10,30 +8,29 @@ Solvanta helps support agents find fixes that worked for customers with the same
 |---|---|---|
 | [![Customer tickets](docs/screenshots/customer.jpg)](docs/screenshots/customer.jpg) | [![Agent queue](docs/screenshots/agent.jpg)](docs/screenshots/agent.jpg) | [![Admin overview](docs/screenshots/admin.jpg)](docs/screenshots/admin.jpg) |
 
+## Workflow
+
+1. A customer submits a ticket with the symptoms and any error codes.
+2. An agent reviews the suggested category and priority.
+3. Solvanta searches verified cases by symptoms, error code, product version and operating system.
+4. The agent reviews the evidence, replies to the customer or escalates the issue.
+5. The customer confirms the fix and the agent closes the ticket. Either can reopen it.
+
+Admins manage the knowledge base and track search quality.
+
 ## Tech stack
 
-| Component | Technologies | Purpose |
-|---|---|---|
-| Frontend | React, TypeScript, Tailwind CSS, Recharts | Ticket conversations, agent queues and analytics |
-| Backend | Python, FastAPI, Pydantic | API requests, input validation and ticket workflows |
-| Authentication and storage | Supabase Auth, PostgreSQL, pgvector | Role-based access, ticket history and vector search |
-| AI and retrieval | MiniLM, Qwen 2.5, ONNX Runtime | Semantic matching, ticket classification and suggested replies |
-| Privacy | Microsoft Presidio, spaCy | Detect and mask personal information before indexing |
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Tailwind CSS, Recharts |
+| Backend | Python, FastAPI, Pydantic |
+| Data and authentication | PostgreSQL, pgvector, Supabase Auth |
+| AI and search | MiniLM, Qwen 2.5, ONNX Runtime |
+| Privacy | Microsoft Presidio, spaCy |
 
 ## Development tools
 
-- **VS Code and PowerShell** for editing code and running project scripts
-- **Vite, npm and pip** for frontend builds and dependency management
-- **pytest and PGlite** for backend and database tests
-- **Supabase SQL Editor** for database migrations and verification
-- **Git, GitHub Desktop and GitHub** for version control and publishing
-
-## Workflow
-
-1. **Submit a ticket.** The customer describes the issue and adds details such as the app version, operating system and error code.
-2. **Review triage.** An agent claims the ticket and reviews the suggested category and priority.
-3. **Find similar cases.** Solvanta combines keyword search, semantic similarity and exact error codes, then uses product and version details to rank verified fixes.
-4. **Respond or escalate.** The agent checks the evidence and can approve a suggested reply, write a response, ask a follow-up question or involve a specialist.
-5. **Confirm and close.** The customer confirms the fix and the agent closes the ticket. If the issue returns, the customer can reopen the same conversation.
-
-Administrators manage historical imports, review knowledge processing and monitor retrieval quality across tickets.
+- **Editor and terminal** · VS Code, PowerShell
+- **Build and packages** · Vite, npm, pip
+- **Testing and database** · pytest, PGlite, Supabase SQL Editor
+- **Version control** · Git, GitHub Desktop, GitHub
