@@ -2,7 +2,7 @@
 
 ## First installation on Windows x64
 
-1. Install Python 3.12 and Node.js with npm. Follow [Windows setup](../README.md#windows-setup) in the repository root. The model installers download MiniLM and Qwen and verify their files. Retain the backend .models directory locally.
+1. Install Python 3.12 and Node.js with npm. Follow [Windows setup](#windows-setup) below. The model installers download MiniLM and Qwen and verify their files. Retain the backend .models directory locally.
 2. For a **new** dedicated Supabase project, follow [database setup](DATABASE.md) for the foundation, authentication URLs and public settings. Run the remaining SQL files from [migrations](../supabase/migrations) in ascending filename order, one complete file per SQL Editor run. Check each result before proceeding. On an existing installation, apply only missing migrations. Phase 14 has no new migration.
 3. Use separate confirmed test accounts for customer, agent and administrator. Keep a second customer for isolation testing. Assign staff roles only to verified test identities following the database guide. Keep email confirmation enabled. Never share credentials.
 4. Follow [worker setup](PRIVACY.md) to obtain the private worker UUID from your own project. From the root in PowerShell, launch the full server and enter the UUID at the hidden prompt. The basic start.ps1 launcher is an alternative for use without protected jobs.
@@ -73,3 +73,24 @@ Set-Location backend
 
 4. Configure TLS, trusted proxy addresses, request size limits, shared rate limiting and redacted monitoring. Avoid logging request bodies, search terms, authorization headers and worker credentials. Check capacity with representative workloads before increasing worker count. Each worker can load its own models.
 5. Check health, sign-in, role separation, a fictional ticket and a reviewed draft before routing traffic. Monitor error rates, slow jobs, unresolved referrals and privacy failures. On regression stop new writes, restore the previous compatible app and frontend configuration, and verify counts. For incompatible schema changes, rehearse recovery on a restored copy and reconcile later writes before switching. Never replay the foundation SQL on an existing project.
+
+## Windows setup
+
+Open PowerShell in the Solvanta folder. For a fresh copy, use Python 3.12 and Node.js compatible with Vite 8 (tested with Node 26.13.1). If Windows opens the Store, install Python 3.12 and reopen PowerShell. The explicit interpreter path below bypasses the Store shortcut. Adjust it for a custom installation.
+
+```powershell
+$python = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
+& $python --version
+node --version
+npm.cmd --version
+git --version
+& $python -m venv backend\.venv
+backend\.venv\Scripts\python.exe -m pip install --upgrade "pip>=26.2"
+backend\.venv\Scripts\python.exe -m pip install -r backend\requirements.lock
+backend\.venv\Scripts\python.exe -m pip install -r backend\requirements-triage.txt
+backend\.venv\Scripts\python.exe backend/app/rag/embeddings/model.py
+backend\.venv\Scripts\python.exe backend/app/rag/triage/model.py
+npm.cmd --prefix frontend ci
+```
+
+The Python lock records the tested versions. requirements.txt lists the direct dependencies and their allowed ranges. npm ci uses package-lock.json. The virtual environment keeps Python packages separate from other projects. Calling its interpreter directly avoids changing PowerShell script permissions.
